@@ -92,12 +92,12 @@
   "source": "aliexpress.com"
  },
  "County Down": {
-  "file": "down.jpg",
-  "source": "ebay.com"
+  "file": "down.png",
+  "source": "eBay listing, flattened"
  },
  "County Tyrone": {
   "file": "tyrone.png",
-  "source": "customflagsaustralia.com.au"
+  "source": "eBay listing, flattened; same design as the photo"
  },
  "Cristeros": {
   "file": "cristeros.png",
@@ -184,8 +184,8 @@
   "source": "VEXIL"
  },
  "Jolly Roger": {
-  "file": "jolly-roger.jpg",
-  "source": "Shop listing found on Bing"
+  "file": "jolly-roger.png",
+  "source": "gosupps.com product image"
  },
  "Jolly Roger (skeleton arm)": {
   "file": "jolly-roger-arm.svg",
@@ -237,7 +237,7 @@
  },
  "Mexico pride": {
   "file": "mexico-pride.png",
-  "source": "Shop listing found on Bing"
+  "source": "Drawn flat; coat of arms from the flag of Mexico"
  },
  "Moshiach": {
   "file": "moshiach.png",
@@ -340,8 +340,8 @@
   "source": "Drawn flat from a shop listing found on Bing"
  },
  "United States (Satanic)": {
-  "file": "satanic.jpg",
-  "source": "religionnews.com"
+  "file": "satanic.png",
+  "source": "Drawn flat from a religionnews.com photo"
  },
  "United States Marine Corps": {
   "file": "marines.png",
