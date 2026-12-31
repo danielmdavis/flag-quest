@@ -1,0 +1,203 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const { resolveFlag, suggestions } = require("../lib/catalog");
+const { publicView } = require("../lib/quest");
+const { mergeAlbum, applyGuess } = require("../lib/sync");
+const { parseItems } = require("../lib/album");
+
+const day = (n) => Date.UTC(2026, 0, n, 12);
+const photo = (id, n, flags, extra = {}) => ({
+  id, url: "https://lh3.googleusercontent.com/secret", takenAt: day(n), tzOffset: 0, removed: false,
+  guess: null, place: "Boston", status: "published",
+  flags: flags.map(([name, role = "main"]) => ({ ...resolveFlag(name), role })), ...extra,
+});
+const view = (...list) => publicView(Object.fromEntries(list.map((p) => [p.id, p])));
+const entry = (v, name) => v.entries.find((e) => e.name === name);
+
+test("names match VEXIL whatever the case or accents, and unknown ones are kept", () => {
+  assert.equal(resolveFlag(" brazil ").vexilId, "sovereign-states/Brazil");
+  assert.deepEqual(resolveFlag("Rainbow  pride"), { name: "Rainbow pride", vexilId: null });
+});
+
+test("a shared name is never picked silently, but its label works", () => {
+  const { ambiguous } = resolveFlag("Georgia");
+  assert.equal(ambiguous.length, 2);
+  assert.deepEqual(ambiguous.map((l) => resolveFlag(l).vexilId).sort(),
+    ["sovereign-states/Georgia", "us-states/Georgia"]);
+  assert.ok(suggestions().includes(ambiguous[0]) && !suggestions().includes("Georgia"));
+  assert.equal(resolveFlag("Singapore").vexilId, "sovereign-states/Singapore");
+});
+
+test("a place VEXIL lists under its people is one flag either way", () => {
+  assert.deepEqual(resolveFlag("scotland"), { name: "Scotland", vexilId: "stateless-peoples/Scots" });
+  assert.deepEqual(resolveFlag("Scots"), resolveFlag("Scotland"));
+});
+
+test("repeats show one photo, and only the earliest sighting is a first find", () => {
+  const v = view(photo("b", 5, [["Brazil"]]), photo("a", 2, [["brazil"]]));
+  assert.equal(v.entries.length, 1);
+  assert.deepEqual(v.entries[0].photo, { id: "a", date: "2026-01-02", place: "Boston" });
+  assert.deepEqual(v.entries.map((e) => [e.photo.id, e.firstFind]), [["a", true]]);
+});
+
+test("a background flag counts only without a photo of its own", () => {
+  const bg = photo("a", 1, [["Haiti"], ["Canada", "background"]]);
+  const bg2 = photo("b", 2, [["Brazil"], ["Canada", "background"]]);
+  assert.deepEqual(entry(view(bg, bg2), "Canada").photo.id, "a");
+  const v = view(bg, bg2, photo("c", 3, [["Canada"]]));
+  assert.deepEqual(entry(v, "Canada").photo.id, "c");
+  assert.deepEqual(v.entries.filter((e) => e.photo.id === "a").map((e) => e.name), ["Haiti"]);
+});
+
+test("dates follow the clock where the photo was taken", () => {
+  const late = photo("a", 1, [["Brazil"]], { takenAt: Date.UTC(2026, 0, 2, 2), tzOffset: -5 * 36e5 });
+  assert.equal(view(late).entries[0].photo.date, "2026-01-01");
+});
+
+test("visitors never get unpublished, removed or private data", () => {
+  const v = view(photo("a", 1, [["Brazil"]], { guess: { note: "hush" } }),
+    photo("b", 2, [["Haiti"]], { status: "review" }), photo("c", 3, [["Nepal"]], { removed: true }),
+    photo("d", 4, [["Tuvalu"]], { status: "hidden" }));
+  assert.deepEqual(v.entries.map((e) => e.name), ["Brazil"]);
+  assert.doesNotMatch(JSON.stringify(v), /googleusercontent|hush|takenAt/);
+});
+
+const item = (id) => ({ id, url: "https://lh3.googleusercontent.com/x", takenAt: day(1), tzOffset: 0 });
+
+test("a photo that leaves and returns keeps its saved name and place", () => {
+  const s = { photos: {} };
+  mergeAlbum(s, [item("a"), item("b")]);
+  Object.assign(s.photos.a, { status: "published", place: "Quebec City", flags: [resolveFlag("Quebec")] });
+  assert.deepEqual(mergeAlbum(s, [item("b")]), { added: 0, removed: 1 });
+  assert.equal(s.photos.a.removed, true);
+  mergeAlbum(s, [item("a"), item("b")]);
+  assert.equal(s.photos.a.removed, false);
+  assert.equal(s.photos.a.place, "Quebec City");
+});
+
+test("a photo Daniel sent by hand stays, though the album lacks it", () => {
+  const s = { photos: { h: photo("h", 1, [["Austria"]], { byHand: true }) } };
+  assert.deepEqual(mergeAlbum(s, [item("a")]), { added: 1, removed: 0 });
+  assert.equal(s.photos.h.removed, false);
+});
+
+test("an empty or gutted album changes nothing", () => {
+  const s = { photos: {} };
+  mergeAlbum(s, [..."abcdefghijkl"].map(item));
+  assert.throws(() => mergeAlbum(s, []));
+  assert.throws(() => mergeAlbum(s, [item("a")]));
+  assert.ok(Object.values(s.photos).every((p) => !p.removed));
+});
+
+test("only sure, unambiguous guesses publish, and saved photos are left alone", () => {
+  const fresh = () => photo("a", 1, [], { status: "review" });
+  const guess = (...flags) => ({ note: "", flags: flags.map(([name, sure, role = "main"]) => ({ name, sure, role })) });
+  const run = (p, g) => (applyGuess(p, g), p);
+  assert.equal(run(fresh(), guess(["Brazil", true])).status, "published");
+  assert.equal(run(fresh(), guess(["Brazil", false])).status, "review");
+  assert.equal(run(fresh(), guess(["Georgia", true])).status, "review");
+  assert.equal(run(fresh(), guess()).status, "review");
+  assert.equal(run(fresh(), guess(["Brazil", true], ["Haiti", false, "background"])).flags.length, 1);
+  assert.equal(run(photo("a", 1, [["Haiti"]]), guess(["Brazil", true])).flags[0].name, "Haiti");
+});
+
+test("a changed Google format is an error, not an empty album", () => {
+  assert.throws(() => parseItems(null));
+  assert.throws(() => parseItems([["id", "not a url"]]));
+});
+
+test("answers name, place or hide photos, and a bad answer saves nothing", () => {
+  const { applyAnswers } = require("../scripts/name");
+  const photos = {
+    xa1: { id: "xa1", flags: [], place: "", status: "review" },
+    xb2: { id: "xb2", flags: [{ name: "Maine" }], place: "", status: "published" },
+    xc3: { id: "xc3", flags: [], place: "", status: "review" },
+  };
+  assert.throws(() => applyAnswers(photos, [{ id: "a1", flags: ["Honduras"] }, { id: "c3", flags: ["Georgia"] }]), /could be/);
+  assert.equal(photos.xa1.status, "review");
+  assert.throws(() => applyAnswers(photos, [{ id: "nope", place: "Boston" }]), /matches 0/);
+  applyAnswers(photos, [{ id: "a1", flags: ["Honduras"], place: " Quebec  City " }, { id: "b2", place: "Boston" }, { id: "c3", hide: true }]);
+  assert.deepEqual([photos.xa1.status, photos.xa1.place, photos.xa1.flags[0].role], ["published", "Quebec City", "main"]);
+  assert.deepEqual([photos.xb2.status, photos.xb2.place, photos.xb2.flags[0].name], ["published", "Boston", "Maine"]);
+  assert.equal(photos.xc3.status, "hidden");
+});
+
+test("a picked photo is the one shown, background or not", () => {
+  const { applyAnswers } = require("../scripts/name");
+  const photos = Object.fromEntries([
+    photo("aa1", 1, [["Brazil"]]), photo("bb2", 2, [["Brazil"]]), photo("cc3", 3, [["Peru"], ["Brazil", "background"]]),
+  ].map((p) => [p.id, p]));
+  const look = () => {
+    const v = publicView(photos), e = entry(v, "Brazil");
+    return [e.photo.id, e.firstFind, v.entries.filter((x) => x.name === "Brazil").length];
+  };
+  applyAnswers(photos, [{ id: "bb2", lead: ["Brazil"] }]);
+  assert.deepEqual(look(), ["bb2", false, 1]);
+  applyAnswers(photos, [{ id: "cc3", lead: ["brazil"] }]);
+  assert.deepEqual(look(), ["cc3", false, 1]);
+  applyAnswers(photos, [{ id: "cc3", flags: ["Peru", { name: "Brazil", role: "background" }] }]);
+  assert.equal(look()[0], "cc3");
+  assert.throws(() => applyAnswers(photos, [{ id: "aa1", lead: ["Peru"] }]), /no Peru/);
+});
+
+test("a photo with only that flag leads unless another is picked", () => {
+  const shared = photo("a", 1, [["Peru"], ["Brazil"]]), alone = photo("b", 2, [["Brazil"]]);
+  const e = entry(view(shared, alone), "Brazil");
+  assert.deepEqual([e.photo.id, e.firstFind], ["b", false]);
+  shared.flags[1].lead = true;
+  assert.equal(entry(view(shared, alone), "Brazil").photo.id, "a");
+});
+
+test("the most common flags count only when alone", () => {
+  const v = view(photo("a", 1, [["Peru"], ["United States"]]), photo("b", 2, [["France"]]), photo("c", 3, [["United Kingdom"], ["Brazil"]]));
+  assert.deepEqual(v.entries.map((e) => e.name).sort(), ["Brazil", "France", "Peru"]);
+  assert.ok(!JSON.stringify(v).includes("United"));
+});
+
+test("each flag gets a kind from its name or VEXIL category", () => {
+  const { kindOf } = require("../lib/kinds");
+  assert.deepEqual(["Brazil", "Maine", "Scotland", "Mystery"].map((n) => kindOf(resolveFlag(n))),
+    ["Country", "U.S. state", "Region", ""]);
+  assert.equal(entry(view(photo("a", 1, [["Earth"]])), "Earth").kind, "Home planet");
+});
+
+test("each entry points at its own flag's icon in a shared photo", () => {
+  const v = view(photo("a", 1, [["Peru"], ["United States"], ["Brazil"]]));
+  assert.deepEqual([entry(v, "Peru").icon, entry(v, "Brazil").icon], [0, 2]);
+});
+
+test("every piece of artwork in the index exists, and beats VEXIL's version", () => {
+  const fs = require("fs"), path = require("path");
+  const art = require("../art/index.json");
+  for (const [name, a] of Object.entries(art)) {
+    if (a.file) assert.ok(fs.existsSync(path.join(__dirname, "../art", a.file)), name);
+    assert.ok(a.source, name);
+  }
+  const p = { id: "p", status: "published", takenAt: 0, flags: [{ name: "Poland", vexilId: "sovereign-states/Poland", role: "main" }] };
+  assert.equal(require("../lib/quest").buildEntries({ p })[0].official, `/art/${art.Poland.file}`);
+});
+
+test("long photos are trimmed to the stretch with the flag, others evenly", () => {
+  const { cropFor } = require("../lib/store");
+  assert.deepEqual(cropFor(0.45, [1, 7]), { full: 0.45, shape: 0.45 / 0.6, focus: "50% 25%" });
+  assert.deepEqual(cropFor(2, [0, 8]), { full: 2, shape: 1.6, focus: "0% 50%" });
+  assert.equal(cropFor(0.45).shape, 0.75);
+  assert.equal(cropFor(1.33).shape, 1.33);
+});
+
+test("the public build takes only the files its entries use", () => {
+  const { siteFiles } = require("../scripts/build");
+  const photo = (id) => ({ id });
+  const files = Object.keys(siteFiles({
+    entries: [
+      { official: "/vexil/images/x/Sk%C3%A5ne.svg", icon: 0, photo: photo("a") },
+      { official: "/art/b.svg", icon: 0, photo: photo("b") },
+      { official: null, icon: 1, photo: photo("c") },
+    ],
+  }));
+  for (const f of ["vexil/images/x/Skåne.svg", "art/b.svg", "photos/a-small.jpg", "photos/b-large.jpg", "photos/c-icon1.jpg"]) {
+    assert.ok(files.includes(f), f);
+  }
+  assert.ok(!files.some((f) => /^(data|frozen|api|lib|\.env)/.test(f)));
+  assert.ok(!files.includes("photos/a-icon0.jpg"));
+});

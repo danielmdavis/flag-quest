@@ -1,0 +1,6157 @@
+[
+ {
+  "id": "sovereign-states/Afghanistan",
+  "name": "Afghanistan",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_Taliban.svg"
+ },
+ {
+  "id": "sovereign-states/Albania",
+  "name": "Albania",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Albania.svg"
+ },
+ {
+  "id": "sovereign-states/Algeria",
+  "name": "Algeria",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Algeria.svg"
+ },
+ {
+  "id": "sovereign-states/Andorra",
+  "name": "Andorra",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Andorra.svg"
+ },
+ {
+  "id": "sovereign-states/Angola",
+  "name": "Angola",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Angola.svg"
+ },
+ {
+  "id": "sovereign-states/Antigua and Barbuda",
+  "name": "Antigua and Barbuda",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Antigua_and_Barbuda.svg"
+ },
+ {
+  "id": "sovereign-states/Argentina",
+  "name": "Argentina",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Argentina.svg"
+ },
+ {
+  "id": "sovereign-states/Armenia",
+  "name": "Armenia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Armenia.svg"
+ },
+ {
+  "id": "sovereign-states/Australia",
+  "name": "Australia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Australia_(converted).svg"
+ },
+ {
+  "id": "sovereign-states/Austria",
+  "name": "Austria",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Austria.svg"
+ },
+ {
+  "id": "sovereign-states/Azerbaijan",
+  "name": "Azerbaijan",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Azerbaijan.svg"
+ },
+ {
+  "id": "sovereign-states/The Bahamas",
+  "name": "The Bahamas",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_Bahamas.svg"
+ },
+ {
+  "id": "sovereign-states/Bahrain",
+  "name": "Bahrain",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Bahrain.svg"
+ },
+ {
+  "id": "sovereign-states/Bangladesh",
+  "name": "Bangladesh",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Bangladesh.svg"
+ },
+ {
+  "id": "sovereign-states/Barbados",
+  "name": "Barbados",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Barbados.svg"
+ },
+ {
+  "id": "sovereign-states/Belarus",
+  "name": "Belarus",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Belarus.svg"
+ },
+ {
+  "id": "sovereign-states/Belgium",
+  "name": "Belgium",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Belgium.svg"
+ },
+ {
+  "id": "sovereign-states/Belize",
+  "name": "Belize",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Belize.svg"
+ },
+ {
+  "id": "sovereign-states/Benin",
+  "name": "Benin",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Benin.svg"
+ },
+ {
+  "id": "sovereign-states/Bhutan",
+  "name": "Bhutan",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Bhutan.svg"
+ },
+ {
+  "id": "sovereign-states/Bolivia",
+  "name": "Bolivia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Bandera_de_Bolivia_(Estado).svg"
+ },
+ {
+  "id": "sovereign-states/Bosnia and Herzegovina",
+  "name": "Bosnia and Herzegovina",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Bosnia_and_Herzegovina.svg"
+ },
+ {
+  "id": "sovereign-states/Botswana",
+  "name": "Botswana",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Botswana.svg"
+ },
+ {
+  "id": "sovereign-states/Brazil",
+  "name": "Brazil",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Brazil.svg"
+ },
+ {
+  "id": "sovereign-states/Brunei",
+  "name": "Brunei",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Brunei.svg"
+ },
+ {
+  "id": "sovereign-states/Bulgaria",
+  "name": "Bulgaria",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Bulgaria.svg"
+ },
+ {
+  "id": "sovereign-states/Burkina Faso",
+  "name": "Burkina Faso",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Burkina_Faso.svg"
+ },
+ {
+  "id": "sovereign-states/Burundi",
+  "name": "Burundi",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Burundi.svg"
+ },
+ {
+  "id": "sovereign-states/Cambodia",
+  "name": "Cambodia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Cambodia.svg"
+ },
+ {
+  "id": "sovereign-states/Cameroon",
+  "name": "Cameroon",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Cameroon.svg"
+ },
+ {
+  "id": "sovereign-states/Canada",
+  "name": "Canada",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Canada_(Pantone).svg"
+ },
+ {
+  "id": "sovereign-states/Cape Verde",
+  "name": "Cape Verde",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Cape_Verde_(3-2).svg"
+ },
+ {
+  "id": "sovereign-states/Central African Republic",
+  "name": "Central African Republic",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_Central_African_Republic.svg"
+ },
+ {
+  "id": "sovereign-states/Chad",
+  "name": "Chad",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Chad.svg"
+ },
+ {
+  "id": "sovereign-states/Chile",
+  "name": "Chile",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Chile.svg"
+ },
+ {
+  "id": "sovereign-states/China",
+  "name": "China",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_People's_Republic_of_China.svg"
+ },
+ {
+  "id": "sovereign-states/Colombia",
+  "name": "Colombia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Colombia.svg"
+ },
+ {
+  "id": "sovereign-states/Comoros",
+  "name": "Comoros",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_Comoros.svg"
+ },
+ {
+  "id": "sovereign-states/Democratic Republic of the Congo",
+  "name": "Democratic Republic of the Congo",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_Democratic_Republic_of_the_Congo.svg"
+ },
+ {
+  "id": "sovereign-states/Republic of the Congo",
+  "name": "Republic of the Congo",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_Republic_of_the_Congo.svg"
+ },
+ {
+  "id": "sovereign-states/Costa Rica",
+  "name": "Costa Rica",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Costa_Rica_(state).svg"
+ },
+ {
+  "id": "sovereign-states/Croatia",
+  "name": "Croatia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Croatia.svg"
+ },
+ {
+  "id": "sovereign-states/Cuba",
+  "name": "Cuba",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Cuba.svg"
+ },
+ {
+  "id": "sovereign-states/Cyprus",
+  "name": "Cyprus",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Cyprus.svg"
+ },
+ {
+  "id": "sovereign-states/Czech Republic",
+  "name": "Czech Republic",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_Czech_Republic.svg"
+ },
+ {
+  "id": "sovereign-states/Denmark",
+  "name": "Denmark",
+  "category": "Sovereign states",
+  "aliases": [
+   "Danish Realm"
+  ],
+  "image": "images/sovereign-states/Flag_of_Denmark.svg"
+ },
+ {
+  "id": "sovereign-states/Djibouti",
+  "name": "Djibouti",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Djibouti.svg"
+ },
+ {
+  "id": "sovereign-states/Dominica",
+  "name": "Dominica",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Dominica.svg"
+ },
+ {
+  "id": "sovereign-states/Dominican Republic",
+  "name": "Dominican Republic",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_Dominican_Republic.svg"
+ },
+ {
+  "id": "sovereign-states/Ecuador",
+  "name": "Ecuador",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Ecuador.svg"
+ },
+ {
+  "id": "sovereign-states/Egypt",
+  "name": "Egypt",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Egypt.svg"
+ },
+ {
+  "id": "sovereign-states/El Salvador",
+  "name": "El Salvador",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_El_Salvador.svg"
+ },
+ {
+  "id": "sovereign-states/Equatorial Guinea",
+  "name": "Equatorial Guinea",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Equatorial_Guinea.svg"
+ },
+ {
+  "id": "sovereign-states/Eritrea",
+  "name": "Eritrea",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Eritrea.svg"
+ },
+ {
+  "id": "sovereign-states/Estonia",
+  "name": "Estonia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Estonia.svg"
+ },
+ {
+  "id": "sovereign-states/Eswatini",
+  "name": "Eswatini",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Eswatini.svg"
+ },
+ {
+  "id": "sovereign-states/Ethiopia",
+  "name": "Ethiopia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Ethiopia.svg"
+ },
+ {
+  "id": "sovereign-states/Fiji",
+  "name": "Fiji",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Fiji.svg"
+ },
+ {
+  "id": "sovereign-states/Finland",
+  "name": "Finland",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Finland.svg"
+ },
+ {
+  "id": "sovereign-states/France",
+  "name": "France",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_France.svg"
+ },
+ {
+  "id": "sovereign-states/Gabon",
+  "name": "Gabon",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Gabon.svg"
+ },
+ {
+  "id": "sovereign-states/The Gambia",
+  "name": "The Gambia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_The_Gambia.svg"
+ },
+ {
+  "id": "sovereign-states/Georgia",
+  "name": "Georgia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Georgia.svg"
+ },
+ {
+  "id": "sovereign-states/Germany",
+  "name": "Germany",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Germany.svg"
+ },
+ {
+  "id": "sovereign-states/Ghana",
+  "name": "Ghana",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Ghana.svg"
+ },
+ {
+  "id": "sovereign-states/Greece",
+  "name": "Greece",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Greece.svg"
+ },
+ {
+  "id": "sovereign-states/Grenada",
+  "name": "Grenada",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Grenada.svg"
+ },
+ {
+  "id": "sovereign-states/Guatemala",
+  "name": "Guatemala",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Guatemala.svg"
+ },
+ {
+  "id": "sovereign-states/Guinea",
+  "name": "Guinea",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Guinea.svg"
+ },
+ {
+  "id": "sovereign-states/Guinea-Bissau",
+  "name": "Guinea-Bissau",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Guinea-Bissau.svg"
+ },
+ {
+  "id": "sovereign-states/Guyana",
+  "name": "Guyana",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Guyana.svg"
+ },
+ {
+  "id": "sovereign-states/Haiti",
+  "name": "Haiti",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Haiti.svg"
+ },
+ {
+  "id": "sovereign-states/Honduras",
+  "name": "Honduras",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Honduras_(1949–2022,_2026–present).svg"
+ },
+ {
+  "id": "sovereign-states/Hungary",
+  "name": "Hungary",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Hungary.svg"
+ },
+ {
+  "id": "sovereign-states/Iceland",
+  "name": "Iceland",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Iceland.svg"
+ },
+ {
+  "id": "sovereign-states/India",
+  "name": "India",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_India.svg"
+ },
+ {
+  "id": "sovereign-states/Indonesia",
+  "name": "Indonesia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Indonesia.svg"
+ },
+ {
+  "id": "sovereign-states/Iran",
+  "name": "Iran",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Iran.svg"
+ },
+ {
+  "id": "sovereign-states/Iraq",
+  "name": "Iraq",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Iraq.svg"
+ },
+ {
+  "id": "sovereign-states/Republic of Ireland",
+  "name": "Republic of Ireland",
+  "category": "Sovereign states",
+  "aliases": [
+   "Ireland"
+  ],
+  "image": "images/sovereign-states/Flag_of_Ireland.svg"
+ },
+ {
+  "id": "sovereign-states/Israel",
+  "name": "Israel",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Israel.svg"
+ },
+ {
+  "id": "sovereign-states/Italy",
+  "name": "Italy",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Italy.svg"
+ },
+ {
+  "id": "sovereign-states/Ivory Coast",
+  "name": "Ivory Coast",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Côte_d'Ivoire.svg"
+ },
+ {
+  "id": "sovereign-states/Jamaica",
+  "name": "Jamaica",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Jamaica.svg"
+ },
+ {
+  "id": "sovereign-states/Japan",
+  "name": "Japan",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Japan.svg"
+ },
+ {
+  "id": "sovereign-states/Jordan",
+  "name": "Jordan",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Jordan.svg"
+ },
+ {
+  "id": "sovereign-states/Kazakhstan",
+  "name": "Kazakhstan",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Kazakhstan.svg"
+ },
+ {
+  "id": "sovereign-states/Kenya",
+  "name": "Kenya",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Kenya.svg"
+ },
+ {
+  "id": "sovereign-states/Kiribati",
+  "name": "Kiribati",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Kiribati.svg"
+ },
+ {
+  "id": "sovereign-states/Kuwait",
+  "name": "Kuwait",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Kuwait.svg"
+ },
+ {
+  "id": "sovereign-states/Kyrgyzstan",
+  "name": "Kyrgyzstan",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Kyrgyzstan.svg"
+ },
+ {
+  "id": "sovereign-states/Laos",
+  "name": "Laos",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Laos.svg"
+ },
+ {
+  "id": "sovereign-states/Latvia",
+  "name": "Latvia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Latvia.svg"
+ },
+ {
+  "id": "sovereign-states/Lebanon",
+  "name": "Lebanon",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Lebanon.svg"
+ },
+ {
+  "id": "sovereign-states/Lesotho",
+  "name": "Lesotho",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Lesotho.svg"
+ },
+ {
+  "id": "sovereign-states/Liberia",
+  "name": "Liberia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Liberia.svg"
+ },
+ {
+  "id": "sovereign-states/Libya",
+  "name": "Libya",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Libya.svg"
+ },
+ {
+  "id": "sovereign-states/Liechtenstein",
+  "name": "Liechtenstein",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Liechtenstein.svg"
+ },
+ {
+  "id": "sovereign-states/Lithuania",
+  "name": "Lithuania",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Lithuania.svg"
+ },
+ {
+  "id": "sovereign-states/Luxembourg",
+  "name": "Luxembourg",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Luxembourg.svg"
+ },
+ {
+  "id": "sovereign-states/Madagascar",
+  "name": "Madagascar",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Madagascar.svg"
+ },
+ {
+  "id": "sovereign-states/Malawi",
+  "name": "Malawi",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Malawi.svg"
+ },
+ {
+  "id": "sovereign-states/Malaysia",
+  "name": "Malaysia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Malaysia.svg"
+ },
+ {
+  "id": "sovereign-states/Maldives",
+  "name": "Maldives",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Maldives.svg"
+ },
+ {
+  "id": "sovereign-states/Mali",
+  "name": "Mali",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Mali.svg"
+ },
+ {
+  "id": "sovereign-states/Malta",
+  "name": "Malta",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Malta.svg"
+ },
+ {
+  "id": "sovereign-states/Marshall Islands",
+  "name": "Marshall Islands",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_Marshall_Islands.svg"
+ },
+ {
+  "id": "sovereign-states/Mauritania",
+  "name": "Mauritania",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Mauritania.svg"
+ },
+ {
+  "id": "sovereign-states/Mauritius",
+  "name": "Mauritius",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Mauritius.svg"
+ },
+ {
+  "id": "sovereign-states/Mexico",
+  "name": "Mexico",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Mexico.svg"
+ },
+ {
+  "id": "sovereign-states/Federated States of Micronesia",
+  "name": "Federated States of Micronesia",
+  "category": "Sovereign states",
+  "aliases": [
+   "Micronesia"
+  ],
+  "image": "images/sovereign-states/Flag_of_the_Federated_States_of_Micronesia.svg"
+ },
+ {
+  "id": "sovereign-states/Moldova",
+  "name": "Moldova",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Moldova.svg"
+ },
+ {
+  "id": "sovereign-states/Monaco",
+  "name": "Monaco",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Monaco.svg"
+ },
+ {
+  "id": "sovereign-states/Mongolia",
+  "name": "Mongolia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Mongolia.svg"
+ },
+ {
+  "id": "sovereign-states/Montenegro",
+  "name": "Montenegro",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Montenegro.svg"
+ },
+ {
+  "id": "sovereign-states/Morocco",
+  "name": "Morocco",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Morocco.svg"
+ },
+ {
+  "id": "sovereign-states/Mozambique",
+  "name": "Mozambique",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Mozambique.svg"
+ },
+ {
+  "id": "sovereign-states/Myanmar",
+  "name": "Myanmar",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Myanmar.svg"
+ },
+ {
+  "id": "sovereign-states/Namibia",
+  "name": "Namibia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Namibia.svg"
+ },
+ {
+  "id": "sovereign-states/Nauru",
+  "name": "Nauru",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Nauru.svg"
+ },
+ {
+  "id": "sovereign-states/Nepal",
+  "name": "Nepal",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Nepal.svg"
+ },
+ {
+  "id": "sovereign-states/Netherlands",
+  "name": "Netherlands",
+  "category": "Sovereign states",
+  "aliases": [
+   "Kingdom of the Netherlands"
+  ],
+  "image": "images/sovereign-states/Flag_of_the_Netherlands.svg"
+ },
+ {
+  "id": "sovereign-states/New Zealand",
+  "name": "New Zealand",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_New_Zealand.svg"
+ },
+ {
+  "id": "sovereign-states/Nicaragua",
+  "name": "Nicaragua",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Nicaragua.svg"
+ },
+ {
+  "id": "sovereign-states/Niger",
+  "name": "Niger",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Niger.svg"
+ },
+ {
+  "id": "sovereign-states/Nigeria",
+  "name": "Nigeria",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Nigeria.svg"
+ },
+ {
+  "id": "sovereign-states/North Korea",
+  "name": "North Korea",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_North_Korea_(Naenara_Oct_2026).svg"
+ },
+ {
+  "id": "sovereign-states/North Macedonia",
+  "name": "North Macedonia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_North_Macedonia.svg"
+ },
+ {
+  "id": "sovereign-states/Norway",
+  "name": "Norway",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Norway.svg"
+ },
+ {
+  "id": "sovereign-states/Oman",
+  "name": "Oman",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Oman.svg"
+ },
+ {
+  "id": "sovereign-states/Pakistan",
+  "name": "Pakistan",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Pakistan.svg"
+ },
+ {
+  "id": "sovereign-states/Palau",
+  "name": "Palau",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Palau.svg"
+ },
+ {
+  "id": "sovereign-states/Palestine",
+  "name": "Palestine",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Palestine.svg"
+ },
+ {
+  "id": "sovereign-states/Panama",
+  "name": "Panama",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Panama.svg"
+ },
+ {
+  "id": "sovereign-states/Papua New Guinea",
+  "name": "Papua New Guinea",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Papua_New_Guinea.svg"
+ },
+ {
+  "id": "sovereign-states/Paraguay",
+  "name": "Paraguay",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Paraguay.svg"
+ },
+ {
+  "id": "sovereign-states/Peru",
+  "name": "Peru",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Peru.svg"
+ },
+ {
+  "id": "sovereign-states/Philippines",
+  "name": "Philippines",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_Philippines.svg"
+ },
+ {
+  "id": "sovereign-states/Poland",
+  "name": "Poland",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Poland.svg"
+ },
+ {
+  "id": "sovereign-states/Portugal",
+  "name": "Portugal",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Portugal_(official).svg"
+ },
+ {
+  "id": "sovereign-states/Qatar",
+  "name": "Qatar",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Qatar.svg"
+ },
+ {
+  "id": "sovereign-states/Romania",
+  "name": "Romania",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Romania.svg"
+ },
+ {
+  "id": "sovereign-states/Russia",
+  "name": "Russia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Russia.svg"
+ },
+ {
+  "id": "sovereign-states/Rwanda",
+  "name": "Rwanda",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Rwanda.svg"
+ },
+ {
+  "id": "sovereign-states/Saint Kitts and Nevis",
+  "name": "Saint Kitts and Nevis",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Saint_Kitts_and_Nevis.svg"
+ },
+ {
+  "id": "sovereign-states/Saint Lucia",
+  "name": "Saint Lucia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Saint_Lucia.svg"
+ },
+ {
+  "id": "sovereign-states/Saint Vincent and the Grenadines",
+  "name": "Saint Vincent and the Grenadines",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Saint_Vincent_and_the_Grenadines.svg"
+ },
+ {
+  "id": "sovereign-states/Samoa",
+  "name": "Samoa",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Samoa.svg"
+ },
+ {
+  "id": "sovereign-states/San Marino",
+  "name": "San Marino",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_San_Marino.svg"
+ },
+ {
+  "id": "sovereign-states/São Tomé and Príncipe",
+  "name": "São Tomé and Príncipe",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_São_Tomé_and_Príncipe.svg"
+ },
+ {
+  "id": "sovereign-states/Saudi Arabia",
+  "name": "Saudi Arabia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Saudi_Arabia.svg"
+ },
+ {
+  "id": "sovereign-states/Senegal",
+  "name": "Senegal",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Senegal.svg"
+ },
+ {
+  "id": "sovereign-states/Serbia",
+  "name": "Serbia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Serbia.svg"
+ },
+ {
+  "id": "sovereign-states/Seychelles",
+  "name": "Seychelles",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Seychelles.svg"
+ },
+ {
+  "id": "sovereign-states/Sierra Leone",
+  "name": "Sierra Leone",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Sierra_Leone.svg"
+ },
+ {
+  "id": "sovereign-states/Singapore",
+  "name": "Singapore",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Singapore.svg"
+ },
+ {
+  "id": "sovereign-states/Slovakia",
+  "name": "Slovakia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Slovakia.svg"
+ },
+ {
+  "id": "sovereign-states/Slovenia",
+  "name": "Slovenia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Slovenia.svg"
+ },
+ {
+  "id": "sovereign-states/Solomon Islands",
+  "name": "Solomon Islands",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_Solomon_Islands.svg"
+ },
+ {
+  "id": "sovereign-states/Somalia",
+  "name": "Somalia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Somalia.svg"
+ },
+ {
+  "id": "sovereign-states/South Africa",
+  "name": "South Africa",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_South_Africa.svg"
+ },
+ {
+  "id": "sovereign-states/South Korea",
+  "name": "South Korea",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_South_Korea.svg"
+ },
+ {
+  "id": "sovereign-states/South Sudan",
+  "name": "South Sudan",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_South_Sudan.svg"
+ },
+ {
+  "id": "sovereign-states/Spain",
+  "name": "Spain",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_Kingdom_of_Spain.svg"
+ },
+ {
+  "id": "sovereign-states/Sri Lanka",
+  "name": "Sri Lanka",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Sri_Lanka.svg"
+ },
+ {
+  "id": "sovereign-states/Sudan",
+  "name": "Sudan",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Sudan.svg"
+ },
+ {
+  "id": "sovereign-states/Suriname",
+  "name": "Suriname",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Suriname.svg"
+ },
+ {
+  "id": "sovereign-states/Sweden",
+  "name": "Sweden",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Sweden.svg"
+ },
+ {
+  "id": "sovereign-states/Switzerland",
+  "name": "Switzerland",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Switzerland_(Pantone).svg"
+ },
+ {
+  "id": "sovereign-states/Syria",
+  "name": "Syria",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Syria_(2025-).svg"
+ },
+ {
+  "id": "sovereign-states/Tajikistan",
+  "name": "Tajikistan",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Tajikistan.svg"
+ },
+ {
+  "id": "sovereign-states/Tanzania",
+  "name": "Tanzania",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Tanzania.svg"
+ },
+ {
+  "id": "sovereign-states/Thailand",
+  "name": "Thailand",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Thailand.svg"
+ },
+ {
+  "id": "sovereign-states/Timor-Leste",
+  "name": "Timor-Leste",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_East_Timor.svg"
+ },
+ {
+  "id": "sovereign-states/Togo",
+  "name": "Togo",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Togo.svg"
+ },
+ {
+  "id": "sovereign-states/Tonga",
+  "name": "Tonga",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Tonga.svg"
+ },
+ {
+  "id": "sovereign-states/Trinidad and Tobago",
+  "name": "Trinidad and Tobago",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Trinidad_and_Tobago.svg"
+ },
+ {
+  "id": "sovereign-states/Tunisia",
+  "name": "Tunisia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Tunisia.svg"
+ },
+ {
+  "id": "sovereign-states/Turkey",
+  "name": "Turkey",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Turkey.svg"
+ },
+ {
+  "id": "sovereign-states/Turkmenistan",
+  "name": "Turkmenistan",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Turkmenistan.svg"
+ },
+ {
+  "id": "sovereign-states/Tuvalu",
+  "name": "Tuvalu",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Tuvalu.svg"
+ },
+ {
+  "id": "sovereign-states/Uganda",
+  "name": "Uganda",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Uganda.svg"
+ },
+ {
+  "id": "sovereign-states/Ukraine",
+  "name": "Ukraine",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Ukraine.svg"
+ },
+ {
+  "id": "sovereign-states/United Arab Emirates",
+  "name": "United Arab Emirates",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_United_Arab_Emirates.svg"
+ },
+ {
+  "id": "sovereign-states/United Kingdom",
+  "name": "United Kingdom",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_United_Kingdom_(1-2).svg"
+ },
+ {
+  "id": "sovereign-states/United States",
+  "name": "United States",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_the_United_States_(DDD-F-416E_specifications).svg"
+ },
+ {
+  "id": "sovereign-states/Uruguay",
+  "name": "Uruguay",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Uruguay.svg"
+ },
+ {
+  "id": "sovereign-states/Uzbekistan",
+  "name": "Uzbekistan",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Uzbekistan.svg"
+ },
+ {
+  "id": "sovereign-states/Vanuatu",
+  "name": "Vanuatu",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Vanuatu_(official).svg"
+ },
+ {
+  "id": "sovereign-states/Vatican City",
+  "name": "Vatican City",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Vatican_City_(2023–present).svg"
+ },
+ {
+  "id": "sovereign-states/Venezuela",
+  "name": "Venezuela",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Venezuela.svg"
+ },
+ {
+  "id": "sovereign-states/Vietnam",
+  "name": "Vietnam",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Vietnam.svg"
+ },
+ {
+  "id": "sovereign-states/Yemen",
+  "name": "Yemen",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Yemen.svg"
+ },
+ {
+  "id": "sovereign-states/Zambia",
+  "name": "Zambia",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Zambia.svg"
+ },
+ {
+  "id": "sovereign-states/Zimbabwe",
+  "name": "Zimbabwe",
+  "category": "Sovereign states",
+  "aliases": [],
+  "image": "images/sovereign-states/Flag_of_Zimbabwe.svg"
+ },
+ {
+  "id": "dependent-territories/Christmas Island",
+  "name": "Christmas Island",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Christmas_Island.svg"
+ },
+ {
+  "id": "dependent-territories/Norfolk Island",
+  "name": "Norfolk Island",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Norfolk_Island.svg"
+ },
+ {
+  "id": "dependent-territories/Hong Kong",
+  "name": "Hong Kong",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Hong_Kong.svg"
+ },
+ {
+  "id": "dependent-territories/Macau",
+  "name": "Macau",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Macau.svg"
+ },
+ {
+  "id": "dependent-territories/Faroe Islands",
+  "name": "Faroe Islands",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_the_Faroe_Islands.svg"
+ },
+ {
+  "id": "dependent-territories/Greenland",
+  "name": "Greenland",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Greenland.svg"
+ },
+ {
+  "id": "dependent-territories/Åland",
+  "name": "Åland",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Åland.svg"
+ },
+ {
+  "id": "dependent-territories/French Guiana",
+  "name": "French Guiana",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_French_Guiana.svg"
+ },
+ {
+  "id": "dependent-territories/Guadeloupe",
+  "name": "Guadeloupe",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Unofficial_flag_of_Guadeloupe_(local).svg"
+ },
+ {
+  "id": "dependent-territories/Mayotte",
+  "name": "Mayotte",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Mayotte_(Local).svg"
+ },
+ {
+  "id": "dependent-territories/Martinique",
+  "name": "Martinique",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag-of-Martinique.svg"
+ },
+ {
+  "id": "dependent-territories/Réunion",
+  "name": "Réunion",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Proposed_flag_of_Réunion_(VAR).svg"
+ },
+ {
+  "id": "dependent-territories/French Polynesia",
+  "name": "French Polynesia",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_French_Polynesia.svg"
+ },
+ {
+  "id": "dependent-territories/Saint Barthélemy",
+  "name": "Saint Barthélemy",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Saint_Barthélemy_(Local).svg"
+ },
+ {
+  "id": "dependent-territories/Saint Pierre and Miquelon",
+  "name": "Saint Pierre and Miquelon",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Saint-Pierre_and_Miquelon.svg"
+ },
+ {
+  "id": "dependent-territories/Wallis and Futuna",
+  "name": "Wallis and Futuna",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Wallis_and_Futuna.svg"
+ },
+ {
+  "id": "dependent-territories/New Caledonia",
+  "name": "New Caledonia",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_FLNKS.svg"
+ },
+ {
+  "id": "dependent-territories/French Southern and Antarctic Lands",
+  "name": "French Southern and Antarctic Lands",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_the_French_Southern_and_Antarctic_Lands.svg"
+ },
+ {
+  "id": "dependent-territories/Aruba",
+  "name": "Aruba",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Aruba.svg"
+ },
+ {
+  "id": "dependent-territories/Curaçao",
+  "name": "Curaçao",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Curaçao.svg"
+ },
+ {
+  "id": "dependent-territories/Sint Maarten",
+  "name": "Sint Maarten",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Sint_Maarten.svg"
+ },
+ {
+  "id": "dependent-territories/Bonaire",
+  "name": "Bonaire",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Bonaire.svg"
+ },
+ {
+  "id": "dependent-territories/Sint Eustatius",
+  "name": "Sint Eustatius",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Sint_Eustatius.svg"
+ },
+ {
+  "id": "dependent-territories/Saba",
+  "name": "Saba",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Saba.svg"
+ },
+ {
+  "id": "dependent-territories/Cook Islands",
+  "name": "Cook Islands",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_the_Cook_Islands.svg"
+ },
+ {
+  "id": "dependent-territories/Niue",
+  "name": "Niue",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Niue.svg"
+ },
+ {
+  "id": "dependent-territories/Tokelau",
+  "name": "Tokelau",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Tokelau.svg"
+ },
+ {
+  "id": "dependent-territories/Anguilla",
+  "name": "Anguilla",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Anguilla.svg"
+ },
+ {
+  "id": "dependent-territories/Bermuda",
+  "name": "Bermuda",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Bermuda.svg"
+ },
+ {
+  "id": "dependent-territories/British Antarctic Territory",
+  "name": "British Antarctic Territory",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_the_British_Antarctic_Territory.svg"
+ },
+ {
+  "id": "dependent-territories/British Virgin Islands",
+  "name": "British Virgin Islands",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_the_British_Virgin_Islands.svg"
+ },
+ {
+  "id": "dependent-territories/Cayman Islands",
+  "name": "Cayman Islands",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_the_Cayman_Islands.svg"
+ },
+ {
+  "id": "dependent-territories/Falkland Islands",
+  "name": "Falkland Islands",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_the_Falkland_Islands.svg"
+ },
+ {
+  "id": "dependent-territories/Gibraltar",
+  "name": "Gibraltar",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Gibraltar.svg"
+ },
+ {
+  "id": "dependent-territories/Montserrat",
+  "name": "Montserrat",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Montserrat.svg"
+ },
+ {
+  "id": "dependent-territories/Pitcairn Islands",
+  "name": "Pitcairn Islands",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_the_Pitcairn_Islands.svg"
+ },
+ {
+  "id": "dependent-territories/South Georgia and the South Sandwich Islands",
+  "name": "South Georgia and the South Sandwich Islands",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_South_Georgia_and_the_South_Sandwich_Islands.svg"
+ },
+ {
+  "id": "dependent-territories/Turks and Caicos Islands",
+  "name": "Turks and Caicos Islands",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_the_Turks_and_Caicos_Islands.svg"
+ },
+ {
+  "id": "dependent-territories/Saint Helena",
+  "name": "Saint Helena",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Saint_Helena.svg"
+ },
+ {
+  "id": "dependent-territories/Ascension Island",
+  "name": "Ascension Island",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Ascension_Island.svg"
+ },
+ {
+  "id": "dependent-territories/Tristan da Cunha",
+  "name": "Tristan da Cunha",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Tristan_da_Cunha.svg"
+ },
+ {
+  "id": "dependent-territories/Guernsey",
+  "name": "Guernsey",
+  "category": "Dependent territories",
+  "aliases": [
+   "Bailiwick of Guernsey"
+  ],
+  "image": "images/dependent-territories/Flag_of_Guernsey.svg"
+ },
+ {
+  "id": "dependent-territories/Isle of Man",
+  "name": "Isle of Man",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_the_Isle_of_Mann.svg"
+ },
+ {
+  "id": "dependent-territories/Jersey",
+  "name": "Jersey",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Jersey.svg"
+ },
+ {
+  "id": "dependent-territories/American Samoa",
+  "name": "American Samoa",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_American_Samoa.svg"
+ },
+ {
+  "id": "dependent-territories/Guam",
+  "name": "Guam",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Guam.svg"
+ },
+ {
+  "id": "dependent-territories/Northern Mariana Islands",
+  "name": "Northern Mariana Islands",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_the_Northern_Mariana_Islands.svg"
+ },
+ {
+  "id": "dependent-territories/Puerto Rico",
+  "name": "Puerto Rico",
+  "category": "Dependent territories",
+  "aliases": [],
+  "image": "images/dependent-territories/Flag_of_Puerto_Rico.svg"
+ },
+ {
+  "id": "dependent-territories/United States Virgin Islands",
+  "name": "United States Virgin Islands",
+  "category": "Dependent territories",
+  "aliases": [
+   "U.S. Virgin Islands"
+  ],
+  "image": "images/dependent-territories/Flag_of_the_United_States_Virgin_Islands.svg"
+ },
+ {
+  "id": "dependent-territories/British Indian Ocean Territory",
+  "name": "British Indian Ocean Territory",
+  "category": "Dependent territories",
+  "aliases": [
+   "BIOT",
+   "Chagos Archipelago"
+  ],
+  "image": "images/dependent-territories/Flag_of_the_British_Indian_Ocean_Territory_2025.svg"
+ },
+ {
+  "id": "dependent-territories/Orkney",
+  "name": "Orkney",
+  "category": "Dependent territories",
+  "aliases": [
+   "Orkney Islands"
+  ],
+  "image": "images/dependent-territories/2007_Flag_of_Orkney.svg"
+ },
+ {
+  "id": "dependent-territories/Shetland",
+  "name": "Shetland",
+  "category": "Dependent territories",
+  "aliases": [
+   "Shetland Islands"
+  ],
+  "image": "images/dependent-territories/Flag_of_Shetland.svg"
+ },
+ {
+  "id": "limited-recognition/Abkhazia",
+  "name": "Abkhazia",
+  "category": "States with limited recognition",
+  "aliases": [],
+  "image": "images/limited-recognition/Flag_of_the_Republic_of_Abkhazia.svg"
+ },
+ {
+  "id": "limited-recognition/Kosovo",
+  "name": "Kosovo",
+  "category": "States with limited recognition",
+  "aliases": [],
+  "image": "images/limited-recognition/Flag_of_Kosovo.svg"
+ },
+ {
+  "id": "limited-recognition/Northern Cyprus",
+  "name": "Northern Cyprus",
+  "category": "States with limited recognition",
+  "aliases": [],
+  "image": "images/limited-recognition/Flag_of_the_Turkish_Republic_of_Northern_Cyprus.svg"
+ },
+ {
+  "id": "limited-recognition/Sahrawi Arab Democratic Republic",
+  "name": "Sahrawi Arab Democratic Republic",
+  "category": "States with limited recognition",
+  "aliases": [],
+  "image": "images/limited-recognition/Flag_of_the_Sahrawi_Arab_Democratic_Republic.svg"
+ },
+ {
+  "id": "limited-recognition/Somaliland",
+  "name": "Somaliland",
+  "category": "States with limited recognition",
+  "aliases": [],
+  "image": "images/limited-recognition/Flag_of_Somaliland.svg"
+ },
+ {
+  "id": "limited-recognition/South Ossetia",
+  "name": "South Ossetia",
+  "category": "States with limited recognition",
+  "aliases": [],
+  "image": "images/limited-recognition/Flag_of_South_Ossetia.svg"
+ },
+ {
+  "id": "limited-recognition/Taiwan",
+  "name": "Taiwan",
+  "category": "States with limited recognition",
+  "aliases": [],
+  "image": "images/limited-recognition/Flag_of_the_Republic_of_China.svg"
+ },
+ {
+  "id": "unrecognized-states/Transnistria",
+  "name": "Transnistria",
+  "category": "Unrecognized states",
+  "aliases": [],
+  "image": "images/unrecognized-states/Flag_of_Transnistria_(state).svg"
+ },
+ {
+  "id": "unrecognized-states/Kurdistan Region",
+  "name": "Kurdistan Region",
+  "category": "Unrecognized states",
+  "aliases": [
+   "Iraqi Kurdistan",
+   "Kurdistan"
+  ],
+  "image": "images/unrecognized-states/Flag_of_Kurdistan.svg"
+ },
+ {
+  "id": "unrecognized-states/Puntland",
+  "name": "Puntland",
+  "category": "Unrecognized states",
+  "aliases": [],
+  "image": "images/unrecognized-states/Flag_of_Puntland.svg"
+ },
+ {
+  "id": "unrecognized-states/Wa State",
+  "name": "Wa State",
+  "category": "Unrecognized states",
+  "aliases": [
+   "Wa"
+  ],
+  "image": "images/unrecognized-states/Flag_of_Wa_State.svg"
+ },
+ {
+  "id": "unrecognized-states/Ambazonia",
+  "name": "Ambazonia",
+  "category": "Unrecognized states",
+  "aliases": [],
+  "image": "images/unrecognized-states/Flag_of_the_Federal_Republic_of_Southern_Cameroons.svg"
+ },
+ {
+  "id": "former-states/Orange Free State",
+  "name": "Orange Free State",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Orange_Free_State.svg"
+ },
+ {
+  "id": "former-states/South African Republic",
+  "name": "South African Republic",
+  "category": "Former states",
+  "aliases": [
+   "Transvaal",
+   "Transvaal Republic",
+   "ZAR"
+  ],
+  "image": "images/historical/Flag_of_Transvaal.svg"
+ },
+ {
+  "id": "former-states/Tanganyika",
+  "name": "Tanganyika",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Tanganyika_(1961–1964).svg"
+ },
+ {
+  "id": "former-states/People's Republic of Zanzibar",
+  "name": "People's Republic of Zanzibar",
+  "category": "Former states",
+  "aliases": [
+   "Zanzibar"
+  ],
+  "image": "images/historical/Flag_of_Zanzibar_(January-April_1964).svg"
+ },
+ {
+  "id": "former-states/Dominion of Newfoundland",
+  "name": "Dominion of Newfoundland",
+  "category": "Former states",
+  "aliases": [
+   "Newfoundland"
+  ],
+  "image": "images/historical/Flag_of_Newfoundland_(1904–1949).svg"
+ },
+ {
+  "id": "former-states/Emirate of Jabal Shammar",
+  "name": "Emirate of Jabal Shammar",
+  "category": "Former states",
+  "aliases": [
+   "Jabal Shammar",
+   "Emirate of Ha'il",
+   "Ha'il"
+  ],
+  "image": "images/historical/Flag_of_the_Emirate_of_Ha'il.svg"
+ },
+ {
+  "id": "former-states/Kingdom of Hejaz",
+  "name": "Kingdom of Hejaz",
+  "category": "Former states",
+  "aliases": [
+   "Hejaz",
+   "Hijaz"
+  ],
+  "image": "images/historical/Flag_of_Hejaz_(1920).svg"
+ },
+ {
+  "id": "former-states/Sultanate of Nejd",
+  "name": "Sultanate of Nejd",
+  "category": "Former states",
+  "aliases": [
+   "Nejd",
+   "Najd"
+  ],
+  "image": "images/historical/Flag_of_Nejd_(1921).svg"
+ },
+ {
+  "id": "former-states/Qing dynasty",
+  "name": "Qing dynasty",
+  "category": "Former states",
+  "aliases": [
+   "Qing",
+   "Qing China",
+   "Qing Empire",
+   "Great Qing"
+  ],
+  "image": "images/historical/Flag_of_China_(1889–1912).svg"
+ },
+ {
+  "id": "former-states/South Vietnam",
+  "name": "South Vietnam",
+  "category": "Former states",
+  "aliases": [
+   "Republic of Vietnam"
+  ],
+  "image": "images/historical/Flag_of_South_Vietnam.svg"
+ },
+ {
+  "id": "former-states/South Yemen",
+  "name": "South Yemen",
+  "category": "Former states",
+  "aliases": [
+   "People's Democratic Republic of Yemen"
+  ],
+  "image": "images/historical/Flag_of_South_Yemen.svg"
+ },
+ {
+  "id": "former-states/United Arab Republic",
+  "name": "United Arab Republic",
+  "category": "Former states",
+  "aliases": [
+   "UAR"
+  ],
+  "image": "images/historical/Flag_of_the_United_Arab_Republic_(1958–1971),_Flag_of_Syria_(1980–2024).svg"
+ },
+ {
+  "id": "former-states/East Germany",
+  "name": "East Germany",
+  "category": "Former states",
+  "aliases": [
+   "German Democratic Republic",
+   "GDR",
+   "DDR"
+  ],
+  "image": "images/historical/Flag_of_East_Germany.svg"
+ },
+ {
+  "id": "former-states/Free State of Fiume",
+  "name": "Free State of Fiume",
+  "category": "Former states",
+  "aliases": [
+   "Fiume"
+  ],
+  "image": "images/historical/Flag_of_the_Free_State_of_Fiume.svg"
+ },
+ {
+  "id": "former-states/Second Spanish Republic",
+  "name": "Second Spanish Republic",
+  "category": "Former states",
+  "aliases": [
+   "Spanish Republic"
+  ],
+  "image": "images/historical/Flag_of_Spain_(1931–1939).svg"
+ },
+ {
+  "id": "former-states/Sweden-Norway",
+  "name": "Sweden-Norway",
+  "category": "Former states",
+  "aliases": [
+   "United Kingdoms of Sweden and Norway"
+  ],
+  "image": "images/historical/Swedish_civil_ensign_(1844–1905).svg"
+ },
+ {
+  "id": "former-states/Soviet Union",
+  "name": "Soviet Union",
+  "category": "Former states",
+  "aliases": [
+   "USSR",
+   "U.S.S.R.",
+   "Union of Soviet Socialist Republics"
+  ],
+  "image": "images/historical/Flag_of_the_Soviet_Union.svg"
+ },
+ {
+  "id": "former-states/Kingdom of Yugoslavia",
+  "name": "Kingdom of Yugoslavia",
+  "category": "Former states",
+  "aliases": [
+   "Yugoslavia"
+  ],
+  "image": "images/historical/Flag_of_Yugoslavia_(1918–1941).svg"
+ },
+ {
+  "id": "former-states/Socialist Federal Republic of Yugoslavia",
+  "name": "Socialist Federal Republic of Yugoslavia",
+  "category": "Former states",
+  "aliases": [
+   "SFR Yugoslavia",
+   "SFRY",
+   "Yugoslavia"
+  ],
+  "image": "images/historical/Flag_of_Yugoslavia_(1946-1992).svg"
+ },
+ {
+  "id": "former-dependent-territories/Ashanti Empire",
+  "name": "Ashanti Empire",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Ashanti",
+   "Asante",
+   "Asante Empire"
+  ],
+  "image": "images/historical/Flag_of_Ashanti.svg"
+ },
+ {
+  "id": "former-dependent-territories/Union of South Africa",
+  "name": "Union of South Africa",
+  "category": "Former dependent territories",
+  "aliases": [],
+  "image": "images/historical/Flag_of_South_Africa_(1928–1994,_dark_colors).svg"
+ },
+ {
+  "id": "former-dependent-territories/Sultanate of Zanzibar",
+  "name": "Sultanate of Zanzibar",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Zanzibar"
+  ],
+  "image": "images/historical/Flag_of_the_Sultanate_of_Zanzibar_(1963).svg"
+ },
+ {
+  "id": "former-dependent-territories/Saint Christopher-Nevis-Anguilla",
+  "name": "Saint Christopher-Nevis-Anguilla",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Saint Kitts-Nevis-Anguilla",
+   "St Kitts-Nevis-Anguilla"
+  ],
+  "image": "images/historical/Flag_of_Saint_Christopher-Nevis-Anguilla.svg"
+ },
+ {
+  "id": "former-dependent-territories/West Indies Federation",
+  "name": "West Indies Federation",
+  "category": "Former dependent territories",
+  "aliases": [
+   "West Indies",
+   "Federation of the West Indies"
+  ],
+  "image": "images/historical/Flag_of_the_West_Indies_Federation_(1958–1962).svg"
+ },
+ {
+  "id": "former-dependent-territories/Aceh Sultanate",
+  "name": "Aceh Sultanate",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Aceh"
+  ],
+  "image": "images/historical/Flag_of_the_Aceh_Sultanate.png"
+ },
+ {
+  "id": "former-dependent-territories/Kingdom of Champasak",
+  "name": "Kingdom of Champasak",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Champasak"
+  ],
+  "image": "images/historical/Flag_of_the_Kingdom_of_Champasak.svg"
+ },
+ {
+  "id": "former-dependent-territories/Hyderabad State",
+  "name": "Hyderabad State",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Hyderabad"
+  ],
+  "image": "images/historical/Asafia_flag_of_Hyderabad_State.svg"
+ },
+ {
+  "id": "former-dependent-territories/Kingdom of Luang Prabang",
+  "name": "Kingdom of Luang Prabang",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Luang Prabang"
+  ],
+  "image": "images/historical/Flag_of_the_Kingdom_of_Luang_Phrabang_(1707-1893).svg"
+ },
+ {
+  "id": "former-dependent-territories/Kingdom of Sikkim",
+  "name": "Kingdom of Sikkim",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Sikkim"
+  ],
+  "image": "images/historical/Flag_of_Sikkim_(1967-1975).svg"
+ },
+ {
+  "id": "former-dependent-territories/Federation of South Arabia",
+  "name": "Federation of South Arabia",
+  "category": "Former dependent territories",
+  "aliases": [
+   "South Arabia"
+  ],
+  "image": "images/historical/Flag_of_the_Federation_of_South_Arabia.svg"
+ },
+ {
+  "id": "former-dependent-territories/Sultanate of Sulu",
+  "name": "Sultanate of Sulu",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Sulu"
+  ],
+  "image": "images/historical/Late_19th_Century_Flag_of_Sulu.svg"
+ },
+ {
+  "id": "former-dependent-territories/Cretan State",
+  "name": "Cretan State",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Crete"
+  ],
+  "image": "images/historical/Flag_of_Cretan_State.svg"
+ },
+ {
+  "id": "former-dependent-territories/Free City of Danzig",
+  "name": "Free City of Danzig",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Danzig"
+  ],
+  "image": "images/historical/POL_Gdańsk_flag.svg"
+ },
+ {
+  "id": "former-dependent-territories/Saar Protectorate",
+  "name": "Saar Protectorate",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Saar"
+  ],
+  "image": "images/historical/Flag_of_Saar_(1947–1956).svg"
+ },
+ {
+  "id": "former-dependent-territories/Free Territory of Trieste",
+  "name": "Free Territory of Trieste",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Trieste"
+  ],
+  "image": "images/historical/Free_Territory_Trieste_Flag.svg"
+ },
+ {
+  "id": "former-dependent-territories/Kingdom of Rimatara",
+  "name": "Kingdom of Rimatara",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Rimatara"
+  ],
+  "image": "images/historical/Flag_of_the_Kingdom_of_Rimatara_1856-1891.svg"
+ },
+ {
+  "id": "former-dependent-territories/Kingdom of Rurutu",
+  "name": "Kingdom of Rurutu",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Rurutu"
+  ],
+  "image": "images/historical/Flag_of_Rurutu.svg"
+ },
+ {
+  "id": "former-subnational-units/Grand Duchy of Baden",
+  "name": "Grand Duchy of Baden",
+  "category": "Former subnational units",
+  "aliases": [
+   "Baden"
+  ],
+  "image": "images/historical/Flagge_Großherzogtum_Baden_(1891–1918).svg"
+ },
+ {
+  "id": "former-subnational-units/Kingdom of Bavaria",
+  "name": "Kingdom of Bavaria",
+  "category": "Former subnational units",
+  "aliases": [
+   "Bavaria"
+  ],
+  "image": "images/historical/Flag_of_Bavaria_(striped).svg"
+ },
+ {
+  "id": "former-subnational-units/Grand Duchy of Hesse",
+  "name": "Grand Duchy of Hesse",
+  "category": "Former subnational units",
+  "aliases": [
+   "Hesse"
+  ],
+  "image": "images/historical/Flagge_Großherzogtum_Hessen_ohne_Wappen.svg"
+ },
+ {
+  "id": "former-subnational-units/Kingdom of Prussia",
+  "name": "Kingdom of Prussia",
+  "category": "Former subnational units",
+  "aliases": [
+   "Prussia"
+  ],
+  "image": "images/historical/Flag_of_Prussia_(1892-1918).svg"
+ },
+ {
+  "id": "former-subnational-units/Kingdom of Saxony",
+  "name": "Kingdom of Saxony",
+  "category": "Former subnational units",
+  "aliases": [
+   "Saxony"
+  ],
+  "image": "images/historical/Flag_of_Saxony.svg"
+ },
+ {
+  "id": "former-subnational-units/Kingdom of Württemberg",
+  "name": "Kingdom of Württemberg",
+  "category": "Former subnational units",
+  "aliases": [
+   "Württemberg"
+  ],
+  "image": "images/historical/Flagge_Königreich_Württemberg.svg"
+ },
+ {
+  "id": "former-subnational-units/Russian SFSR",
+  "name": "Russian SFSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Russian Soviet Federative Socialist Republic",
+   "RSFSR"
+  ],
+  "image": "images/historical/Flag_of_the_Russian_Soviet_Federative_Socialist_Republic_(1954–1991).svg"
+ },
+ {
+  "id": "former-subnational-units/Ukrainian SSR",
+  "name": "Ukrainian SSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Ukrainian Soviet Socialist Republic",
+   "UkrSSR"
+  ],
+  "image": "images/historical/Flag_of_the_Ukrainian_Soviet_Socialist_Republic_(1949–1991).svg"
+ },
+ {
+  "id": "former-subnational-units/Byelorussian SSR",
+  "name": "Byelorussian SSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Byelorussian Soviet Socialist Republic",
+   "Belarusian SSR",
+   "BSSR",
+   "Byelorussia"
+  ],
+  "image": "images/historical/Flag_of_the_Byelorussian_Soviet_Socialist_Republic_(1951–1991).svg"
+ },
+ {
+  "id": "former-subnational-units/Uzbek SSR",
+  "name": "Uzbek SSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Uzbek Soviet Socialist Republic",
+   "Uzbekistan SSR"
+  ],
+  "image": "images/historical/Flag_of_the_Uzbek_Soviet_Socialist_Republic_(1952–1991).svg"
+ },
+ {
+  "id": "former-subnational-units/Kazakh SSR",
+  "name": "Kazakh SSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Kazakh Soviet Socialist Republic",
+   "Kazakhstan SSR"
+  ],
+  "image": "images/historical/Flag_of_the_Kazakh_Soviet_Socialist_Republic.svg"
+ },
+ {
+  "id": "former-subnational-units/Georgian SSR",
+  "name": "Georgian SSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Georgian Soviet Socialist Republic"
+  ],
+  "image": "images/historical/Flag_of_the_Georgian_Soviet_Socialist_Republic_(1951–1990).svg"
+ },
+ {
+  "id": "former-subnational-units/Azerbaijan SSR",
+  "name": "Azerbaijan SSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Azerbaijan Soviet Socialist Republic",
+   "Azerbaijani SSR"
+  ],
+  "image": "images/historical/Flag_of_the_Azerbaijan_Soviet_Socialist_Republic_(1952–1991).svg"
+ },
+ {
+  "id": "former-subnational-units/Lithuanian SSR",
+  "name": "Lithuanian SSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Lithuanian Soviet Socialist Republic"
+  ],
+  "image": "images/historical/Flag_of_the_Lithuanian_Soviet_Socialist_Republic_(1953–1988).svg"
+ },
+ {
+  "id": "former-subnational-units/Moldavian SSR",
+  "name": "Moldavian SSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Moldavian Soviet Socialist Republic",
+   "Moldovan SSR"
+  ],
+  "image": "images/historical/Flag_of_the_Moldavian_Soviet_Socialist_Republic_(1952–1990).svg"
+ },
+ {
+  "id": "former-subnational-units/Latvian SSR",
+  "name": "Latvian SSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Latvian Soviet Socialist Republic"
+  ],
+  "image": "images/historical/Flag_of_the_Latvian_Soviet_Socialist_Republic_(1953–1990).svg"
+ },
+ {
+  "id": "former-subnational-units/Kirghiz SSR",
+  "name": "Kirghiz SSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Kirghiz Soviet Socialist Republic",
+   "Kyrgyz SSR",
+   "Kirgiz SSR"
+  ],
+  "image": "images/historical/Flag_of_the_Kirghiz_Soviet_Socialist_Republic.svg"
+ },
+ {
+  "id": "former-subnational-units/Tajik SSR",
+  "name": "Tajik SSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Tajik Soviet Socialist Republic",
+   "Tajikistan SSR"
+  ],
+  "image": "images/historical/Flag_of_the_Tajik_Soviet_Socialist_Republic.svg"
+ },
+ {
+  "id": "former-subnational-units/Armenian SSR",
+  "name": "Armenian SSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Armenian Soviet Socialist Republic"
+  ],
+  "image": "images/historical/Flag_of_the_Armenian_Soviet_Socialist_Republic_(1952–1990).svg"
+ },
+ {
+  "id": "former-subnational-units/Turkmen SSR",
+  "name": "Turkmen SSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Turkmen Soviet Socialist Republic",
+   "Turkmenistan SSR"
+  ],
+  "image": "images/historical/Flag_of_the_Turkmen_Soviet_Socialist_Republic.svg"
+ },
+ {
+  "id": "former-subnational-units/Estonian SSR",
+  "name": "Estonian SSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Estonian Soviet Socialist Republic"
+  ],
+  "image": "images/historical/Flag_of_the_Estonian_Soviet_Socialist_Republic_(1953–1990).svg"
+ },
+ {
+  "id": "former-subnational-units/Karelo-Finnish SSR",
+  "name": "Karelo-Finnish SSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Karelo-Finnish Soviet Socialist Republic",
+   "Finnish SSR"
+  ],
+  "image": "images/historical/Flag_of_the_Karelo-Finnish_SSR.svg"
+ },
+ {
+  "id": "former-subnational-units/Transcaucasian SFSR",
+  "name": "Transcaucasian SFSR",
+  "category": "Former subnational units",
+  "aliases": [
+   "Transcaucasian Soviet Federative Socialist Republic",
+   "TSFSR"
+  ],
+  "image": "images/historical/Flag_of_the_Transcaucasian_SFSR.svg"
+ },
+ {
+  "id": "former-unrecognized/Artsakh",
+  "name": "Artsakh",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Republic of Artsakh",
+   "Nagorno-Karabakh"
+  ],
+  "image": "images/historical/Flag_of_Artsakh.svg"
+ },
+ {
+  "id": "former-unrecognized/Donetsk People's Republic",
+  "name": "Donetsk People's Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Donetsk",
+   "DPR"
+  ],
+  "image": "images/historical/Flag_of_Donetsk_People's_Republic.svg"
+ },
+ {
+  "id": "former-unrecognized/Luhansk People's Republic",
+  "name": "Luhansk People's Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Luhansk",
+   "Lugansk",
+   "LPR"
+  ],
+  "image": "images/historical/Flag_of_the_Luhansk_People's_Republic.svg"
+ },
+ {
+  "id": "former-unrecognized/Chechen Republic of Ichkeria",
+  "name": "Chechen Republic of Ichkeria",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Ichkeria",
+   "Chechnya"
+  ],
+  "image": "images/historical/Flag_of_Chechen_Republic_of_Ichkeria.svg"
+ },
+ {
+  "id": "former-unrecognized/Republic of Serbian Krajina",
+  "name": "Republic of Serbian Krajina",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Serbian Krajina",
+   "Krajina"
+  ],
+  "image": "images/historical/State_Flag_of_Serbian_Krajina_(1991).svg"
+ },
+ {
+  "id": "former-unrecognized/Azawad",
+  "name": "Azawad",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/MNLA_flag.svg"
+ },
+ {
+  "id": "former-unrecognized/Tamil Eelam",
+  "name": "Tamil Eelam",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Eelam"
+  ],
+  "image": "images/historical/Tamil_Eelam_Flag.svg"
+ },
+ {
+  "id": "former-unrecognized/Rojava",
+  "name": "Rojava",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "North and East Syria",
+   "Autonomous Administration of North and East Syria",
+   "AANES"
+  ],
+  "image": "images/historical/Flag_of_the_Democratic_Administration_of_North_and_East_Syria.svg"
+ },
+ {
+  "id": "former-unrecognized/Transkei",
+  "name": "Transkei",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Transkei.svg"
+ },
+ {
+  "id": "former-unrecognized/Bophuthatswana",
+  "name": "Bophuthatswana",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Bophuthatswana_(1972–1994).svg"
+ },
+ {
+  "id": "former-unrecognized/Venda",
+  "name": "Venda",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Venda_(1973–1994).svg"
+ },
+ {
+  "id": "former-unrecognized/Ciskei",
+  "name": "Ciskei",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Ciskei.svg"
+ },
+ {
+  "id": "former-unrecognized/Anjouan",
+  "name": "Anjouan",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "State of Anjouan"
+  ],
+  "image": "images/historical/Flag_of_Anjouan_(1997-2012).svg"
+ },
+ {
+  "id": "former-unrecognized/Biafra",
+  "name": "Biafra",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Republic of Biafra"
+  ],
+  "image": "images/historical/Flag_of_Biafra.svg"
+ },
+ {
+  "id": "former-unrecognized/Republic of Benin (1967)",
+  "name": "Republic of Benin (1967)",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Benin (1967)",
+   "Mid-Western Benin"
+  ],
+  "image": "images/historical/Flag_of_the_Republic_of_Benin.png"
+ },
+ {
+  "id": "former-unrecognized/Cabinda",
+  "name": "Cabinda",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Republic of Cabinda"
+  ],
+  "image": "images/historical/Flag_of_Cabinda_(FLEC_propose).svg"
+ },
+ {
+  "id": "former-unrecognized/Emirate of Cyrenaica",
+  "name": "Emirate of Cyrenaica",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Cyrenaica"
+  ],
+  "image": "images/historical/Flag_of_Cyrenaica.svg"
+ },
+ {
+  "id": "former-unrecognized/State of Katanga",
+  "name": "State of Katanga",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Katanga"
+  ],
+  "image": "images/historical/Flag_of_Katanga.svg"
+ },
+ {
+  "id": "former-unrecognized/Mohéli",
+  "name": "Mohéli",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Mwali"
+  ],
+  "image": "images/historical/Flag_of_Mohéli.svg"
+ },
+ {
+  "id": "former-unrecognized/Rhodesia",
+  "name": "Rhodesia",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Rhodesia_(1968–1979).svg"
+ },
+ {
+  "id": "former-unrecognized/Republic of the Rif",
+  "name": "Republic of the Rif",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Rif",
+   "Rif Republic"
+  ],
+  "image": "images/historical/Flag_of_the_Republic_of_the_Rif.svg"
+ },
+ {
+  "id": "former-unrecognized/South Kasai",
+  "name": "South Kasai",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_South_Kasai.svg"
+ },
+ {
+  "id": "former-unrecognized/Zimbabwe Rhodesia",
+  "name": "Zimbabwe Rhodesia",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Zimbabwe_Rhodesia_(1979).svg"
+ },
+ {
+  "id": "former-unrecognized/Republic of Acre",
+  "name": "Republic of Acre",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Acre"
+  ],
+  "image": "images/historical/Bandeira_da_Terceira_República_do_Acre.svg"
+ },
+ {
+  "id": "former-unrecognized/Republic of Anguilla",
+  "name": "Republic of Anguilla",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Anguilla"
+  ],
+  "image": "images/historical/Flag_of_Anguilla_(1967–1969).svg"
+ },
+ {
+  "id": "former-unrecognized/State of Burma",
+  "name": "State of Burma",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Burma"
+  ],
+  "image": "images/historical/Flag_of_Burma_1943.svg"
+ },
+ {
+  "id": "former-unrecognized/Alash Autonomy",
+  "name": "Alash Autonomy",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Alash Orda",
+   "Alash"
+  ],
+  "image": "images/historical/Flag_of_Alash_Autonomy.svg"
+ },
+ {
+  "id": "former-unrecognized/Azerbaijan People's Government",
+  "name": "Azerbaijan People's Government",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Azerbaijan People's Republic",
+   "Democratic Republic of Azerbaijan (1945)"
+  ],
+  "image": "images/historical/Flag_of_the_Azerbaijan_People's_Government.svg"
+ },
+ {
+  "id": "former-unrecognized/Chinese Soviet Republic",
+  "name": "Chinese Soviet Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Jiangxi Soviet",
+   "Chinese Soviet"
+  ],
+  "image": "images/historical/National_Flag_of_Chinese_Soviet_Republic.svg"
+ },
+ {
+  "id": "former-unrecognized/East Turkestan",
+  "name": "East Turkestan",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "East Turkestan Republic",
+   "East Turkistan"
+  ],
+  "image": "images/historical/Kokbayraq_flag.svg"
+ },
+ {
+  "id": "former-unrecognized/Far Eastern Republic",
+  "name": "Far Eastern Republic",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Far_Eastern_Republic.svg"
+ },
+ {
+  "id": "former-unrecognized/Green Ukraine",
+  "name": "Green Ukraine",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Green Wedge",
+   "Zeleny Klyn"
+  ],
+  "image": "images/historical/Flag_of_Green_Ukraine.svg"
+ },
+ {
+  "id": "former-unrecognized/Kingdom of Kurdistan",
+  "name": "Kingdom of Kurdistan",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Kingdom_of_Kurdistan_(1922-1924).svg"
+ },
+ {
+  "id": "former-unrecognized/Manchukuo",
+  "name": "Manchukuo",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Manchoukuo"
+  ],
+  "image": "images/historical/Flag_of_Manchukuo.svg"
+ },
+ {
+  "id": "former-unrecognized/Republic of Mahabad",
+  "name": "Republic of Mahabad",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Mahabad"
+  ],
+  "image": "images/historical/Flag_of_the_Republic_of_Mahabad.svg"
+ },
+ {
+  "id": "former-unrecognized/Mengjiang",
+  "name": "Mengjiang",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Mengkiang"
+  ],
+  "image": "images/historical/Flag_of_the_Mengjiang.svg"
+ },
+ {
+  "id": "former-unrecognized/Republic of Negros",
+  "name": "Republic of Negros",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Negros",
+   "Cantonal Republic of Negros"
+  ],
+  "image": "images/historical/Flag_of_the_Negros_Republic.svg"
+ },
+ {
+  "id": "former-unrecognized/Persian Socialist Soviet Republic",
+  "name": "Persian Socialist Soviet Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Soviet Republic of Gilan",
+   "Gilan Republic",
+   "Gilan"
+  ],
+  "image": "images/historical/Flag_of_Persian_Socialist_Soviet_Republic.svg"
+ },
+ {
+  "id": "former-unrecognized/Siberian Republic",
+  "name": "Siberian Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Siberia"
+  ],
+  "image": "images/historical/Flag_of_Siberia.svg"
+ },
+ {
+  "id": "former-unrecognized/Republic of South Maluku",
+  "name": "Republic of South Maluku",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "South Maluku",
+   "South Moluccas",
+   "RMS"
+  ],
+  "image": "images/historical/Flag_of_South_Moluccas.svg"
+ },
+ {
+  "id": "former-unrecognized/Tibet",
+  "name": "Tibet",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Tibet_(1916-1951).svg"
+ },
+ {
+  "id": "former-unrecognized/Transcaucasian Democratic Federative Republic",
+  "name": "Transcaucasian Democratic Federative Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Transcaucasian Federation",
+   "Transcaucasia"
+  ],
+  "image": "images/historical/Flag_of_the_Transcaucasian_Federation.svg"
+ },
+ {
+  "id": "former-unrecognized/Turkestan Autonomy",
+  "name": "Turkestan Autonomy",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Kokand Autonomy",
+   "Turkestan (Kokand) Autonomy",
+   "Kokand"
+  ],
+  "image": "images/historical/Flag_of_the_Turkestan_(Kokand)_Autonomy.svg"
+ },
+ {
+  "id": "former-unrecognized/Tuvan People's Republic",
+  "name": "Tuvan People's Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Tannu Tuva",
+   "Tuva"
+  ],
+  "image": "images/historical/Flag_of_the_Tuvan_People's_Republic_(1930).svg"
+ },
+ {
+  "id": "former-unrecognized/United Suvadive Republic",
+  "name": "United Suvadive Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Suvadive Republic",
+   "Suvadives"
+  ],
+  "image": "images/historical/Flag_of_the_United_Suvadive_Republic.svg"
+ },
+ {
+  "id": "former-unrecognized/Empire of Vietnam",
+  "name": "Empire of Vietnam",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Empire_of_Vietnam_(1945).svg"
+ },
+ {
+  "id": "former-unrecognized/Republic of Alsace-Lorraine",
+  "name": "Republic of Alsace-Lorraine",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Alsace-Lorraine"
+  ],
+  "image": "images/historical/Flag_of_the_Republic_of_Alsace-Lorraine.svg"
+ },
+ {
+  "id": "former-unrecognized/Catalan Republic",
+  "name": "Catalan Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Catalan State",
+   "Catalonia"
+  ],
+  "image": "images/historical/Flag_of_Catalonia.svg"
+ },
+ {
+  "id": "former-unrecognized/Crimean People's Republic",
+  "name": "Crimean People's Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Crimean Tatar Republic"
+  ],
+  "image": "images/historical/Flag_of_Crimean_People's_Republic_1917.svg"
+ },
+ {
+  "id": "former-unrecognized/Republic of Crimea",
+  "name": "Republic of Crimea",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Crimea"
+  ],
+  "image": "images/historical/Flag_of_Crimea.svg"
+ },
+ {
+  "id": "former-unrecognized/Independent State of Croatia",
+  "name": "Independent State of Croatia",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "NDH"
+  ],
+  "image": "images/historical/Flag_of_Croatia_(1941–1945).svg"
+ },
+ {
+  "id": "former-unrecognized/Don Republic",
+  "name": "Don Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "All-Great Don Host",
+   "Don Host",
+   "Don Cossack Republic"
+  ],
+  "image": "images/historical/Flag_of_Don_Cossacks.svg"
+ },
+ {
+  "id": "former-unrecognized/Free Territory",
+  "name": "Free Territory",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Makhnovshchina",
+   "Makhnovia",
+   "Free Territory of Ukraine"
+  ],
+  "image": "images/historical/Black_flag.svg"
+ },
+ {
+  "id": "former-unrecognized/Gagauz Republic",
+  "name": "Gagauz Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Gagauzia"
+  ],
+  "image": "images/historical/Flag_of_the_Gagauz_people.svg"
+ },
+ {
+  "id": "former-unrecognized/Galician Soviet Socialist Republic",
+  "name": "Galician Soviet Socialist Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Galician SSR"
+  ],
+  "image": "images/historical/Flag_of_the_Galician_SSR.svg"
+ },
+ {
+  "id": "former-unrecognized/Hungarian Soviet Republic",
+  "name": "Hungarian Soviet Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Hungarian Republic of Councils",
+   "Soviet Hungary"
+  ],
+  "image": "images/historical/Flag_of_Hungary_(1919).svg"
+ },
+ {
+  "id": "former-unrecognized/Idel-Ural State",
+  "name": "Idel-Ural State",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Idel-Ural"
+  ],
+  "image": "images/historical/Flag_of_Idel-Ural_State.svg"
+ },
+ {
+  "id": "former-unrecognized/Kuban People's Republic",
+  "name": "Kuban People's Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Kuban"
+  ],
+  "image": "images/historical/Flag_of_Kuban_People's_Republic.svg"
+ },
+ {
+  "id": "former-unrecognized/Kruševo Republic",
+  "name": "Kruševo Republic",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Kruševo_Republic.svg"
+ },
+ {
+  "id": "former-unrecognized/Moldavian Democratic Republic",
+  "name": "Moldavian Democratic Republic",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Moldavian_Democratic_Republic.svg"
+ },
+ {
+  "id": "former-unrecognized/Soviet Republic of Naissaar",
+  "name": "Soviet Republic of Naissaar",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Naissaar"
+  ],
+  "image": "images/historical/Petropavlovsk-Krondstadt_flag.svg"
+ },
+ {
+  "id": "former-unrecognized/North Caucasian Emirate",
+  "name": "North Caucasian Emirate",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Emirate of the North Caucasus"
+  ],
+  "image": "images/historical/Flag_of_North_Caucasian_Emirate.svg"
+ },
+ {
+  "id": "former-unrecognized/Republic of North Ingria",
+  "name": "Republic of North Ingria",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "North Ingria",
+   "Kirjasalo",
+   "Republic of Kirjasalo"
+  ],
+  "image": "images/historical/Flag_of_Ingermanland.svg"
+ },
+ {
+  "id": "former-unrecognized/Mountainous Republic of the Northern Caucasus",
+  "name": "Mountainous Republic of the Northern Caucasus",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Mountain Republic",
+   "Mountainous Republic"
+  ],
+  "image": "images/historical/Flag_of_the_Mountain_Republic.svg"
+ },
+ {
+  "id": "former-unrecognized/Republic of Uhtua",
+  "name": "Republic of Uhtua",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Uhtua",
+   "East Karelia",
+   "Republic of East Karelia"
+  ],
+  "image": "images/historical/State_flag_of_East_Karelia_(1920-1922).svg"
+ },
+ {
+  "id": "pre20-former-states/Kingdom of Dahomey",
+  "name": "Kingdom of Dahomey",
+  "category": "Former states",
+  "aliases": [
+   "Dahomey"
+  ],
+  "image": "images/historical/Dahomey_flag_1889.svg"
+ },
+ {
+  "id": "pre20-former-states/Merina Kingdom",
+  "name": "Merina Kingdom",
+  "category": "Former states",
+  "aliases": [
+   "Kingdom of Madagascar",
+   "Imerina"
+  ],
+  "image": "images/historical/Flag_of_the_Merina_Kingdom.svg"
+ },
+ {
+  "id": "pre20-former-states/Empire of Brazil",
+  "name": "Empire of Brazil",
+  "category": "Former states",
+  "aliases": [
+   "Brazilian Empire"
+  ],
+  "image": "images/historical/Flag_of_Empire_of_Brazil_(1822-1870).svg"
+ },
+ {
+  "id": "pre20-former-states/Gran Colombia",
+  "name": "Gran Colombia",
+  "category": "Former states",
+  "aliases": [
+   "Greater Colombia",
+   "Republic of Colombia (Gran Colombia)"
+  ],
+  "image": "images/historical/Flag_of_the_Gran_Colombia.svg"
+ },
+ {
+  "id": "pre20-former-states/Federal Republic of Central America",
+  "name": "Federal Republic of Central America",
+  "category": "Former states",
+  "aliases": [
+   "United Provinces of Central America",
+   "Central American Federation"
+  ],
+  "image": "images/historical/Flag_of_the_Federal_Republic_of_Central_America.svg"
+ },
+ {
+  "id": "pre20-former-states/First Mexican Empire",
+  "name": "First Mexican Empire",
+  "category": "Former states",
+  "aliases": [
+   "Mexican Empire"
+  ],
+  "image": "images/historical/Flag_of_Mexico_(1821-1823).svg"
+ },
+ {
+  "id": "pre20-former-states/Confederate States of America",
+  "name": "Confederate States of America",
+  "category": "Former states",
+  "aliases": [
+   "CSA",
+   "Confederacy",
+   "Confederate States"
+  ],
+  "image": "images/historical/Flag_of_the_Confederate_States_of_America_(1865).svg"
+ },
+ {
+  "id": "pre20-former-states/Ryukyu Kingdom",
+  "name": "Ryukyu Kingdom",
+  "category": "Former states",
+  "aliases": [
+   "Liuqiu"
+  ],
+  "image": "images/historical/Flag_of_Ryukyu.svg"
+ },
+ {
+  "id": "pre20-former-states/Kingdom of Tahiti",
+  "name": "Kingdom of Tahiti",
+  "category": "Former states",
+  "aliases": [
+   "Tahiti"
+  ],
+  "image": "images/historical/Flag_of_the_Kingdom_of_Tahiti.svg"
+ },
+ {
+  "id": "pre20-former-states/Papal States",
+  "name": "Papal States",
+  "category": "Former states",
+  "aliases": [
+   "States of the Church",
+   "Pontifical States"
+  ],
+  "image": "images/historical/Flag_of_the_Papal_States_(1825-1870).svg"
+ },
+ {
+  "id": "pre20-former-states/Kingdom of the Two Sicilies",
+  "name": "Kingdom of the Two Sicilies",
+  "category": "Former states",
+  "aliases": [
+   "Two Sicilies",
+   "Naples and Sicily"
+  ],
+  "image": "images/historical/Flag_of_the_Kingdom_of_the_Two_Sicilies_(1816).svg"
+ },
+ {
+  "id": "pre20-former-states/Republic of Venice",
+  "name": "Republic of Venice",
+  "category": "Former states",
+  "aliases": [
+   "Venetian Republic",
+   "Serenissima",
+   "Venice"
+  ],
+  "image": "images/historical/Flag_of_Republic_of_Venice_(1659-1675).svg"
+ },
+ {
+  "id": "pre20-former-states/Republic of Genoa",
+  "name": "Republic of Genoa",
+  "category": "Former states",
+  "aliases": [
+   "Genoese Republic",
+   "Genoa"
+  ],
+  "image": "images/historical/Flag_of_Genoa.svg"
+ },
+ {
+  "id": "pre20-former-states/Duchy of Warsaw",
+  "name": "Duchy of Warsaw",
+  "category": "Former states",
+  "aliases": [
+   "Warsaw Duchy"
+  ],
+  "image": "images/historical/Flag_of_the_Duchy_of_Warsaw.svg"
+ },
+ {
+  "id": "pre20-former-states/Kingdom of Lombardy–Venetia",
+  "name": "Kingdom of Lombardy–Venetia",
+  "category": "Former states",
+  "aliases": [
+   "Lombardy-Venetia",
+   "Lombardo-Venetian Kingdom"
+  ],
+  "image": "images/historical/Flag_of_the_Kingdom_of_Lombardy–Venetia_(1815–1866).svg"
+ },
+ {
+  "id": "pre20-former-dependent-territories/Ionian Islands",
+  "name": "Ionian Islands",
+  "category": "Former dependent territories",
+  "aliases": [
+   "United States of the Ionian Islands"
+  ],
+  "image": "images/historical/Flag_of_the_United_States_of_the_Ionian_Islands.svg"
+ },
+ {
+  "id": "pre20-former-dependent-territories/Free City of Kraków",
+  "name": "Free City of Kraków",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Free City of Cracow",
+   "Republic of Kraków"
+  ],
+  "image": "images/historical/Flag_of_Kraków(2-3).svg"
+ },
+ {
+  "id": "pre20-former-dependent-territories/Heligoland",
+  "name": "Heligoland",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Helgoland"
+  ],
+  "image": "images/historical/Flag_of_Helgoland.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Vermont Republic",
+  "name": "Vermont Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Green Mountain Republic",
+   "Vermont"
+  ],
+  "image": "images/historical/Flag_of_the_Vermont_Republic.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Republic of Yucatán",
+  "name": "Republic of Yucatán",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Yucatán"
+  ],
+  "image": "images/historical/Flag_of_the_Republic_of_Yucatan.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Kingdom of Araucanía and Patagonia",
+  "name": "Kingdom of Araucanía and Patagonia",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Araucanía and Patagonia",
+   "New France of the South"
+  ],
+  "image": "images/historical/Flag_of_the_Kingdom_of_Araucanía_and_Patagonia.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Juliana Republic",
+  "name": "Juliana Republic",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_República_Juliana_(1839).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Riograndense Republic",
+  "name": "Riograndense Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Piratini Republic",
+   "Republic of Rio Grande"
+  ],
+  "image": "images/historical/Flag_of_Piratini_Republic.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Tagalog Republic",
+  "name": "Tagalog Republic",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Sovereign_Tagalog_Nation.svg"
+ },
+ {
+  "id": "pre20-proto-american-variants/Sons of Liberty",
+  "name": "Sons of Liberty",
+  "category": "Proto-American Variants",
+  "aliases": [],
+  "image": "images/historical/US_Sons_OfLiberty_9Stripes_Flag.svg"
+ },
+ {
+  "id": "pre20-proto-american-variants/Continental Union",
+  "name": "Continental Union",
+  "category": "Proto-American Variants",
+  "aliases": [
+   "Grand Union",
+   "Continental Colors"
+  ],
+  "image": "images/historical/Flag_of_the_United_States_(1776–1777).svg"
+ },
+ {
+  "id": "pre20-proto-american-variants/Cowpens",
+  "name": "Cowpens",
+  "category": "Proto-American Variants",
+  "aliases": [],
+  "image": "images/historical/Cowpens_Flag.svg"
+ },
+ {
+  "id": "pre20-proto-american-variants/Bennington",
+  "name": "Bennington",
+  "category": "Proto-American Variants",
+  "aliases": [],
+  "image": "images/historical/Bennington_Flag.svg"
+ },
+ {
+  "id": "pre20-proto-american-variants/Betsy Ross",
+  "name": "Betsy Ross",
+  "category": "Proto-American Variants",
+  "aliases": [],
+  "image": "images/historical/Betsy_Ross_flag.svg"
+ },
+ {
+  "id": "pre20-proto-american-variants/Hulbert",
+  "name": "Hulbert",
+  "category": "Proto-American Variants",
+  "aliases": [],
+  "image": "images/historical/Hulbert_Flag.svg"
+ },
+ {
+  "id": "pre20-proto-american-variants/Brandywine",
+  "name": "Brandywine",
+  "category": "Proto-American Variants",
+  "aliases": [],
+  "image": "images/historical/Brandywine_Flag.svg"
+ },
+ {
+  "id": "pre20-proto-american-variants/Easton",
+  "name": "Easton",
+  "category": "Proto-American Variants",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Easton,_Pennsylvania.svg"
+ },
+ {
+  "id": "pre20-proto-american-variants/George Rex",
+  "name": "George Rex",
+  "category": "Proto-American Variants",
+  "aliases": [
+   "New York Union"
+  ],
+  "image": "images/historical/New_York_Union_Flag_(1775).svg"
+ },
+ {
+  "id": "pre20-proto-american-variants/George Rogers Clark",
+  "name": "George Rogers Clark",
+  "category": "Proto-American Variants",
+  "aliases": [
+   "Clark"
+  ],
+  "image": "images/historical/George_Rogers_Clark_Flag.svg"
+ },
+ {
+  "id": "pre20-proto-american-variants/Serapis",
+  "name": "Serapis",
+  "category": "Proto-American Variants",
+  "aliases": [
+   "John Paul Jones"
+  ],
+  "image": "images/historical/Serapis_Flag.svg"
+ },
+ {
+  "id": "pre20-proto-american-variants/Fort Mercer",
+  "name": "Fort Mercer",
+  "category": "Proto-American Variants",
+  "aliases": [],
+  "image": "images/historical/Fort-mercer-flag.svg"
+ },
+ {
+  "id": "pre20-proto-american-variants/French Alliance",
+  "name": "French Alliance",
+  "category": "Proto-American Variants",
+  "aliases": [],
+  "image": "images/historical/French_Alliance_Flag_(United_States).svg"
+ },
+ {
+  "id": "former-soviet-republics/undefined",
+  "category": "Soviet Republics",
+  "aliases": []
+ },
+ {
+  "id": "pre20-former-unrecognized/Couto Misto",
+  "name": "Couto Misto",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Couto_Misto.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Free Province of Guayaquil",
+  "name": "Free Province of Guayaquil",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Bandera_de_la_Provincia_Libre_de_Guayaquil.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Great Republic of Rough and Ready",
+  "name": "Great Republic of Rough and Ready",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_The_Great_Republic_of_Rough_and_Ready.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Griqualand East",
+  "name": "Griqualand East",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/FlagGriekwalandEast.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Hungarian State",
+  "name": "Hungarian State",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Hungary_with_great_coat_of_arms_(1849).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Independent Commune of Franceville",
+  "name": "Independent Commune of Franceville",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Franceville.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Islands of Refreshment",
+  "name": "Islands of Refreshment",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Islands_of_Refreshment.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Kingdom of Bora Bora",
+  "name": "Kingdom of Bora Bora",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Bora_Bora.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Kingdom of Corsica",
+  "name": "Kingdom of Corsica",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Corsica_(before_1755).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Kingdom of Easter Island",
+  "name": "Kingdom of Easter Island",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Easter_Island_flag_1876_to_1888.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Kingdom of Fiji",
+  "name": "Kingdom of Fiji",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Kingdom_of_Fiji_(1871-1874).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Kingdom of Norway",
+  "name": "Kingdom of Norway",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Kingdom_of_Norway_(1814).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Mahdist State",
+  "name": "Mahdist State",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Mahdi_movement_in_Sudan.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Natalia Republic",
+  "name": "Natalia Republic",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Natalia_Republic.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Nieuwe Republiek",
+  "name": "Nieuwe Republiek",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "New Republic"
+  ],
+  "image": "images/historical/Flag_of_Nieuwe_Republiek.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Palmetto Republic",
+  "name": "Palmetto Republic",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_South_Carolina_(January_1861).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Polish National Government",
+  "name": "Polish National Government",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Polish-Lithuanian-Ruthenian_Commonwealth_(January_Uprising).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Protectorate of Peru",
+  "name": "Protectorate of Peru",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Peru_(1821–1822).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Provisional Government of Milan",
+  "name": "Provisional Government of Milan",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Italy_with_inscription_«Italia_libera_Dio_lo_vuole».svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Republic of Baja California",
+  "name": "Republic of Baja California",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Republic of Sonora"
+  ],
+  "image": "images/historical/Flag_of_the_Republic_of_Sonora.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Republic of Biak-na-Bato",
+  "name": "Republic of Biak-na-Bato",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Biak-na-Bato.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Republic of Cospaia",
+  "name": "Republic of Cospaia",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Republic_of_Cospaia.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Republic of East Florida",
+  "name": "Republic of East Florida",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/East_Florida_Patriot_Flag.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Republic of Goshen",
+  "name": "Republic of Goshen",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Republic_of_Goshen.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Republic of Independent Guyana",
+  "name": "Republic of Independent Guyana",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Republic_of_Independent_Guyana_(1886-1887).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Republic of Madawaska",
+  "name": "Republic of Madawaska",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Madawaska.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Republic of Maryland",
+  "name": "Republic of Maryland",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Republic_of_Maryland.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Republic of Puerto Rico",
+  "name": "Republic of Puerto Rico",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Grito_de_Lares_(current,_medium_blue).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Republic of Texas",
+  "name": "Republic of Texas",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Republic_of_Texas_(1836–1839).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Republic of West Florida",
+  "name": "Republic of West Florida",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/West_Florida_Flag.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Republic of the Río Grande",
+  "name": "Republic of the Río Grande",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Republic_of_the_Rio_Grande_(historical).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Revolutionary Serbia",
+  "name": "Revolutionary Serbia",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Revolutionary_Serbia.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Roman Republic of 1798",
+  "name": "Roman Republic of 1798",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Repubblica_Romana_(1798).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Roman Republic of 1849",
+  "name": "Roman Republic of 1849",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Roman_Republic_(19th_century).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/State of Buenos Aires",
+  "name": "State of Buenos Aires",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_State_of_Buenos_Aires_(1852-1861).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/State of Los Altos",
+  "name": "State of Los Altos",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_State_of_Los_Altos.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/State of Lucca",
+  "name": "State of Lucca",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Lucca.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Stellaland",
+  "name": "Stellaland",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/First_flag_of_Stellaland.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/United Provinces of New Granada",
+  "name": "United Provinces of New Granada",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_New_Granada_(1811-1814).svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/United Tribes of New Zealand",
+  "name": "United Tribes of New Zealand",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_United_Tribes_of_New_Zealand.svg"
+ },
+ {
+  "id": "pre20-former-unrecognized/Venezuelan Republic",
+  "name": "Venezuelan Republic",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Venezuela_(1811).svg"
+ },
+ {
+  "id": "pre20-former-states/Anconine Republic",
+  "name": "Anconine Republic",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Repubblica_Anconitana.svg"
+ },
+ {
+  "id": "pre20-former-states/Batavian Republic",
+  "name": "Batavian Republic",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Batavian_Republic.svg"
+ },
+ {
+  "id": "pre20-former-states/Cispadane Republic",
+  "name": "Cispadane Republic",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Cispadane_Republic.svg"
+ },
+ {
+  "id": "pre20-former-states/Helvetic Republic",
+  "name": "Helvetic Republic",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Helvetic_Republic_(German).svg"
+ },
+ {
+  "id": "pre20-former-states/Irish Republic of 1798",
+  "name": "Irish Republic of 1798",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/Green_harp_flag_of_Ireland.svg"
+ },
+ {
+  "id": "pre20-former-states/Italian Republic",
+  "name": "Italian Republic",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Italian_Republic_(1802).svg"
+ },
+ {
+  "id": "pre20-former-states/Republic of Alba",
+  "name": "Republic of Alba",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Republic_of_Alba.svg"
+ },
+ {
+  "id": "pre20-former-states/Republic of Crema",
+  "name": "Republic of Crema",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Repubblica_Cremasca.svg"
+ },
+ {
+  "id": "pre20-former-states/Republic of Liège",
+  "name": "Republic of Liège",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/LuikVlag.svg"
+ },
+ {
+  "id": "pre20-former-states/Republic of Valais",
+  "name": "Republic of Valais",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/CHE_Valais_1802_Flag.svg"
+ },
+ {
+  "id": "pre20-former-states/Subalpine Republic",
+  "name": "Subalpine Republic",
+  "category": "Former states",
+  "aliases": [
+   "Piedmontese Republic"
+  ],
+  "image": "images/historical/Flag_of_the_Subalpine_Republic.svg"
+ },
+ {
+  "id": "former-unrecognized/Belarusian Democratic Republic",
+  "name": "Belarusian Democratic Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Belarusian People's Republic"
+  ],
+  "image": "images/historical/Flag_of_Belarus_(1918,_1991–1995).svg"
+ },
+ {
+  "id": "former-unrecognized/Centrocaspian Dictatorship",
+  "name": "Centrocaspian Dictatorship",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Centrocaspian_Dictatorship.svg"
+ },
+ {
+  "id": "former-unrecognized/Commune of the Working People of Estonia",
+  "name": "Commune of the Working People of Estonia",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Estonian Workers' Commune"
+  ],
+  "image": "images/historical/Flag_of_the_Estonian_Workers'_Commune_(1918-1919).svg"
+ },
+ {
+  "id": "former-unrecognized/Free State of Bottleneck",
+  "name": "Free State of Bottleneck",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Free_State_of_Bottleneck.svg"
+ },
+ {
+  "id": "former-unrecognized/Italian Regency of Carnaro",
+  "name": "Italian Regency of Carnaro",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Regency of Carnaro"
+  ],
+  "image": "images/historical/Labaro_Reggenza_Italiana_del_Carnaro.svg"
+ },
+ {
+  "id": "former-unrecognized/Lemko-Rusyn Republic",
+  "name": "Lemko-Rusyn Republic",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Lemko Republic"
+  ],
+  "image": "images/historical/Flag_of_the_Lemko_Republic.svg"
+ },
+ {
+  "id": "former-unrecognized/Republic of Central Lithuania",
+  "name": "Republic of Central Lithuania",
+  "category": "Former unrecognized states",
+  "aliases": [
+   "Central Lithuania"
+  ],
+  "image": "images/historical/Flag_of_Central_Lithuania_1920.svg"
+ },
+ {
+  "id": "former-unrecognized/Rhenish Republic",
+  "name": "Rhenish Republic",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Rhenish_Republic.svg"
+ },
+ {
+  "id": "former-unrecognized/South-West Caucasian Republic",
+  "name": "South-West Caucasian Republic",
+  "category": "Former unrecognized states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_South-West_Caucasian_Republic.svg"
+ },
+ {
+  "id": "former-states/Azerbaijan Democratic Republic",
+  "name": "Azerbaijan Democratic Republic",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Democratic_Republic_of_Azerbaijan_(1918).svg"
+ },
+ {
+  "id": "former-states/Bukharan People's Soviet Republic",
+  "name": "Bukharan People's Soviet Republic",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_the_Bukharan_People's_Soviet_Republic.svg"
+ },
+ {
+  "id": "former-states/Democratic Republic of Georgia",
+  "name": "Democratic Republic of Georgia",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Georgia_(1918–1921,_4-5).svg"
+ },
+ {
+  "id": "former-states/Khorezm People's Soviet Republic",
+  "name": "Khorezm People's Soviet Republic",
+  "category": "Former states",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Khiva_1920-1923.svg"
+ },
+ {
+  "id": "former-dependent-territories/Memel Territory",
+  "name": "Memel Territory",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Klaipėda Region",
+   "Memelland"
+  ],
+  "image": "images/historical/Flag_of_the_Klaipėda_Region.svg"
+ },
+ {
+  "id": "former-dependent-territories/Neutral Moresnet",
+  "name": "Neutral Moresnet",
+  "category": "Former dependent territories",
+  "aliases": [],
+  "image": "images/historical/Flag_of_Moresnet.svg"
+ },
+ {
+  "id": "former-dependent-territories/Territory of the Saar Basin",
+  "name": "Territory of the Saar Basin",
+  "category": "Former dependent territories",
+  "aliases": [
+   "Saar Basin"
+  ],
+  "image": "images/historical/Flag_of_Saar_1920-1935.svg"
+ },
+ {
+  "id": "micronations/Akhzivland",
+  "name": "Akhzivland",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Akhzivland.svg"
+ },
+ {
+  "id": "micronations/Conch Republic",
+  "name": "Conch Republic",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Key_West,_Florida.svg"
+ },
+ {
+  "id": "micronations/Empire of Atlantium",
+  "name": "Empire of Atlantium",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Bandera_d'Atlantium.svg"
+ },
+ {
+  "id": "micronations/Empire of Austenasia",
+  "name": "Empire of Austenasia",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Austenasia.svg"
+ },
+ {
+  "id": "micronations/Free Borough of Llanrwst",
+  "name": "Free Borough of Llanrwst",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_the_Free_Borough_of_Llanrwst.svg"
+ },
+ {
+  "id": "micronations/Free Republic of Liberland",
+  "name": "Free Republic of Liberland",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Liberland.png"
+ },
+ {
+  "id": "micronations/Free Republic of Wendland",
+  "name": "Free Republic of Wendland",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_the_Republik_Freies_Wendland.svg"
+ },
+ {
+  "id": "micronations/Freetown Christiania",
+  "name": "Freetown Christiania",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Christiania.svg"
+ },
+ {
+  "id": "micronations/Frestonia",
+  "name": "Frestonia",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Frestonia.svg"
+ },
+ {
+  "id": "micronations/Ganienkeh",
+  "name": "Ganienkeh",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Mohawk_Warrior_Society.svg"
+ },
+ {
+  "id": "micronations/Gay and Lesbian Kingdom of the Coral Sea Islands",
+  "name": "Gay and Lesbian Kingdom of the Coral Sea Islands",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Gay_Pride_Flag.svg"
+ },
+ {
+  "id": "micronations/Keraton Agung Sejagat",
+  "name": "Keraton Agung Sejagat",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Majapahit_fictitious_flag.svg"
+ },
+ {
+  "id": "micronations/Kingdom of Elleore",
+  "name": "Kingdom of Elleore",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Elleore.svg"
+ },
+ {
+  "id": "micronations/Kingdom of L'Anse-Saint-Jean",
+  "name": "Kingdom of L'Anse-Saint-Jean",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_L'Anse-Saint-Jean.svg"
+ },
+ {
+  "id": "micronations/Kingdom of Redonda",
+  "name": "Kingdom of Redonda",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_the_Kingdom_of_Redonda.svg"
+ },
+ {
+  "id": "micronations/Kingdom of Vikesland",
+  "name": "Kingdom of Vikesland",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/NewFlagVikesland.png"
+ },
+ {
+  "id": "micronations/Kingdom of Wallachia",
+  "name": "Kingdom of Wallachia",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_the_Kingdom_of_Wallachia.svg"
+ },
+ {
+  "id": "micronations/Murrawarri Republic",
+  "name": "Murrawarri Republic",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Murrawarri_Republic.svg"
+ },
+ {
+  "id": "micronations/New Atlantis",
+  "name": "New Atlantis",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_New_Atlantis_(1964–1966).svg"
+ },
+ {
+  "id": "micronations/Principality of Aigues-Mortes",
+  "name": "Principality of Aigues-Mortes",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Principality_of_Aigues-Mortes.svg"
+ },
+ {
+  "id": "micronations/Principality of Filettino",
+  "name": "Principality of Filettino",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_the_Principality_of_Filettino.png"
+ },
+ {
+  "id": "micronations/Principality of Hutt River",
+  "name": "Principality of Hutt River",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Hutt_River_Flag.svg"
+ },
+ {
+  "id": "micronations/Principality of Islandia",
+  "name": "Principality of Islandia",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Islandia.svg"
+ },
+ {
+  "id": "micronations/Principality of Laàs en Béarn",
+  "name": "Principality of Laàs en Béarn",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_the_Principality_of_Laàs.svg"
+ },
+ {
+  "id": "micronations/Principality of Outer Baldonia",
+  "name": "Principality of Outer Baldonia",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Outer_Baldonia.svg"
+ },
+ {
+  "id": "micronations/Principality of Sealand",
+  "name": "Principality of Sealand",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Sealand.svg"
+ },
+ {
+  "id": "micronations/Principality of Seborga",
+  "name": "Principality of Seborga",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_the_Principality_of_Seborga_deprecated.svg"
+ },
+ {
+  "id": "micronations/Principality of Snake Hill",
+  "name": "Principality of Snake Hill",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_the_Principality_of_Snake_Hill.svg"
+ },
+ {
+  "id": "micronations/Principality of Wy",
+  "name": "Principality of Wy",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_the_Principality_of_Wy.svg"
+ },
+ {
+  "id": "micronations/Province of Bumbunga",
+  "name": "Province of Bumbunga",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Bumbunga.svg"
+ },
+ {
+  "id": "micronations/Republic of Kugelmugel",
+  "name": "Republic of Kugelmugel",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Kugelmugel.svg"
+ },
+ {
+  "id": "micronations/Republic of Minerva",
+  "name": "Republic of Minerva",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_Minerva.svg"
+ },
+ {
+  "id": "micronations/Republic of Molossia",
+  "name": "Republic of Molossia",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_the_Republic_of_Molossia.svg"
+ },
+ {
+  "id": "micronations/Republic of Montmartre",
+  "name": "Republic of Montmartre",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_the_Republic_of_Montmartre.svg"
+ },
+ {
+  "id": "micronations/Republic of Parva Domus Magna Quies",
+  "name": "Republic of Parva Domus Magna Quies",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Bandera_Parva_Domus.svg"
+ },
+ {
+  "id": "micronations/Republic of Rose Island",
+  "name": "Republic of Rose Island",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Rose_Island_Micronation_flag.svg"
+ },
+ {
+  "id": "micronations/Republic of Saugeais",
+  "name": "Republic of Saugeais",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Saugeais.svg"
+ },
+ {
+  "id": "micronations/Royal Republic of Ladonia",
+  "name": "Royal Republic of Ladonia",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Ladonia_with_contours.svg"
+ },
+ {
+  "id": "micronations/Rüterberg",
+  "name": "Rüterberg",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flagge_Rueterberg.svg"
+ },
+ {
+  "id": "micronations/Sultanate of M'Simbati",
+  "name": "Sultanate of M'Simbati",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Sultanate_of_M'Simbati_flag.svg"
+ },
+ {
+  "id": "micronations/United Republics of Jämtland, Härjedalen, and Ravund",
+  "name": "United Republics of Jämtland, Härjedalen, and Ravund",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Unofficial_Flag_of_Jamtland.svg"
+ },
+ {
+  "id": "micronations/Zaqistan",
+  "name": "Zaqistan",
+  "category": "Micronations",
+  "aliases": [],
+  "image": "images/micronations/Flag_of_Zaqistan.svg"
+ },
+ {
+  "id": "stateless-peoples/Afrikaners",
+  "name": "Afrikaners",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Afrikaner_Vryheidsvlag.svg"
+ },
+ {
+  "id": "stateless-peoples/Andalusians",
+  "name": "Andalusians",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Andalucía.svg"
+ },
+ {
+  "id": "stateless-peoples/Aragonese",
+  "name": "Aragonese",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Aragon.svg"
+ },
+ {
+  "id": "stateless-peoples/Arakanese",
+  "name": "Arakanese",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Rakhine.svg"
+ },
+ {
+  "id": "stateless-peoples/Assyrians",
+  "name": "Assyrians",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_the_Assyrians_(gold_and_blue_Assur).svg"
+ },
+ {
+  "id": "stateless-peoples/Asturians",
+  "name": "Asturians",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Asturias_(indoor).svg"
+ },
+ {
+  "id": "stateless-peoples/Baloch",
+  "name": "Baloch",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_the_Baloch_People.svg"
+ },
+ {
+  "id": "stateless-peoples/Bangladeshi Biharis",
+  "name": "Bangladeshi Biharis",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_the_Urdu-speaking_Biharis_of_Bangladesh.svg"
+ },
+ {
+  "id": "stateless-peoples/Basques",
+  "name": "Basques",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_the_Basque_Country.svg"
+ },
+ {
+  "id": "stateless-peoples/Bodos",
+  "name": "Bodos",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Bandera_Bodoland.svg"
+ },
+ {
+  "id": "stateless-peoples/Bretons",
+  "name": "Bretons",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Brittany_(Gwenn_ha_du).svg"
+ },
+ {
+  "id": "stateless-peoples/Canarians",
+  "name": "Canarians",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_the_Canary_Islands.svg"
+ },
+ {
+  "id": "stateless-peoples/Circassians",
+  "name": "Circassians",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Adygea.svg"
+ },
+ {
+  "id": "stateless-peoples/Cornish",
+  "name": "Cornish",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Cornwall.svg"
+ },
+ {
+  "id": "stateless-peoples/Corsicans",
+  "name": "Corsicans",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Corsica.svg"
+ },
+ {
+  "id": "stateless-peoples/Crimean Tatars",
+  "name": "Crimean Tatars",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_the_Crimean_Tatar_people.svg"
+ },
+ {
+  "id": "stateless-peoples/Frisians",
+  "name": "Frisians",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Frisia.svg"
+ },
+ {
+  "id": "stateless-peoples/Friulians",
+  "name": "Friulians",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Bandiere_dal_Friûl.svg"
+ },
+ {
+  "id": "stateless-peoples/Galicians",
+  "name": "Galicians",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Galicia_(civil).svg"
+ },
+ {
+  "id": "stateless-peoples/Hazaras",
+  "name": "Hazaras",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Hazaristan.svg"
+ },
+ {
+  "id": "stateless-peoples/Hmong",
+  "name": "Hmong",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Hmong_Flag_(UNPO).svg"
+ },
+ {
+  "id": "stateless-peoples/Kabyles",
+  "name": "Kabyles",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_the_Republic_of_Kabylia.svg"
+ },
+ {
+  "id": "stateless-peoples/Kachin",
+  "name": "Kachin",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Kachin_People_Flag.svg"
+ },
+ {
+  "id": "stateless-peoples/Karakalpaks",
+  "name": "Karakalpaks",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Karakalpakstan.svg"
+ },
+ {
+  "id": "stateless-peoples/Karenni",
+  "name": "Karenni",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Karenni_people_flag.svg"
+ },
+ {
+  "id": "stateless-peoples/Kongo",
+  "name": "Kongo",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Musikongo.svg"
+ },
+ {
+  "id": "stateless-peoples/Ladins",
+  "name": "Ladins",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Ladinia.svg"
+ },
+ {
+  "id": "stateless-peoples/Lahu",
+  "name": "Lahu",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Lahu_flag.svg"
+ },
+ {
+  "id": "stateless-peoples/Lezgins",
+  "name": "Lezgins",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Lezgian_flag.svg"
+ },
+ {
+  "id": "stateless-peoples/Mapuche",
+  "name": "Mapuche",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_the_Mapuches_(1992).svg"
+ },
+ {
+  "id": "stateless-peoples/Maya",
+  "name": "Maya",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Maya_flag.svg"
+ },
+ {
+  "id": "stateless-peoples/Meitei",
+  "name": "Meitei",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Kangleipak.svg"
+ },
+ {
+  "id": "stateless-peoples/Mon",
+  "name": "Mon",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Mon_State_(2018).svg"
+ },
+ {
+  "id": "stateless-peoples/Moravians",
+  "name": "Moravians",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Banner_of_arms_of_Moravia.svg"
+ },
+ {
+  "id": "stateless-peoples/Moro",
+  "name": "Moro",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Bangsamoro.svg"
+ },
+ {
+  "id": "stateless-peoples/Māori",
+  "name": "Māori",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Tino_Rangatiratanga_Maori_sovereignty_movement_flag.svg"
+ },
+ {
+  "id": "stateless-peoples/Naga",
+  "name": "Naga",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Unofficial_flag_of_Nagaland.svg"
+ },
+ {
+  "id": "stateless-peoples/Native Hawaiians",
+  "name": "Native Hawaiians",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Kanaka_Maoli_flag.svg"
+ },
+ {
+  "id": "stateless-peoples/Navajo",
+  "name": "Navajo",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Navajo_flag.svg"
+ },
+ {
+  "id": "stateless-peoples/Occitans",
+  "name": "Occitans",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Occitania_(with_star).svg"
+ },
+ {
+  "id": "stateless-peoples/Ogoni",
+  "name": "Ogoni",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_the_Ogoni_people.svg"
+ },
+ {
+  "id": "stateless-peoples/Québécois",
+  "name": "Québécois",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Quebec.svg"
+ },
+ {
+  "id": "stateless-peoples/Rohingya",
+  "name": "Rohingya",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Rohingya_flag.svg"
+ },
+ {
+  "id": "stateless-peoples/Romani",
+  "name": "Romani",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_the_Romani_people.svg"
+ },
+ {
+  "id": "stateless-peoples/Sardinians",
+  "name": "Sardinians",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Sardinia,_Italy.svg"
+ },
+ {
+  "id": "stateless-peoples/Savoyards",
+  "name": "Savoyards",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Savoie.svg"
+ },
+ {
+  "id": "stateless-peoples/Scanians",
+  "name": "Scanians",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Skånska_flaggan.svg"
+ },
+ {
+  "id": "stateless-peoples/Scots",
+  "name": "Scots",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Scotland.svg"
+ },
+ {
+  "id": "stateless-peoples/Shan",
+  "name": "Shan",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Shan_State.svg"
+ },
+ {
+  "id": "stateless-peoples/Sicilians",
+  "name": "Sicilians",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Sicily.svg"
+ },
+ {
+  "id": "stateless-peoples/Silesians",
+  "name": "Silesians",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Upper_Silesia.png"
+ },
+ {
+  "id": "stateless-peoples/Sorbs",
+  "name": "Sorbs",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Sorbs.svg"
+ },
+ {
+  "id": "stateless-peoples/Sámi",
+  "name": "Sámi",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Sami_flag.svg"
+ },
+ {
+  "id": "stateless-peoples/Venetians",
+  "name": "Venetians",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Veneto.svg"
+ },
+ {
+  "id": "stateless-peoples/Welsh",
+  "name": "Welsh",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_Wales.svg"
+ },
+ {
+  "id": "stateless-peoples/Yoruba",
+  "name": "Yoruba",
+  "category": "Stateless peoples",
+  "aliases": [],
+  "image": "images/stateless-peoples/Flag_of_the_Yoruba_(Oduduwa).svg"
+ },
+ {
+  "id": "canadian-provinces-territories/Ontario",
+  "name": "Ontario",
+  "category": "Canadian provinces and territories",
+  "aliases": [],
+  "image": "images/canadian-provinces-territories/Flag_of_Ontario.svg"
+ },
+ {
+  "id": "canadian-provinces-territories/Quebec",
+  "name": "Quebec",
+  "category": "Canadian provinces and territories",
+  "aliases": [],
+  "image": "images/canadian-provinces-territories/Flag_of_Quebec.svg"
+ },
+ {
+  "id": "canadian-provinces-territories/Nova Scotia",
+  "name": "Nova Scotia",
+  "category": "Canadian provinces and territories",
+  "aliases": [],
+  "image": "images/canadian-provinces-territories/Flag_of_Nova_Scotia.svg"
+ },
+ {
+  "id": "canadian-provinces-territories/New Brunswick",
+  "name": "New Brunswick",
+  "category": "Canadian provinces and territories",
+  "aliases": [],
+  "image": "images/canadian-provinces-territories/Flag_of_New_Brunswick.svg"
+ },
+ {
+  "id": "canadian-provinces-territories/Manitoba",
+  "name": "Manitoba",
+  "category": "Canadian provinces and territories",
+  "aliases": [],
+  "image": "images/canadian-provinces-territories/Flag_of_Manitoba.svg"
+ },
+ {
+  "id": "canadian-provinces-territories/British Columbia",
+  "name": "British Columbia",
+  "category": "Canadian provinces and territories",
+  "aliases": [],
+  "image": "images/canadian-provinces-territories/Flag_of_British_Columbia.svg"
+ },
+ {
+  "id": "canadian-provinces-territories/Prince Edward Island",
+  "name": "Prince Edward Island",
+  "category": "Canadian provinces and territories",
+  "aliases": [],
+  "image": "images/canadian-provinces-territories/Flag_of_Prince_Edward_Island.svg"
+ },
+ {
+  "id": "canadian-provinces-territories/Saskatchewan",
+  "name": "Saskatchewan",
+  "category": "Canadian provinces and territories",
+  "aliases": [],
+  "image": "images/canadian-provinces-territories/Flag_of_Saskatchewan.svg"
+ },
+ {
+  "id": "canadian-provinces-territories/Alberta",
+  "name": "Alberta",
+  "category": "Canadian provinces and territories",
+  "aliases": [],
+  "image": "images/canadian-provinces-territories/Flag_of_Alberta.svg"
+ },
+ {
+  "id": "canadian-provinces-territories/Newfoundland and Labrador",
+  "name": "Newfoundland and Labrador",
+  "category": "Canadian provinces and territories",
+  "aliases": [],
+  "image": "images/canadian-provinces-territories/Flag_of_Newfoundland_and_Labrador.svg"
+ },
+ {
+  "id": "canadian-provinces-territories/Northwest Territories",
+  "name": "Northwest Territories",
+  "category": "Canadian provinces and territories",
+  "aliases": [],
+  "image": "images/canadian-provinces-territories/Flag_of_the_Northwest_Territories.svg"
+ },
+ {
+  "id": "canadian-provinces-territories/Yukon",
+  "name": "Yukon",
+  "category": "Canadian provinces and territories",
+  "aliases": [],
+  "image": "images/canadian-provinces-territories/Flag_of_Yukon.svg"
+ },
+ {
+  "id": "canadian-provinces-territories/Nunavut",
+  "name": "Nunavut",
+  "category": "Canadian provinces and territories",
+  "aliases": [],
+  "image": "images/canadian-provinces-territories/Flag_of_Nunavut.svg"
+ },
+ {
+  "id": "canadian-francophone-communities/Acadians",
+  "name": "Acadians",
+  "category": "Francophone communities of Canada",
+  "aliases": [
+   "Acadia",
+   "Acadian"
+  ],
+  "image": "images/canadian-francophone-communities/Flag_of_Acadia.svg"
+ },
+ {
+  "id": "canadian-francophone-communities/Franco-Ontarians",
+  "name": "Franco-Ontarians",
+  "category": "Francophone communities of Canada",
+  "aliases": [
+   "Franco-Ontarian"
+  ],
+  "image": "images/canadian-francophone-communities/Franco-Ontarian_flag.svg"
+ },
+ {
+  "id": "canadian-francophone-communities/Fransaskois",
+  "name": "Fransaskois",
+  "category": "Francophone communities of Canada",
+  "aliases": [],
+  "image": "images/canadian-francophone-communities/Flag_of_the_Fransaskois.svg"
+ },
+ {
+  "id": "canadian-francophone-communities/Franco-Manitoban",
+  "name": "Franco-Manitoban",
+  "category": "Francophone communities of Canada",
+  "aliases": [
+   "Franco-Manitobans"
+  ],
+  "image": "images/canadian-francophone-communities/Flag_of_the_Franco-Manitobains.svg"
+ },
+ {
+  "id": "canadian-francophone-communities/Franco-Columbian",
+  "name": "Franco-Columbian",
+  "category": "Francophone communities of Canada",
+  "aliases": [
+   "Franco-Columbians"
+  ],
+  "image": "images/canadian-francophone-communities/Flag_of_the_Franco-Colombiens.svg"
+ },
+ {
+  "id": "canadian-francophone-communities/Franco-Albertans",
+  "name": "Franco-Albertans",
+  "category": "Francophone communities of Canada",
+  "aliases": [
+   "Franco-Albertan"
+  ],
+  "image": "images/canadian-francophone-communities/Flag_of_the_Franco_Albertains.svg"
+ },
+ {
+  "id": "canadian-francophone-communities/Franco-Yukonnais",
+  "name": "Franco-Yukonnais",
+  "category": "Francophone communities of Canada",
+  "aliases": [],
+  "image": "images/canadian-francophone-communities/Flag_of_the_Franco-Yukonnais.svg"
+ },
+ {
+  "id": "canadian-francophone-communities/Franco-Newfoundlander",
+  "name": "Franco-Newfoundlander",
+  "category": "Francophone communities of Canada",
+  "aliases": [
+   "Franco-Newfoundlanders",
+   "Franco-Terreneuviens"
+  ],
+  "image": "images/canadian-francophone-communities/Flag_of_Franco-Terreneuviens.svg"
+ },
+ {
+  "id": "canadian-francophone-communities/Franco-Ténois",
+  "name": "Franco-Ténois",
+  "category": "Francophone communities of Canada",
+  "aliases": [],
+  "image": "images/canadian-francophone-communities/Flag_of_the_FrancoTenois.svg"
+ },
+ {
+  "id": "canadian-francophone-communities/Franco-Nunavois",
+  "name": "Franco-Nunavois",
+  "category": "Francophone communities of Canada",
+  "aliases": [],
+  "image": "images/canadian-francophone-communities/Flag_of_the_Franco-Nunavois.svg"
+ },
+ {
+  "id": "us-states/Alabama",
+  "name": "Alabama",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Alabama.svg"
+ },
+ {
+  "id": "us-states/Alaska",
+  "name": "Alaska",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Alaska.svg"
+ },
+ {
+  "id": "us-states/Arizona",
+  "name": "Arizona",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Arizona.svg"
+ },
+ {
+  "id": "us-states/Arkansas",
+  "name": "Arkansas",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Arkansas.svg"
+ },
+ {
+  "id": "us-states/California",
+  "name": "California",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_California.svg"
+ },
+ {
+  "id": "us-states/Colorado",
+  "name": "Colorado",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Colorado.svg"
+ },
+ {
+  "id": "us-states/Connecticut",
+  "name": "Connecticut",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Connecticut.svg"
+ },
+ {
+  "id": "us-states/Delaware",
+  "name": "Delaware",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Delaware.svg"
+ },
+ {
+  "id": "us-states/Florida",
+  "name": "Florida",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Florida.svg"
+ },
+ {
+  "id": "us-states/Georgia",
+  "name": "Georgia",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_the_State_of_Georgia.svg"
+ },
+ {
+  "id": "us-states/Hawaii",
+  "name": "Hawaii",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Hawaii.svg"
+ },
+ {
+  "id": "us-states/Idaho",
+  "name": "Idaho",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Idaho.svg"
+ },
+ {
+  "id": "us-states/Illinois",
+  "name": "Illinois",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Illinois.svg"
+ },
+ {
+  "id": "us-states/Indiana",
+  "name": "Indiana",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Indiana.svg"
+ },
+ {
+  "id": "us-states/Iowa",
+  "name": "Iowa",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Iowa.svg"
+ },
+ {
+  "id": "us-states/Kansas",
+  "name": "Kansas",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Kansas.svg"
+ },
+ {
+  "id": "us-states/Kentucky",
+  "name": "Kentucky",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Kentucky.svg"
+ },
+ {
+  "id": "us-states/Louisiana",
+  "name": "Louisiana",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Louisiana.svg"
+ },
+ {
+  "id": "us-states/Maine",
+  "name": "Maine",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_the_State_of_Maine.svg"
+ },
+ {
+  "id": "us-states/Maryland",
+  "name": "Maryland",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Maryland.svg"
+ },
+ {
+  "id": "us-states/Massachusetts",
+  "name": "Massachusetts",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Massachusetts.svg"
+ },
+ {
+  "id": "us-states/Michigan",
+  "name": "Michigan",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Michigan.svg"
+ },
+ {
+  "id": "us-states/Minnesota",
+  "name": "Minnesota",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Minnesota.svg"
+ },
+ {
+  "id": "us-states/Mississippi",
+  "name": "Mississippi",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Mississippi.svg"
+ },
+ {
+  "id": "us-states/Missouri",
+  "name": "Missouri",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Missouri.svg"
+ },
+ {
+  "id": "us-states/Montana",
+  "name": "Montana",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Montana.svg"
+ },
+ {
+  "id": "us-states/Nebraska",
+  "name": "Nebraska",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Nebraska.svg"
+ },
+ {
+  "id": "us-states/Nevada",
+  "name": "Nevada",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Nevada.svg"
+ },
+ {
+  "id": "us-states/New Hampshire",
+  "name": "New Hampshire",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_New_Hampshire.svg"
+ },
+ {
+  "id": "us-states/New Jersey",
+  "name": "New Jersey",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_New_Jersey.svg"
+ },
+ {
+  "id": "us-states/New Mexico",
+  "name": "New Mexico",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_New_Mexico.svg"
+ },
+ {
+  "id": "us-states/New York",
+  "name": "New York",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_New_York.svg"
+ },
+ {
+  "id": "us-states/North Carolina",
+  "name": "North Carolina",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_North_Carolina.svg"
+ },
+ {
+  "id": "us-states/North Dakota",
+  "name": "North Dakota",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_North_Dakota.svg"
+ },
+ {
+  "id": "us-states/Ohio",
+  "name": "Ohio",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Ohio.svg"
+ },
+ {
+  "id": "us-states/Oklahoma",
+  "name": "Oklahoma",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Oklahoma.svg"
+ },
+ {
+  "id": "us-states/Oregon",
+  "name": "Oregon",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Oregon.svg"
+ },
+ {
+  "id": "us-states/Pennsylvania",
+  "name": "Pennsylvania",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Pennsylvania.svg"
+ },
+ {
+  "id": "us-states/Rhode Island",
+  "name": "Rhode Island",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Rhode_Island.svg"
+ },
+ {
+  "id": "us-states/South Carolina",
+  "name": "South Carolina",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_South_Carolina.svg"
+ },
+ {
+  "id": "us-states/South Dakota",
+  "name": "South Dakota",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_South_Dakota.svg"
+ },
+ {
+  "id": "us-states/Tennessee",
+  "name": "Tennessee",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Tennessee.svg"
+ },
+ {
+  "id": "us-states/Texas",
+  "name": "Texas",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Texas.svg"
+ },
+ {
+  "id": "us-states/Utah",
+  "name": "Utah",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Utah.svg"
+ },
+ {
+  "id": "us-states/Vermont",
+  "name": "Vermont",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Vermont.svg"
+ },
+ {
+  "id": "us-states/Virginia",
+  "name": "Virginia",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Virginia.svg"
+ },
+ {
+  "id": "us-states/Washington",
+  "name": "Washington",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Washington.svg"
+ },
+ {
+  "id": "us-states/West Virginia",
+  "name": "West Virginia",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_West_Virginia.svg"
+ },
+ {
+  "id": "us-states/Wisconsin",
+  "name": "Wisconsin",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Wisconsin.svg"
+ },
+ {
+  "id": "us-states/Wyoming",
+  "name": "Wyoming",
+  "category": "U.S. states",
+  "aliases": [],
+  "image": "images/us-states/Flag_of_Wyoming.svg"
+ },
+ {
+  "id": "african-municipalities/Accra",
+  "name": "Accra",
+  "category": "African municipalities",
+  "aliases": [],
+  "image": "images/cities/accra.svg"
+ },
+ {
+  "id": "african-municipalities/Algiers",
+  "name": "Algiers",
+  "category": "African municipalities",
+  "aliases": [],
+  "image": "images/cities/algiers.svg"
+ },
+ {
+  "id": "african-municipalities/Antananarivo",
+  "name": "Antananarivo",
+  "category": "African municipalities",
+  "aliases": [],
+  "image": "images/cities/antananarivo.svg"
+ },
+ {
+  "id": "african-municipalities/Cairo",
+  "name": "Cairo",
+  "category": "African municipalities",
+  "aliases": [],
+  "image": "images/cities/cairo.svg"
+ },
+ {
+  "id": "african-municipalities/Dakar",
+  "name": "Dakar",
+  "category": "African municipalities",
+  "aliases": [],
+  "image": "images/cities/dakar.svg"
+ },
+ {
+  "id": "african-municipalities/Djibouti",
+  "name": "Djibouti",
+  "category": "African municipalities",
+  "aliases": [],
+  "image": "images/cities/djibouti.svg"
+ },
+ {
+  "id": "african-municipalities/Harare",
+  "name": "Harare",
+  "category": "African municipalities",
+  "aliases": [],
+  "image": "images/cities/harare.svg"
+ },
+ {
+  "id": "african-municipalities/Libreville",
+  "name": "Libreville",
+  "category": "African municipalities",
+  "aliases": [],
+  "image": "images/cities/libreville.svg"
+ },
+ {
+  "id": "african-municipalities/Mogadishu",
+  "name": "Mogadishu",
+  "category": "African municipalities",
+  "aliases": [],
+  "image": "images/cities/mogadishu.svg"
+ },
+ {
+  "id": "african-municipalities/Monrovia",
+  "name": "Monrovia",
+  "category": "African municipalities",
+  "aliases": [],
+  "image": "images/cities/monrovia.svg"
+ },
+ {
+  "id": "african-municipalities/Nairobi",
+  "name": "Nairobi",
+  "category": "African municipalities",
+  "aliases": [],
+  "image": "images/cities/nairobi.svg"
+ },
+ {
+  "id": "african-municipalities/Port Louis",
+  "name": "Port Louis",
+  "category": "African municipalities",
+  "aliases": [],
+  "image": "images/cities/port_louis.svg"
+ },
+ {
+  "id": "african-municipalities/Pretoria",
+  "name": "Pretoria",
+  "category": "African municipalities",
+  "aliases": [],
+  "image": "images/cities/pretoria.svg"
+ },
+ {
+  "id": "african-municipalities/São Tomé",
+  "name": "São Tomé",
+  "category": "African municipalities",
+  "aliases": [],
+  "image": "images/cities/sao_tome.svg"
+ },
+ {
+  "id": "african-municipalities/Tripoli",
+  "name": "Tripoli",
+  "category": "African municipalities",
+  "aliases": [],
+  "image": "images/cities/tripoli.svg"
+ },
+ {
+  "id": "asian-municipalities/Abu Dhabi",
+  "name": "Abu Dhabi",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/abu_dhabi.svg"
+ },
+ {
+  "id": "asian-municipalities/Amman",
+  "name": "Amman",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/amman.svg"
+ },
+ {
+  "id": "asian-municipalities/Astana",
+  "name": "Astana",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/astana.svg"
+ },
+ {
+  "id": "asian-municipalities/Baghdad",
+  "name": "Baghdad",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/baghdad.svg"
+ },
+ {
+  "id": "asian-municipalities/Baku",
+  "name": "Baku",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/baku.svg"
+ },
+ {
+  "id": "asian-municipalities/Bangkok",
+  "name": "Bangkok",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/bangkok.svg"
+ },
+ {
+  "id": "asian-municipalities/Beirut",
+  "name": "Beirut",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/beirut.svg"
+ },
+ {
+  "id": "asian-municipalities/Bishkek",
+  "name": "Bishkek",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/bishkek.svg"
+ },
+ {
+  "id": "asian-municipalities/Jerusalem",
+  "name": "Jerusalem",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/jerusalem.svg"
+ },
+ {
+  "id": "asian-municipalities/Kabul",
+  "name": "Kabul",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/kabul.svg"
+ },
+ {
+  "id": "asian-municipalities/Kathmandu",
+  "name": "Kathmandu",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/kathmandu.svg"
+ },
+ {
+  "id": "asian-municipalities/Kuala Lumpur",
+  "name": "Kuala Lumpur",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/kuala_lumpur.svg"
+ },
+ {
+  "id": "asian-municipalities/Kuwait City",
+  "name": "Kuwait City",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/kuwait_city.svg"
+ },
+ {
+  "id": "asian-municipalities/Magnitogorsk",
+  "name": "Magnitogorsk",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/magnitogorsk.svg"
+ },
+ {
+  "id": "asian-municipalities/Manila",
+  "name": "Manila",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/manila.svg"
+ },
+ {
+  "id": "asian-municipalities/Muscat",
+  "name": "Muscat",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/muscat.svg"
+ },
+ {
+  "id": "asian-municipalities/Ramallah",
+  "name": "Ramallah",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/ramallah.svg"
+ },
+ {
+  "id": "asian-municipalities/Seoul",
+  "name": "Seoul",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/seoul.svg"
+ },
+ {
+  "id": "asian-municipalities/Singapore",
+  "name": "Singapore",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/singapore.svg"
+ },
+ {
+  "id": "asian-municipalities/Tbilisi",
+  "name": "Tbilisi",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/tbilisi.svg"
+ },
+ {
+  "id": "asian-municipalities/Tehran",
+  "name": "Tehran",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/tehran.svg"
+ },
+ {
+  "id": "asian-municipalities/Tokyo",
+  "name": "Tokyo",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/tokyo.svg"
+ },
+ {
+  "id": "asian-municipalities/Ulaanbaatar",
+  "name": "Ulaanbaatar",
+  "category": "Asian municipalities",
+  "aliases": [],
+  "image": "images/cities/ulaanbaatar.svg"
+ },
+ {
+  "id": "european-municipalities/Amsterdam",
+  "name": "Amsterdam",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/amsterdam.svg"
+ },
+ {
+  "id": "european-municipalities/Andorra la Vella",
+  "name": "Andorra la Vella",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/andorra_la_vella.svg"
+ },
+ {
+  "id": "european-municipalities/Athens",
+  "name": "Athens",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/athens.svg"
+ },
+ {
+  "id": "european-municipalities/Belgrade",
+  "name": "Belgrade",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/belgrade.svg"
+ },
+ {
+  "id": "european-municipalities/Berlin",
+  "name": "Berlin",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/berlin.svg"
+ },
+ {
+  "id": "european-municipalities/Bern",
+  "name": "Bern",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/bern.svg"
+ },
+ {
+  "id": "european-municipalities/Bratislava",
+  "name": "Bratislava",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/bratislava.svg"
+ },
+ {
+  "id": "european-municipalities/Brussels",
+  "name": "Brussels",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/brussels.svg"
+ },
+ {
+  "id": "european-municipalities/Bucharest",
+  "name": "Bucharest",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/bucharest.svg"
+ },
+ {
+  "id": "european-municipalities/Budapest",
+  "name": "Budapest",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/budapest.svg"
+ },
+ {
+  "id": "european-municipalities/Chișinău",
+  "name": "Chișinău",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/chisinau.svg"
+ },
+ {
+  "id": "european-municipalities/Copenhagen",
+  "name": "Copenhagen",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/copenhagen.svg"
+ },
+ {
+  "id": "european-municipalities/Dublin",
+  "name": "Dublin",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/dublin.svg"
+ },
+ {
+  "id": "european-municipalities/Helsinki",
+  "name": "Helsinki",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/helsinki.svg"
+ },
+ {
+  "id": "european-municipalities/Kyiv",
+  "name": "Kyiv",
+  "category": "European municipalities",
+  "aliases": [
+   "Kiev"
+  ],
+  "image": "images/cities/kyiv.svg"
+ },
+ {
+  "id": "european-municipalities/Lisbon",
+  "name": "Lisbon",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/lisbon.svg"
+ },
+ {
+  "id": "european-municipalities/Ljubljana",
+  "name": "Ljubljana",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/ljubljana.svg"
+ },
+ {
+  "id": "european-municipalities/London",
+  "name": "London",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/london.svg"
+ },
+ {
+  "id": "european-municipalities/Luxembourg City",
+  "name": "Luxembourg City",
+  "category": "European municipalities",
+  "aliases": [
+   "Luxembourg"
+  ],
+  "image": "images/cities/luxembourg_city.svg"
+ },
+ {
+  "id": "european-municipalities/Madrid",
+  "name": "Madrid",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/madrid.svg"
+ },
+ {
+  "id": "european-municipalities/Minsk",
+  "name": "Minsk",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/minsk.svg"
+ },
+ {
+  "id": "european-municipalities/Monaco",
+  "name": "Monaco",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/monaco.svg"
+ },
+ {
+  "id": "european-municipalities/Moscow",
+  "name": "Moscow",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/moscow.svg"
+ },
+ {
+  "id": "european-municipalities/Nicosia",
+  "name": "Nicosia",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/nicosia.svg"
+ },
+ {
+  "id": "european-municipalities/Oslo",
+  "name": "Oslo",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/oslo.svg"
+ },
+ {
+  "id": "european-municipalities/Paris",
+  "name": "Paris",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/paris.svg"
+ },
+ {
+  "id": "european-municipalities/Podgorica",
+  "name": "Podgorica",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/podgorica.svg"
+ },
+ {
+  "id": "european-municipalities/Prague",
+  "name": "Prague",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/prague.svg"
+ },
+ {
+  "id": "european-municipalities/Reykjavík",
+  "name": "Reykjavík",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/reykjavik.svg"
+ },
+ {
+  "id": "european-municipalities/Riga",
+  "name": "Riga",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/riga.svg"
+ },
+ {
+  "id": "european-municipalities/Rome",
+  "name": "Rome",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/rome.svg"
+ },
+ {
+  "id": "european-municipalities/San Marino",
+  "name": "San Marino",
+  "category": "European municipalities",
+  "aliases": [
+   "City of San Marino"
+  ],
+  "image": "images/cities/san_marino.svg"
+ },
+ {
+  "id": "european-municipalities/Sarajevo",
+  "name": "Sarajevo",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/sarajevo.svg"
+ },
+ {
+  "id": "european-municipalities/Skopje",
+  "name": "Skopje",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/skopje.svg"
+ },
+ {
+  "id": "european-municipalities/Sofia",
+  "name": "Sofia",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/sofia.svg"
+ },
+ {
+  "id": "european-municipalities/Stockholm",
+  "name": "Stockholm",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/stockholm.svg"
+ },
+ {
+  "id": "european-municipalities/Tallinn",
+  "name": "Tallinn",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/tallinn.svg"
+ },
+ {
+  "id": "european-municipalities/Tirana",
+  "name": "Tirana",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/tirana.svg"
+ },
+ {
+  "id": "european-municipalities/Vaduz",
+  "name": "Vaduz",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/vaduz.svg"
+ },
+ {
+  "id": "european-municipalities/Valletta",
+  "name": "Valletta",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/valletta.svg"
+ },
+ {
+  "id": "european-municipalities/Vatican City",
+  "name": "Vatican City",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/vatican_city.svg"
+ },
+ {
+  "id": "european-municipalities/Vienna",
+  "name": "Vienna",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/vienna.svg"
+ },
+ {
+  "id": "european-municipalities/Vilnius",
+  "name": "Vilnius",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/vilnius.svg"
+ },
+ {
+  "id": "european-municipalities/Warsaw",
+  "name": "Warsaw",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/warsaw.svg"
+ },
+ {
+  "id": "european-municipalities/Zagreb",
+  "name": "Zagreb",
+  "category": "European municipalities",
+  "aliases": [],
+  "image": "images/cities/zagreb.svg"
+ },
+ {
+  "id": "north-american-municipalities/Albany",
+  "name": "Albany",
+  "category": "North American municipalities",
+  "aliases": [
+   "Albany, New York"
+  ],
+  "image": "images/cities/albany.svg"
+ },
+ {
+  "id": "north-american-municipalities/Annapolis",
+  "name": "Annapolis",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/annapolis.svg"
+ },
+ {
+  "id": "north-american-municipalities/Atlanta",
+  "name": "Atlanta",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/atlanta.svg"
+ },
+ {
+  "id": "north-american-municipalities/Austin",
+  "name": "Austin",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/austin.svg"
+ },
+ {
+  "id": "north-american-municipalities/Baton Rouge",
+  "name": "Baton Rouge",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/baton_rouge.svg"
+ },
+ {
+  "id": "north-american-municipalities/Belmopan",
+  "name": "Belmopan",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/belmopan.svg"
+ },
+ {
+  "id": "north-american-municipalities/Bismarck",
+  "name": "Bismarck",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/bismarck.svg"
+ },
+ {
+  "id": "north-american-municipalities/Boise",
+  "name": "Boise",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/boise.svg"
+ },
+ {
+  "id": "north-american-municipalities/Boston",
+  "name": "Boston",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/boston.svg"
+ },
+ {
+  "id": "north-american-municipalities/Castries",
+  "name": "Castries",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/castries.svg"
+ },
+ {
+  "id": "north-american-municipalities/Charleston",
+  "name": "Charleston",
+  "category": "North American municipalities",
+  "aliases": [
+   "Charleston, West Virginia"
+  ],
+  "image": "images/cities/charleston.svg"
+ },
+ {
+  "id": "north-american-municipalities/Charlottetown",
+  "name": "Charlottetown",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/charlottetown.svg"
+ },
+ {
+  "id": "north-american-municipalities/Cheyenne",
+  "name": "Cheyenne",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/cheyenne.svg"
+ },
+ {
+  "id": "north-american-municipalities/Chicago",
+  "name": "Chicago",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/chicago.svg"
+ },
+ {
+  "id": "north-american-municipalities/Columbia",
+  "name": "Columbia",
+  "category": "North American municipalities",
+  "aliases": [
+   "Columbia, South Carolina"
+  ],
+  "image": "images/cities/columbia.svg"
+ },
+ {
+  "id": "north-american-municipalities/Columbus",
+  "name": "Columbus",
+  "category": "North American municipalities",
+  "aliases": [
+   "Columbus, Ohio"
+  ],
+  "image": "images/cities/columbus.svg"
+ },
+ {
+  "id": "north-american-municipalities/Dallas",
+  "name": "Dallas",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/dallas.svg"
+ },
+ {
+  "id": "north-american-municipalities/Denver",
+  "name": "Denver",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/denver.svg"
+ },
+ {
+  "id": "north-american-municipalities/Des Moines",
+  "name": "Des Moines",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/des_moines.svg"
+ },
+ {
+  "id": "north-american-municipalities/Frankfort",
+  "name": "Frankfort",
+  "category": "North American municipalities",
+  "aliases": [
+   "Frankfort, Kentucky"
+  ],
+  "image": "images/cities/frankfort.svg"
+ },
+ {
+  "id": "north-american-municipalities/Harrisburg",
+  "name": "Harrisburg",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/harrisburg.svg"
+ },
+ {
+  "id": "north-american-municipalities/Hartford",
+  "name": "Hartford",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/hartford.svg"
+ },
+ {
+  "id": "north-american-municipalities/Honolulu",
+  "name": "Honolulu",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/honolulu.svg"
+ },
+ {
+  "id": "north-american-municipalities/Houston",
+  "name": "Houston",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/houston.svg"
+ },
+ {
+  "id": "north-american-municipalities/Indianapolis",
+  "name": "Indianapolis",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/indianapolis.svg"
+ },
+ {
+  "id": "north-american-municipalities/Jackson",
+  "name": "Jackson",
+  "category": "North American municipalities",
+  "aliases": [
+   "Jackson, Mississippi"
+  ],
+  "image": "images/cities/jackson.svg"
+ },
+ {
+  "id": "north-american-municipalities/Jacksonville",
+  "name": "Jacksonville",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/jacksonville.svg"
+ },
+ {
+  "id": "north-american-municipalities/Jefferson City",
+  "name": "Jefferson City",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/jefferson_city.svg"
+ },
+ {
+  "id": "north-american-municipalities/Juneau",
+  "name": "Juneau",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/juneau.svg"
+ },
+ {
+  "id": "north-american-municipalities/Kingston",
+  "name": "Kingston",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/kingston.svg"
+ },
+ {
+  "id": "north-american-municipalities/Lincoln",
+  "name": "Lincoln",
+  "category": "North American municipalities",
+  "aliases": [
+   "Lincoln, Nebraska"
+  ],
+  "image": "images/cities/lincoln.svg"
+ },
+ {
+  "id": "north-american-municipalities/Little Rock",
+  "name": "Little Rock",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/little_rock.svg"
+ },
+ {
+  "id": "north-american-municipalities/Los Angeles",
+  "name": "Los Angeles",
+  "category": "North American municipalities",
+  "aliases": [
+   "LA"
+  ],
+  "image": "images/cities/los_angeles.svg"
+ },
+ {
+  "id": "north-american-municipalities/Madison",
+  "name": "Madison",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/madison.svg"
+ },
+ {
+  "id": "north-american-municipalities/Managua",
+  "name": "Managua",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/managua.svg"
+ },
+ {
+  "id": "north-american-municipalities/Montgomery",
+  "name": "Montgomery",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/montgomery.svg"
+ },
+ {
+  "id": "north-american-municipalities/Montpelier",
+  "name": "Montpelier",
+  "category": "North American municipalities",
+  "aliases": [
+   "Montpelier, Vermont"
+  ],
+  "image": "images/cities/montpelier.svg"
+ },
+ {
+  "id": "north-american-municipalities/Montreal",
+  "name": "Montreal",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/montreal.svg"
+ },
+ {
+  "id": "north-american-municipalities/Nashville",
+  "name": "Nashville",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/nashville.png"
+ },
+ {
+  "id": "north-american-municipalities/New York City",
+  "name": "New York City",
+  "category": "North American municipalities",
+  "aliases": [
+   "New York",
+   "NYC"
+  ],
+  "image": "images/cities/new_york_city.svg"
+ },
+ {
+  "id": "north-american-municipalities/Ottawa",
+  "name": "Ottawa",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/ottawa.svg"
+ },
+ {
+  "id": "north-american-municipalities/Philadelphia",
+  "name": "Philadelphia",
+  "category": "North American municipalities",
+  "aliases": [
+   "Philly"
+  ],
+  "image": "images/cities/philadelphia.svg"
+ },
+ {
+  "id": "north-american-municipalities/Phoenix",
+  "name": "Phoenix",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/phoenix.svg"
+ },
+ {
+  "id": "north-american-municipalities/Quebec City",
+  "name": "Quebec City",
+  "category": "North American municipalities",
+  "aliases": [
+   "Quebec"
+  ],
+  "image": "images/cities/quebec_city.svg"
+ },
+ {
+  "id": "north-american-municipalities/Raleigh",
+  "name": "Raleigh",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/raleigh.svg"
+ },
+ {
+  "id": "north-american-municipalities/Regina",
+  "name": "Regina",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/regina.svg"
+ },
+ {
+  "id": "north-american-municipalities/Richmond",
+  "name": "Richmond",
+  "category": "North American municipalities",
+  "aliases": [
+   "Richmond, Virginia"
+  ],
+  "image": "images/cities/richmond.svg"
+ },
+ {
+  "id": "north-american-municipalities/Sacramento",
+  "name": "Sacramento",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/sacramento.svg"
+ },
+ {
+  "id": "north-american-municipalities/Saint Paul",
+  "name": "Saint Paul",
+  "category": "North American municipalities",
+  "aliases": [
+   "St. Paul"
+  ],
+  "image": "images/cities/saint_paul.svg"
+ },
+ {
+  "id": "north-american-municipalities/Salem",
+  "name": "Salem",
+  "category": "North American municipalities",
+  "aliases": [
+   "Salem, Oregon"
+  ],
+  "image": "images/cities/salem.svg"
+ },
+ {
+  "id": "north-american-municipalities/Salt Lake City",
+  "name": "Salt Lake City",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/salt_lake_city.svg"
+ },
+ {
+  "id": "north-american-municipalities/San Antonio",
+  "name": "San Antonio",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/san_antonio.svg"
+ },
+ {
+  "id": "north-american-municipalities/San Diego",
+  "name": "San Diego",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/san_diego.svg"
+ },
+ {
+  "id": "north-american-municipalities/Santa Fe",
+  "name": "Santa Fe",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/santa_fe.png"
+ },
+ {
+  "id": "north-american-municipalities/Springfield",
+  "name": "Springfield",
+  "category": "North American municipalities",
+  "aliases": [
+   "Springfield, Illinois"
+  ],
+  "image": "images/cities/springfield.svg"
+ },
+ {
+  "id": "north-american-municipalities/Tallahassee",
+  "name": "Tallahassee",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/tallahassee.svg"
+ },
+ {
+  "id": "north-american-municipalities/Tegucigalpa",
+  "name": "Tegucigalpa",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/tegucigalpa.svg"
+ },
+ {
+  "id": "north-american-municipalities/Topeka",
+  "name": "Topeka",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/topeka.svg"
+ },
+ {
+  "id": "north-american-municipalities/Toronto",
+  "name": "Toronto",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/toronto.svg"
+ },
+ {
+  "id": "north-american-municipalities/Trenton",
+  "name": "Trenton",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/trenton.svg"
+ },
+ {
+  "id": "north-american-municipalities/Washington, D.C.",
+  "name": "Washington, D.C.",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/washington_dc.svg"
+ },
+ {
+  "id": "north-american-municipalities/Winnipeg",
+  "name": "Winnipeg",
+  "category": "North American municipalities",
+  "aliases": [],
+  "image": "images/cities/winnipeg.svg"
+ },
+ {
+  "id": "south-american-municipalities/Bogotá",
+  "name": "Bogotá",
+  "category": "South American municipalities",
+  "aliases": [],
+  "image": "images/cities/bogota.svg"
+ },
+ {
+  "id": "south-american-municipalities/Buenos Aires",
+  "name": "Buenos Aires",
+  "category": "South American municipalities",
+  "aliases": [],
+  "image": "images/cities/buenos_aires.svg"
+ },
+ {
+  "id": "south-american-municipalities/Georgetown",
+  "name": "Georgetown",
+  "category": "South American municipalities",
+  "aliases": [],
+  "image": "images/cities/georgetown.svg"
+ },
+ {
+  "id": "south-american-municipalities/Lima",
+  "name": "Lima",
+  "category": "South American municipalities",
+  "aliases": [],
+  "image": "images/cities/lima.svg"
+ },
+ {
+  "id": "south-american-municipalities/Quito",
+  "name": "Quito",
+  "category": "South American municipalities",
+  "aliases": [],
+  "image": "images/cities/quito.svg"
+ },
+ {
+  "id": "south-american-municipalities/Santiago",
+  "name": "Santiago",
+  "category": "South American municipalities",
+  "aliases": [],
+  "image": "images/cities/santiago.svg"
+ },
+ {
+  "id": "south-american-municipalities/Sucre",
+  "name": "Sucre",
+  "category": "South American municipalities",
+  "aliases": [],
+  "image": "images/cities/sucre.svg"
+ },
+ {
+  "id": "oceanian-municipalities/Port Vila",
+  "name": "Port Vila",
+  "category": "Oceanian municipalities",
+  "aliases": [],
+  "image": "images/cities/port_vila.svg"
+ },
+ {
+  "id": "oceanian-municipalities/Wellington",
+  "name": "Wellington",
+  "category": "Oceanian municipalities",
+  "aliases": [],
+  "image": "images/cities/wellington.svg"
+ }
+]

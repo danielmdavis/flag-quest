@@ -1,0 +1,156 @@
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const photoUrl = (id, size = "small") => `/photos/${encodeURIComponent(id)}-${size}.jpg`;
+  const normalize = (s) => s.normalize("NFD").replace(/[\u0300-\u036f'’]/g, "").toLowerCase().trim();
+  const showDate = (iso, opts = { year: "numeric", month: "short", day: "numeric" }) =>
+    new Date(`${iso}T12:00:00Z`).toLocaleDateString(undefined, { timeZone: "UTC", ...opts });
+
+  function make(tag, className, text) {
+    const n = document.createElement(tag);
+    if (className) n.className = className;
+    if (text) n.textContent = text;
+    return n;
+  }
+
+  let quest = { entries: [] };
+
+  // ---------- Hold to zoom, as in VEXIL ----------
+  const zoom = $("zoom"), zoomImg = zoom.querySelector("img");
+  function showZoom(src, w, h) {
+    const s = Math.min(innerWidth * 0.9 / w, innerHeight * 0.85 / h);
+    zoomImg.style.width = `${w * s}px`;
+    zoomImg.style.height = `${h * s}px`;
+    zoomImg.src = src;
+    zoom.classList.add("show");
+  }
+  const hideZoom = () => zoom.classList.remove("show");
+  let justClosed = false;
+  document.addEventListener("pointerdown", () => { justClosed = zoom.classList.contains("show"); hideZoom(); }, true);
+  document.addEventListener("keydown", (e) => e.key === "Escape" && hideZoom());
+
+  function holdToZoom(img, fullSrc) {
+    let timer, held = false;
+    img.addEventListener("pointerdown", (e) => {
+      if (e.button !== 0) return;
+      held = false;
+      timer = setTimeout(() => {
+        held = true;
+        showZoom(fullSrc(), img.naturalWidth || img.width, img.naturalHeight || img.height);
+      }, 200);
+    });
+    ["pointerup", "pointercancel", "pointerleave"].forEach((t) => img.addEventListener(t, () => {
+      clearTimeout(timer);
+      zoom.classList.remove("show");
+    }));
+    img.addEventListener("click", (e) => {
+      if (held) e.stopImmediatePropagation();
+      held = false;
+    }, true);
+    img.addEventListener("dragstart", (e) => e.preventDefault());
+    img.addEventListener("contextmenu", (e) => held && e.preventDefault());
+  }
+
+  // ---------- Gallery ----------
+  let hoveredCycle = null;
+
+  function renderCard(entry) {
+    const p = entry.photo;
+    const slides = [{
+      src: photoUrl(p.id), full: photoUrl(p.id, "large"), alt: `Daniel with the ${entry.name} flag`, kind: entry.kind,
+    }];
+    if (entry.official) {
+      slides.push({
+        src: entry.official, full: entry.official, alt: `Flag of ${entry.name}`,
+        kind: entry.kind, official: true,
+      });
+    }
+
+    const card = make("div", "card quest-card");
+    card.style.setProperty("--shape", p.shape);
+    card.style.setProperty("--focus", p.focus);
+    const wrap = make("div", "img-wrap");
+    const img = make("img");
+    img.loading = "lazy";
+    const name = make("div", "name", entry.name);
+    const kind = make("div", "stats kind");
+    const note = make("div", "stats", [p.place, showDate(p.date)].filter(Boolean).join(" · "));
+    note.title = note.textContent;
+    let i = 0;
+    const show = (n) => {
+      i = n % slides.length;
+      const s = slides[i];
+      img.src = s.src;
+      img.alt = s.alt;
+      img.classList.toggle("official", !!s.official);
+      kind.textContent = kind.title = s.kind;
+    };
+    holdToZoom(img, () => slides[i].full);
+    if (slides.length > 1) {
+      const next = () => show(i + 1);
+      img.classList.add("cycles");
+      img.tabIndex = 0;
+      img.setAttribute("role", "button");
+      img.addEventListener("click", next);
+      img.addEventListener("keydown", (e) => {
+        if (e.key !== "Enter" && e.key !== " ") return;
+        e.preventDefault();
+        next();
+      });
+      card.addEventListener("mouseenter", () => { hoveredCycle = next; });
+      card.addEventListener("mouseleave", () => { hoveredCycle = null; });
+    }
+    show(0);
+    wrap.appendChild(img);
+    card.append(wrap, name, kind, note);
+    return card;
+  }
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowRight" || !hoveredCycle || e.target.matches("input, select")) return;
+    e.preventDefault();
+    hoveredCycle();
+  });
+
+  const SORTS = {
+    new: (a, b) => b.photo.date.localeCompare(a.photo.date) || a.name.localeCompare(b.name),
+    old: (a, b) => a.photo.date.localeCompare(b.photo.date) || a.name.localeCompare(b.name),
+    name: (a, b) => a.name.localeCompare(b.name),
+  };
+
+  let layout = "timeline";
+  const chart = flagChart($("chart"), { photoUrl, showDate, zoom: (...photo) => justClosed || showZoom(...photo) });
+  document.querySelectorAll("[data-layout]").forEach((b) => b.addEventListener("click", () => {
+    layout = b.dataset.layout;
+    document.querySelectorAll("[data-layout]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    renderGallery();
+  }));
+
+  function renderGallery() {
+    const q = normalize($("gallery-search").value);
+    const list = quest.entries
+      .filter((e) => [e.name, e.photo.place].some((t) => normalize(t).includes(q)))
+      .sort(SORTS[$("gallery-sort").value]);
+    hoveredCycle = null;
+    $("chart").classList.toggle("hidden", layout !== "timeline" || !quest.entries.length);
+    $("gallery").classList.toggle("hidden", layout === "timeline" && list.length > 0);
+    $("gallery-sort").classList.toggle("hidden", layout === "timeline");
+    if (layout === "timeline") chart.show(list);
+    $("gallery").replaceChildren(...(layout === "cards" ? list.map(renderCard) : []));
+    const total = quest.entries.length;
+    $("gallery-count").textContent = q ? `${list.length} of ${total} flags` : `${total} ${total === 1 ? "flag" : "flags"} found`;
+    if (!list.length) $("gallery").append(make("p", "empty-note", q ? "No matches." : "No flags yet."));
+  }
+  $("gallery-search").addEventListener("input", renderGallery);
+  $("gallery-sort").addEventListener("change", renderGallery);
+
+  fetch("/quest.json")
+    .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`status ${res.status}`))))
+    .then((data) => {
+      quest = data;
+      chart.load(quest.entries);
+      renderGallery();
+    })
+    .catch(() => {
+      $("gallery").replaceChildren(make("p", "empty-note", "The flags didn't load. Try reloading the page."));
+    });
+})();

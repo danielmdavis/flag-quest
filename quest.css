@@ -1,0 +1,153 @@
+/* Additions to VEXIL's styles.css, which is copied here unchanged. */
+.view:not(.hidden) { flex: 1; }
+#view-gallery:not(.hidden) { display: block; }
+.quest-count { color: var(--muted); }
+
+/* Cards in a row share a height, and each is as wide as its photo needs. Extreme photos come trimmed. */
+#gallery { --row: 220px; display: flex; flex-wrap: wrap; }
+#gallery::after { content: ""; flex: 1000 1 0; }
+.quest-card { min-width: 0; flex: var(--shape) 1 calc(var(--shape) * var(--row) + 22px); }
+.quest-card .img-wrap { position: relative; height: auto; aspect-ratio: var(--shape); }
+/* Out of the flow, or the photo stretches its box back to the untrimmed shape. */
+.quest-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--focus); }
+.quest-card img.official { object-fit: contain; object-position: center; box-shadow: none; }
+.quest-card .stats { white-space: normal; }
+.quest-card .name, .peek-text .name { overflow-wrap: anywhere; }
+.quest-card .kind { min-height: 1.3em; }
+.grid img:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+@media (max-width: 720px) {
+  header, .brand { flex-wrap: wrap; gap: 10px; }
+  #gallery { --row: 200px; }
+}
+
+/* The style menu opens beside the logo; where there's no room for that, open it underneath. */
+@media (max-width: 1020px) {
+  .theme-menu {
+    left: 0;
+    top: calc(100% + 10px);
+    flex-wrap: wrap;
+    width: max-content;
+    max-width: calc(100vw - 48px);
+    transform: translateY(-6px);
+  }
+  .theme-menu.open { transform: none; }
+}
+
+/* ---------- Gallery histogram ---------- */
+.layouts { display: flex; }
+.layouts button {
+  font: inherit;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  padding: 8px 14px;
+  cursor: pointer;
+}
+.layouts button:first-child { border-radius: 8px 0 0 8px; }
+.layouts button:last-child { border-radius: 0 8px 8px 0; border-left: 0; }
+.layouts button[aria-pressed="true"] { color: var(--accent); background: var(--accent-soft); }
+
+/* The flag canvas is wider than the page needs; don't let it scroll sideways. */
+body { overflow-x: clip; }
+/* Phones zoom out to fit anything that sticks out of the body, so stop it sooner, wherever the chart stays in its column. */
+@media (max-width: 1400px) { main { overflow-x: clip; } }
+/* On wide windows the chart spreads a little past the page column, for bigger flags. */
+.chart { position: relative; margin: 0 clamp(-60px, (1400px - 100vw) / 2, 0px) 52px; }
+.chart-plot {
+  position: relative;
+  isolation: isolate;
+  border-bottom: 2px solid var(--border);
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.chart-ruler { position: fixed; top: 0; width: 0; height: 100vh; height: 100svh; visibility: hidden; pointer-events: none; }
+.chart-flags { position: absolute; left: -80px; top: -80px; pointer-events: none; }
+.flag-cell { position: absolute; bottom: 0; width: 1px; height: 1px; padding: 0; border: 0; opacity: 0; pointer-events: none; }
+.bar-count, .bar-month { position: absolute; color: var(--muted); font-size: 12px; pointer-events: none; }
+.bar-count { left: 0; top: 0; }
+.bar-month { top: calc(100% + 8px); transform: translateX(-50%); text-align: center; transition: color 0.15s; }
+.bar-month b { display: block; color: var(--text); }
+.bar-month.on { color: var(--accent); font-weight: 700; }
+.bar-month .short, .tight .bar-month .long { display: none; }
+.tight .bar-month .short { display: inline; }
+.tight .bar-month, .tight .bar-count { font-size: 11px; }
+
+.peek {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 5;
+  visibility: hidden;
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--panel);
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px var(--border), 0 24px 60px -18px var(--zoom-shadow);
+}
+.peek-photo { position: absolute; inset: 0; overflow: hidden; }
+.peek-layer { position: absolute; inset: 0; opacity: 0; transform: scale(1.06); transition: opacity 0.2s, transform 0.35s ease-out; }
+.peek-layer.ready { opacity: 1; transform: none; }
+.peek-layer img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.peek-layer .peek-icon { filter: blur(14px); transform: scale(1.15); transition: opacity 0.18s; }
+.peek-layer:has(.ready) .peek-icon { opacity: 0; }
+.peek-layer img:not(.peek-icon) { opacity: 0; transition: opacity 0.18s; }
+.peek-layer img.ready { opacity: 1; }
+.peek-text { position: absolute; left: 0; bottom: 0; padding: 12px 14px; display: grid; gap: 2px; align-content: center; }
+.peek-text .name { font: 700 16px var(--font-title); }
+.peek-text .stats { font-size: 12px; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) {
+  .peek-layer, .peek-layer img { transition: none !important; }
+}
+
+/* ---------- Logo ---------- */
+/* The wordmark looks the same in every style, always in mixed case. */
+:root header h1,
+:root[data-theme] header h1,
+:root[data-theme] header .logo-btn,
+.brand .logo-opt[data-theme-option],
+.logo-opt[data-theme-option] span {
+  font-family: "Flag Quest Display", var(--font-title);
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  font-synthesis: none;
+}
+.brand .logo-opt[data-theme-option],
+.logo-opt[data-theme-option] span { font-size: 15px; }
+.brand .logo-opt[data-theme-option] { padding: 6px 10px 8px; }
+
+/* Dream's pastel letters need a firmer outline to stand off the pale header. */
+:root[data-theme="dream"] header h1 {
+  filter:
+    drop-shadow(0.9px 0 0 #574592)
+    drop-shadow(-0.9px 0 0 #574592)
+    drop-shadow(0 0.9px 0 #574592)
+    drop-shadow(0 -0.9px 0 #574592);
+}
+.logo-opt[data-theme-option="dream"] span {
+  filter:
+    drop-shadow(0.5px 0 0 #574592)
+    drop-shadow(-0.5px 0 0 #574592)
+    drop-shadow(0 0.5px 0 #574592)
+    drop-shadow(0 -0.5px 0 #574592);
+}
+
+/* Some styles put the header and the page on layers of their own. The open menu must stay above the page. */
+header { position: relative; z-index: 10 !important; }
+
+/* Bolshevik's backdrop runs from cream to black, so the chart's words sit on small cream labels. */
+:root[data-theme="bolshevik"] :is(.bar-month, .bar-count:not(:empty), .site-footer p) {
+  padding: 1px 5px;
+  color: #111;
+  background: #e8dfd0;
+}
+:root[data-theme="bolshevik"] .bar-month.on { color: #f4eee3; background: #c8102e; }
+:root[data-theme="bolshevik"] .bar-month.on b { color: inherit; }
+:root[data-theme="bolshevik"] .tight :is(.bar-month, .bar-count:not(:empty)) { padding: 0 2px; }
+:root[data-theme="bolshevik"] .site-footer p { width: fit-content; margin-inline: auto; }
+/* The same label for the flag count. */
+:root[data-theme="bolshevik"] .gallery-controls .quest-count { background: #e8dfd0; }
+:root[data-theme="bolshevik"] .gallery-controls .quest-count { padding: 1px 6px; }

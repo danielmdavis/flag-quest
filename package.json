@@ -1,0 +1,13 @@
+{
+  "name": "flag-quest",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/serve.js",
+    "build": "node scripts/build.js",
+    "sync": "node scripts/sync.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}
