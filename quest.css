@@ -41,12 +41,16 @@
   color: var(--text);
   background: var(--panel);
   border: 1px solid var(--border);
+  border-radius: 0;
   padding: 8px 14px;
   cursor: pointer;
 }
 .layouts button:first-child { border-radius: 8px 0 0 8px; }
 .layouts button + button { border-left: 0; }
 .layouts button:last-child { border-radius: 0 8px 8px 0; }
+:root[data-theme="midnight"] .layouts button { border-radius: 0 !important; }
+:root[data-theme="midnight"] .layouts button:first-child { border-radius: 10px 0 0 10px !important; }
+:root[data-theme="midnight"] .layouts button:last-child { border-radius: 0 10px 10px 0 !important; }
 .layouts button[aria-pressed="true"] { color: var(--accent); background: var(--accent-soft); }
 
 /* The flag canvas is wider than the page needs; don't let it scroll sideways. */
