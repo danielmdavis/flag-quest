@@ -31,6 +31,7 @@
  "Somerville High School": { "region": "Massachusetts", "part": "Somerville" },
  "Somerville, MA": { "region": "Massachusetts", "part": "Somerville" },
  "The Cube, Somerville, MA": { "region": "Massachusetts", "part": "Somerville" },
+ "The Hearth, Somerville, MA": { "region": "Massachusetts", "part": "Somerville" },
  "Vienna, Austria": { "region": "Austria", "part": "Wien", "label": "Vienna" },
  "Wappingers Falls, NY": { "region": "New York", "part": "Dutchess", "label": "Wappingers Falls" },
  "Watertown, MA": { "region": "Massachusetts", "part": "Watertown" }
