@@ -9,12 +9,12 @@ const { load } = require("../lib/store");
 
 const PORT = Number(process.argv[2]) || 5318;
 const TYPES = {
-  ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8",
+  ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json",
   ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".gif": "image/gif",
   ".webp": "image/webp", ".woff": "font/woff", ".woff2": "font/woff2",
 };
 const PAGES = { "/": "index.html" };
-const ASSET = /^\/(?:[\w-]+\.(?:css|png)|(?:app|chart|theme)\.js|fonts\/[\w.-]+|art\/[\w-]+\.(?:svg|png|jpg))$/;
+const ASSET = /^\/(?:[\w-]+\.(?:css|png)|(?:app|chart|map|theme)\.js|(?:map|places)\.json|fonts\/[\w.-]+|art\/[\w-]+\.(?:svg|png|jpg))$/;
 
 function fileFor(url) {
   if (PAGES[url]) return path.join(ROOT, PAGES[url]);

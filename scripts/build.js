@@ -6,7 +6,9 @@ const { ROOT, VEXIL_DIR } = require("../lib/config");
 const { load, photoCrop, photoFile } = require("../lib/store");
 const { publicView } = require("../lib/quest");
 
-const PAGE_FILES = ["index.html", "app.js", "chart.js", "theme.js", "styles.css", "quest.css", "quest-favicon.png", "fonts"];
+const PLACES = require("../places.json");   // where each place is on the map
+
+const PAGE_FILES = ["index.html", "app.js", "chart.js", "map.js", "map.json", "places.json", "theme.js", "styles.css", "quest.css", "quest-favicon.png", "fonts"];
 
 // The live server tells "Flag.svg" from "flag.svg", and é from e + accent. A Mac doesn't, so check names exactly.
 function exists(file) {
@@ -32,9 +34,14 @@ function siteFiles({ entries }) {
   return files;
 }
 
+// Places the map can't show yet.
+const unmapped = ({ entries }) => [...new Set(entries.map((e) => e.photo.place))].filter((p) => p && !PLACES[p]);
+
 function build(out = path.join(ROOT, ".vercel", "output")) {
   const view = publicView(load().photos);
   for (const { photo: p } of view.entries) Object.assign(p, photoCrop(p.id));
+  const lost = unmapped(view);
+  if (lost.length) throw new Error(`Add to places.json, then run scripts/build-map.mjs: ${lost.join("; ")}`);
   const files = siteFiles(view);
   const missing = Object.entries(files).filter(([, from]) => !exists(from)).map(([to]) => to);
   if (missing.length) throw new Error(`Missing files:\n${missing.join("\n")}`);
@@ -57,5 +64,5 @@ function build(out = path.join(ROOT, ".vercel", "output")) {
   return { flags: view.entries.length, files: Object.keys(files).length };
 }
 
-module.exports = { build, siteFiles };
+module.exports = { build, siteFiles, unmapped };
 if (require.main === module) console.log(build());

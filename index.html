@@ -27,6 +27,7 @@
         <div class="layouts" role="group" aria-label="Layout">
           <button type="button" data-layout="timeline" aria-pressed="true">Timeline</button>
           <button type="button" data-layout="cards" aria-pressed="false">Cards</button>
+          <button type="button" data-layout="map" aria-pressed="false">Map</button>
         </div>
         <select id="gallery-sort" aria-label="Sort">
           <option value="new">Newest find first</option>
@@ -36,6 +37,7 @@
         <span id="gallery-count" class="quest-count" aria-live="polite"></span>
       </div>
       <div id="chart" class="chart"></div>
+      <div id="map" class="map hidden"></div>
       <div id="gallery" class="grid"></div>
     </section>
 
@@ -46,6 +48,7 @@
 
   <div id="zoom"><img alt="" /></div>
   <script src="chart.js"></script>
+  <script src="map.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

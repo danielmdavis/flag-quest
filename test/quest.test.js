@@ -201,3 +201,21 @@ test("the public build takes only the files its entries use", () => {
   assert.ok(!files.some((f) => /^(data|frozen|api|lib|\.env)/.test(f)));
   assert.ok(!files.includes("photos/a-icon0.jpg"));
 });
+
+test("every place on the map has an outline to land on, and Greater Boston's towns are real", () => {
+  const places = require("../places.json"), map = require("../map.json");
+  const names = (scene) => scene.shapes.map((s) => s.name);
+  for (const [place, { region, part }] of Object.entries(places)) {
+    assert.ok(names(map.world).includes(region), place);
+    if (part) assert.equal(names(map.regions[region]).filter((n) => n === part).length, 1, place);
+  }
+  const { region, parts } = map.areas["Greater Boston"];
+  for (const part of parts) assert.ok(names(map.regions[region]).includes(part) && names(map.areas["Greater Boston"]).includes(part), part);
+  for (const scene of [map.world, ...Object.values(map.regions)]) assert.ok(scene.shapes.every((s) => s.d && s.at.every(Number.isFinite)));
+});
+
+test("a published place the map doesn't know is caught before publishing", () => {
+  const { unmapped } = require("../scripts/build");
+  const at = (place) => ({ photo: { place } });
+  assert.deepEqual(unmapped({ entries: [at("Malta"), at(""), at("Atlantis"), at("Atlantis")] }), ["Atlantis"]);
+});

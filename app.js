@@ -119,9 +119,21 @@
 
   let layout = "timeline";
   const chart = flagChart($("chart"), { photoUrl, showDate, zoom: (...photo) => justClosed || showZoom(...photo) });
+  const map = flagMap($("map"), { onChange: () => renderGallery() });
+  let mapLoad = null;
+  // The outlines are large, so they wait until someone opens the map.
+  function loadMap() {
+    const get = (url) => fetch(url).then((res) => (res.ok ? res.json() : Promise.reject(new Error(`status ${res.status}`))));
+    mapLoad ||= Promise.all([get("/map.json"), get("/places.json")]).then(
+      ([outlines, where]) => { map.load(outlines, where); mapLoad.done = true; },
+      () => { mapLoad = null; mapFailed = true; },
+    ).then(() => layout === "map" && renderGallery());
+  }
+  let mapFailed = false;
   document.querySelectorAll("[data-layout]").forEach((b) => b.addEventListener("click", () => {
     layout = b.dataset.layout;
     document.querySelectorAll("[data-layout]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    if (layout === "map") { mapFailed = false; loadMap(); }
     renderGallery();
   }));
 
@@ -132,10 +144,17 @@
       .sort(SORTS[$("gallery-sort").value]);
     hoveredCycle = null;
     $("chart").classList.toggle("hidden", layout !== "timeline" || !quest.entries.length);
-    $("gallery").classList.toggle("hidden", layout === "timeline" && list.length > 0);
-    $("gallery-sort").classList.toggle("hidden", layout === "timeline");
+    $("map").classList.toggle("hidden", layout !== "map" || !mapLoad?.done);
     if (layout === "timeline") chart.show(list);
-    $("gallery").replaceChildren(...(layout === "cards" ? list.map(renderCard) : []));
+    if (layout === "map") map.show(list);
+    const cards = layout === "cards" ? list : layout === "map" ? map.picked(list) : [];
+    $("gallery").classList.toggle("hidden", layout === "timeline" && list.length > 0);
+    $("gallery-sort").classList.toggle("hidden", layout === "timeline" || (layout === "map" && !map.open));
+    $("gallery").replaceChildren(...cards.map(renderCard));
+    if (layout === "map" && !mapLoad?.done) {
+      $("gallery").append(make("p", "empty-note", mapFailed ? "The map didn't load. Press Map to try again." : "Loading the map…"));
+      return;
+    }
     const total = quest.entries.length;
     $("gallery-count").textContent = q ? `${list.length} of ${total} flags` : `${total} ${total === 1 ? "flag" : "flags"} found`;
     if (!list.length) $("gallery").append(make("p", "empty-note", q ? "No matches." : "No flags yet."));
