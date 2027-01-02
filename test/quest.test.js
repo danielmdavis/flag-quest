@@ -219,3 +219,30 @@ test("a published place the map doesn't know is caught before publishing", () =>
   const at = (place) => ({ photo: { place } });
   assert.deepEqual(unmapped({ entries: [at("Malta"), at(""), at("Atlantis"), at("Atlantis")] }), ["Atlantis"]);
 });
+
+test("sets count each member once, variants included, and list what's missing", () => {
+  const { setsOf } = require("../lib/sets");
+  const v = view(photo("a", 1, [["Ukraine"]]), photo("b", 2, [["Ukraine (Trident)"]]), photo("c", 3, [["Iran (Monarchist)"]]),
+    photo("d", 4, [["Maine"]]), photo("e", 5, [["Maine pride"]]), photo("f", 6, [["Pansexual pride"]]));
+  const sets = Object.fromEntries(setsOf(v.entries).map((s) => [s.name, s]));
+  assert.deepEqual(Object.values(sets).map((s) => [s.name, s.found.length, s.total]),
+    [["Countries", 2, 195], ["U.S. states", 1, 50], ["New England states", 1, 6], ["U.S. military branches", 0, 6], ["Pride flags", 1, 52]]);
+  for (const s of Object.values(sets)) assert.equal(s.found.length + s.missing.length, s.total);
+  assert.ok(!sets.Countries.missing.includes("Iran") && sets.Countries.missing.includes("Peru"));
+});
+
+test("treemap tiles fill the box without overlapping, each as large as its count", () => {
+  const vm = require("vm"), fs = require("fs"), path = require("path");
+  const box = {};
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, "../stats.js"), "utf8") + ";this.tiles = treemapTiles", box);
+  const items = [41, 15, 11, 11, 8, 5, 3, 2, 1, 1, 1].map((count) => ({ count }));
+  const tiles = box.tiles(items, 900, 500), unit = (900 * 500) / 99;
+  assert.equal(tiles.length, items.length);
+  for (const t of tiles) {
+    assert.ok(Math.abs(t.w * t.h - t.item.count * unit) < 0.01);
+    assert.ok(t.x >= 0 && t.y >= 0 && t.x + t.w < 900.01 && t.y + t.h < 500.01);
+    for (const o of tiles) {
+      if (o !== t) assert.ok(t.x + t.w < o.x + 0.01 || o.x + o.w < t.x + 0.01 || t.y + t.h < o.y + 0.01 || o.y + o.h < t.y + 0.01);
+    }
+  }
+});

@@ -14,7 +14,7 @@ const TYPES = {
   ".webp": "image/webp", ".woff": "font/woff", ".woff2": "font/woff2",
 };
 const PAGES = { "/": "index.html" };
-const ASSET = /^\/(?:[\w-]+\.(?:css|png)|(?:app|chart|map|theme)\.js|(?:map|places)\.json|fonts\/[\w.-]+|art\/[\w-]+\.(?:svg|png|jpg))$/;
+const ASSET = /^\/(?:[\w-]+\.(?:css|png)|(?:app|chart|map|stats|theme)\.js|(?:map|places)\.json|fonts\/[\w.-]+|art\/[\w-]+\.(?:svg|png|jpg))$/;
 
 function fileFor(url) {
   if (PAGES[url]) return path.join(ROOT, PAGES[url]);

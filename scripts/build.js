@@ -5,10 +5,11 @@ const path = require("path");
 const { ROOT, VEXIL_DIR } = require("../lib/config");
 const { load, photoCrop, photoFile } = require("../lib/store");
 const { publicView } = require("../lib/quest");
+const { setsOf } = require("../lib/sets");
 
 const PLACES = require("../places.json");   // where each place is on the map
 
-const PAGE_FILES = ["index.html", "app.js", "chart.js", "map.js", "map.json", "places.json", "theme.js", "styles.css", "quest.css", "quest-favicon.png", "fonts"];
+const PAGE_FILES = ["index.html", "app.js", "chart.js", "map.js", "stats.js", "map.json", "places.json", "theme.js", "styles.css", "quest.css", "quest-favicon.png", "fonts"];
 
 // The live server tells "Flag.svg" from "flag.svg", and é from e + accent. A Mac doesn't, so check names exactly.
 function exists(file) {
@@ -52,7 +53,7 @@ function build(out = path.join(ROOT, ".vercel", "output")) {
     fs.mkdirSync(path.dirname(path.join(site, to)), { recursive: true });
     fs.cpSync(from, path.join(site, to), { recursive: true });
   }
-  fs.writeFileSync(path.join(site, "quest.json"), JSON.stringify(view));
+  fs.writeFileSync(path.join(site, "quest.json"), JSON.stringify({ ...view, sets: setsOf(view.entries) }));
   fs.writeFileSync(path.join(out, "config.json"), JSON.stringify({
     version: 3,
     routes: [

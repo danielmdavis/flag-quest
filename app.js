@@ -2,6 +2,9 @@
   const $ = (id) => document.getElementById(id);
   const photoUrl = (id, size = "small") => `/photos/${encodeURIComponent(id)}-${size}.jpg`;
   const normalize = (s) => s.normalize("NFD").replace(/[\u0300-\u036f'’]/g, "").toLowerCase().trim();
+  const singular = (q) => q.replace(/ies$/, "y").replace(/([^s])s$/, "$1");
+  const matches = (e, q) => [e.name, e.photo.place, e.kind].some((t) => normalize(t).includes(q)) ||
+    normalize(e.kind).includes(singular(q));   // "countries" finds the kind "Country"
   const showDate = (iso, opts = { year: "numeric", month: "short", day: "numeric" }) =>
     new Date(`${iso}T12:00:00Z`).toLocaleDateString(undefined, { timeZone: "UTC", ...opts });
 
@@ -120,6 +123,7 @@
   let layout = "timeline";
   const chart = flagChart($("chart"), { photoUrl, showDate, zoom: (...photo) => justClosed || showZoom(...photo) });
   const map = flagMap($("map"), { onChange: () => renderGallery() });
+  const stats = flagStats($("stats"), { photoUrl, showDate });
   let mapLoad = null;
   // The outlines are large, so they wait until someone opens the map.
   function loadMap() {
@@ -138,18 +142,21 @@
   }));
 
   function renderGallery() {
-    const q = normalize($("gallery-search").value);
+    const q = layout === "stats" ? "" : normalize($("gallery-search").value);   // statistics cover every flag
     const list = quest.entries
-      .filter((e) => [e.name, e.photo.place].some((t) => normalize(t).includes(q)))
+      .filter((e) => matches(e, q))
       .sort(SORTS[$("gallery-sort").value]);
     hoveredCycle = null;
     $("chart").classList.toggle("hidden", layout !== "timeline" || !quest.entries.length);
     $("map").classList.toggle("hidden", layout !== "map" || !mapLoad?.done);
+    $("stats").classList.toggle("hidden", layout !== "stats" || !quest.entries.length);
+    $("gallery-search").classList.toggle("hidden", layout === "stats");
     if (layout === "timeline") chart.show(list);
+    if (layout === "stats") stats.show(quest);
     if (layout === "map") map.show(list);
     const cards = layout === "cards" ? list : layout === "map" ? map.picked(list) : [];
-    $("gallery").classList.toggle("hidden", layout === "timeline" && list.length > 0);
-    $("gallery-sort").classList.toggle("hidden", layout === "timeline" || (layout === "map" && !map.open));
+    $("gallery").classList.toggle("hidden", ["timeline", "stats"].includes(layout) && list.length > 0);
+    $("gallery-sort").classList.toggle("hidden", ["timeline", "stats"].includes(layout) || (layout === "map" && !map.open));
     $("gallery").replaceChildren(...cards.map(renderCard));
     if (layout === "map" && !mapLoad?.done) {
       $("gallery").append(make("p", "empty-note", mapFailed ? "The map didn't load. Press Map to try again." : "Loading the map…"));

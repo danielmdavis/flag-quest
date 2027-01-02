@@ -108,21 +108,23 @@ body { overflow-x: clip; }
 }
 
 /* ---------- Map ---------- */
-.map {
-  --box: #000;
+.map, .stats-view {
   --land: color-mix(in oklab, var(--border) 85%, var(--panel));
   --heat-1: color-mix(in oklab, var(--accent) 28%, var(--panel));
   --heat-2: color-mix(in oklab, var(--accent) 50%, var(--panel));
   --heat-3: color-mix(in oklab, var(--accent) 76%, var(--panel));
   --heat-4: var(--accent);
   --heat-5: color-mix(in oklab, var(--accent) 52%, var(--text));
+}
+.map {
+  --box: #000;
   margin-bottom: 24px;
   padding: 16px 18px;
   background: var(--panel);
   border: 1px solid var(--border);
   border-radius: 12px;
 }
-:root[data-theme="bolshevik"] .map { --land: #d3c8b4; }
+:root[data-theme="bolshevik"] :is(.map, .stats-view) { --land: #d3c8b4; }
 :root:is([data-theme="acid"], [data-theme="midnight"]) .map { --box: var(--text); }
 .map-crumbs { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin-bottom: 8px; color: var(--muted); }
 .map-crumbs b { color: var(--text); }
@@ -203,6 +205,82 @@ body { overflow-x: clip; }
   .map { padding: 12px; }
   .map-legend { gap: 4px 7px; font-size: 12px; }
   .map-legend i { width: 14px; }
+}
+
+/* ---------- Statistics ---------- */
+.stats-view {
+  --heat-2: color-mix(in oklab, var(--accent) 42%, var(--panel));   /* firmer than the map's: whole names sit on these */
+  --heat-3: color-mix(in oklab, var(--accent) 88%, var(--panel));
+  display: grid;
+  align-items: start;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+.stats-panel { padding: 16px 18px 18px; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; }
+.stats-panel:first-child { grid-column: 1 / -1; }
+.stats-panel h2 { margin: 0; font: 700 18px var(--font-title); color: var(--text); }
+.stats-panel > p { margin: 2px 0 14px; font-size: 13px; color: var(--muted); }
+.stats-view [role="button"] { cursor: pointer; }   /* not <button>: some styles reshape those */
+.stats-view [role="button"]:focus-visible { outline: 2px solid var(--text); outline-offset: 1px; }
+.treemap { position: relative; }
+.treemap [role="button"] {
+  position: absolute;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding: 7px 9px;
+  font-size: 14px;
+  line-height: 1.2;
+  border-radius: 4px;
+}
+.treemap [role="button"]:is(.heat-3, .heat-4, .heat-5) { color: var(--panel); }
+.treemap [role="button"]:is(:hover, .on) { box-shadow: inset 0 0 0 2px var(--text); }
+.treemap [role="button"].small { padding: 4px; font-size: 11px; line-height: 1.15; }
+.stat-row {
+  display: grid;
+  grid-template-columns: minmax(0, 15em) minmax(0, 1fr);
+  align-items: center;
+  gap: 4px 14px;
+  padding: 6px 8px;
+  margin: 0 -8px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+.stats-view .stat-row:is(:hover, .on) { background: var(--accent-soft); }
+.stat-row small { display: block; font-size: 12px; color: var(--muted); }
+.stat-bar { display: flex; align-items: center; gap: 8px; }
+.stat-bar i { flex: none; height: 16px; min-width: 3px; background: var(--accent); border-radius: 0 4px 4px 0; }
+.stat-bar.track { display: block; height: 16px; background: var(--land); border-radius: 4px; overflow: hidden; }
+.stat-bar.track i { display: block; height: 100%; }
+.stats-tip {
+  position: fixed;
+  z-index: 20;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(600px, calc(100vw - 16px));
+  max-height: calc(100vh - 16px);
+  overflow: hidden;
+  padding: 10px 13px 12px;
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 12px 32px -10px var(--zoom-shadow);
+  pointer-events: none;
+}
+.stats-tip ul { margin: 7px 0 0; padding: 0; list-style: none; column-gap: 16px; }
+.stats-tip li { display: flex; align-items: center; gap: 7px; padding: 2px 0; break-inside: avoid; }
+.stats-tip img { flex: none; width: 24px; height: 16px; object-fit: contain; }
+.stats-tip p { max-width: 540px; margin: 8px 0 0; color: var(--muted); }
+@media (max-width: 900px) { .stats-view { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 720px) {
+  .stats-panel { padding: 12px; }
+  .stat-row { grid-template-columns: minmax(0, 10.5em) minmax(0, 1fr); }
+  .stats-tip { font-size: 12px; }
+  .layouts button { padding-inline: 12px; }
 }
 
 /* ---------- Logo ---------- */
