@@ -1,6 +1,6 @@
 // The gallery's map: a heatmap of where the flags were found. The world opens into a state or country, split into its
 // towns, counties or provinces, and Massachusetts opens once more into Greater Boston.
-function flagMap(root, { onChange }) {
+function flagMap(root, { flagList, onChange }) {
   const STEPS = [1, 2, 5, 13, 36];   // the fewest flags that earn each shade
   const shade = (n) => STEPS.findLastIndex((least) => n >= least) + 1;
   const still = matchMedia("(prefers-reduced-motion: reduce)");
@@ -31,7 +31,6 @@ function flagMap(root, { onChange }) {
   const crumbs = make("nav", "map-crumbs");
   crumbs.setAttribute("aria-label", "Map");
   const stage = make("div", "map-stage");
-  const tip = make("div", "map-tip");
   const legend = make("div", "map-legend", "Flags found");
   STEPS.forEach((least, i) => {
     const next = STEPS[i + 1];
@@ -46,7 +45,7 @@ function flagMap(root, { onChange }) {
 
   let map = null, places = {}, entries = [];
   let region = null, area = null, pick = null;
-  let spots = [];   // what can be clicked now: { key, name, count, box, go }
+  let spots = [];   // what can be pointed at now: { key, name, count, entries, box, go }
 
   const spotOf = (e) => places[e.photo.place] || {};
   const inArea = (name, part) => map.areas[name].parts.includes(part);
@@ -55,6 +54,7 @@ function flagMap(root, { onChange }) {
     return (!region || s.region === region) && (!area || inArea(area, s.part));
   };
   const areaOf = (part) => !area && Object.keys(map.areas).find((a) => map.areas[a].region === region && inArea(a, part));
+  let everywhere = null;
   const LOOSE = "";   // the key for flags whose place is only a state or country
 
   // ---------- Moving around ----------
@@ -79,9 +79,10 @@ function flagMap(root, { onChange }) {
       const s = spotOf(e);
       const key = region ? s.part || LOOSE : s.region;
       if (key === undefined) continue;
-      if (!found.has(key)) found.set(key, { names: new Set(), count: 0 });
+      if (!found.has(key)) found.set(key, { names: new Set(), count: 0, entries: [] });
       found.get(key).names.add(region ? s.label || s.part : s.region);
       found.get(key).count += 1;
+      found.get(key).entries.push(e);
     }
     for (const f of found.values()) f.name = [...f.names].join(", ");
     return found;
@@ -138,8 +139,8 @@ function flagMap(root, { onChange }) {
 
     const svg = draw("svg", { "aria-hidden": "true" });
     const land = draw("g", { class: "map-land" }, svg);
-    stage.replaceChildren(svg, tip);
-    tip.hidden = true;
+    stage.replaceChildren(svg);
+    flagList.close();
     const shapes = new Map();
     for (const s of scene.shapes) {
       const n = whole ? total : found.get(s.name)?.count || 0;
@@ -173,11 +174,13 @@ function flagMap(root, { onChange }) {
     for (const [key, f] of found) {
       const s = shapes.get(key);
       if (!s || whole) continue;
-      const spot = { key, el: s.el, room: s.room * scale, name: f.name, count: f.count, box: place(s.el.getBBox()), x: s.at[0] * scale + left, y: s.at[1] * scale + top };
+      const spot = { key, el: s.el, room: s.room * scale, name: f.name, count: f.count, entries: f.entries, mark: make("i"), box: place(s.el.getBBox()), x: s.at[0] * scale + left, y: s.at[1] * scale + top };
       spot.area = region && areaOf(key);
       spot.go = region ? () => choose(key) : () => go({ region: key }, spot.box);
       spots.push(spot);
     }
+    // With nothing closer to pick, the whole region lists its flags.
+    everywhere = whole && { name: region, count: total, entries: entries.filter(inView), mark: make("i") };
     // A country too small to see gets a dot, if nothing else is right beside it.
     for (const s of spots) {
       const lonely = spots.every((o) => o === s || Math.hypot(o.x - s.x, o.y - s.y) > 16);
@@ -195,6 +198,7 @@ function flagMap(root, { onChange }) {
       const members = spots.filter((s) => s.area === name);
       if (!members.length) return;
       const count = members.reduce((n, s) => n + s.count, 0);
+      const here = { name, count, entries: members.flatMap((s) => s.entries), mark: make("i") };
       const all = map.areas[name].parts.map((p) => place(shapes.get(p).el.getBBox()));
       const x0 = Math.min(...all.map((b) => b.x)), x1 = Math.max(...all.map((b) => b.x + b.w));
       const y0 = Math.min(...all.map((b) => b.y)), y1 = Math.max(...all.map((b) => b.y + b.h));
@@ -203,7 +207,7 @@ function flagMap(root, { onChange }) {
       const box = { x: Math.round((x0 + x1 - side) / 2) + 0.5, y: Math.round((y0 + y1 - side) / 2) + 0.5, w: side, h: side };
       const line = draw("rect", { class: "map-area", x: box.x, y: box.y, width: side, height: side }, svg);
       const open = () => go({ region, area: name }, box);
-      const b = button("map-open", "", open);
+      const b = lists(button("map-open", "", open), here);
       const words = make("span");
       words.append(make("b", "", `${name} ${count}`), make("small", "", touch.matches ? "Tap to zoom in" : "Click to zoom in"));
       const lens = draw("svg", { viewBox: "0 0 20 20", "aria-hidden": "true" }, b);
@@ -220,7 +224,7 @@ function flagMap(root, { onChange }) {
       taken.push({ x, y, w, h }, box);
       for (const s of members) s.go = open;
       spots = spots.filter((s) => s.area !== name);
-      spots.push(...members.map((s) => ({ ...s, name, count, line })));
+      spots.push(...members.map((s) => ({ ...s, ...here, line })));
     }
 
     renderCrumbs(total);
@@ -253,14 +257,14 @@ function flagMap(root, { onChange }) {
   // The same places as a list: easier to hit than Rhode Island, and the way in for keyboards and screen readers.
   function renderChips(found, whole) {
     const list = new Map();
-    for (const s of spots) list.set(s.line ? s.name : s.key, { name: s.name, count: s.count, go: s.go, opens: !region || !!s.line, key: s.key });
+    for (const s of spots) list.set(s.line ? s.name : s.key, { name: s.name, count: s.count, entries: s.entries, go: s.go, opens: !region || !!s.line, key: s.key });
     const loose = region && !whole && found.get(LOOSE);
     const items = [...list.values()].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
-    if (loose) items.push({ name: `Somewhere in ${region}`, count: loose.count, go: () => choose(LOOSE), key: LOOSE });
+    if (loose) items.push({ name: `Somewhere in ${region}`, count: loose.count, entries: loose.entries, go: () => choose(LOOSE), key: LOOSE });
     chips.setAttribute("aria-label", region ? `Places in ${area || region}` : "States and countries");
     const old = [...chips.children].indexOf(document.activeElement);
     chips.replaceChildren(...items.map((it) => {
-      const b = button("map-chip", it.name, it.go);
+      const b = lists(button("map-chip", it.name, it.go), it);
       b.append(make("span", "", String(it.count)));
       if (!it.opens) b.setAttribute("aria-pressed", String(pick === it.key));
       return b;
@@ -269,6 +273,20 @@ function flagMap(root, { onChange }) {
   }
 
   // ---------- Pointing ----------
+  const list = (s, x, y) => flagList.open(s.mark, { title: `${s.name}: ${flags(s.count)}`, entries: s.entries }, x, y);
+  // A button that lists its flags while it's pointed at or reached by keyboard.
+  function lists(b, place) {
+    const s = { ...place, mark: b };
+    b.addEventListener("pointermove", (e) => e.pointerType === "mouse" && list(s, e.clientX, e.clientY));
+    b.addEventListener("pointerleave", () => flagList.close());
+    b.addEventListener("focus", () => {
+      const r = b.getBoundingClientRect();
+      if (b.matches(":focus-visible")) list(s, r.left, r.bottom - 8);
+    });
+    b.addEventListener("blur", () => flagList.close());
+    return b;
+  }
+
   // The shape under the pointer, or the nearest one with flags: some states are a few pixels wide.
   function under(e) {
     const r = stage.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
@@ -281,19 +299,16 @@ function flagMap(root, { onChange }) {
     return tiny.sort((a, b) => Math.hypot(a.x - x, a.y - y) - Math.hypot(b.x - x, b.y - y))[0] || null;
   }
   stage.addEventListener("pointermove", (e) => {
-    if (e.pointerType !== "mouse" || e.target.closest(".map-open")) { tip.hidden = true; return; }
-    const s = under(e), r = stage.getBoundingClientRect();
-    stage.classList.toggle("pointing", !!s);
+    if (e.pointerType !== "mouse" || e.target.closest(".map-open")) return;
+    const s = under(e) || (everywhere && e.target.closest(".map-land path") && everywhere);
+    stage.classList.toggle("pointing", !!s?.go);
     stage.querySelectorAll(".hot").forEach((n) => n.classList.remove("hot"));
-    tip.hidden = !s;
-    if (!s) return;
+    if (!s) { flagList.close(); return; }
     if (s.line) s.line.classList.add("hot");
     else s.el?.classList.add("hot");
-    tip.replaceChildren(make("b", "", s.name), ` ${flags(s.count)}`);
-    tip.style.left = `${clamp(e.clientX - r.left, tip.offsetWidth / 2, r.width - tip.offsetWidth / 2)}px`;
-    tip.style.top = `${e.clientY - r.top}px`;
+    list(s, e.clientX, e.clientY);
   });
-  stage.addEventListener("pointerleave", () => { tip.hidden = true; });
+  stage.addEventListener("pointerleave", () => flagList.close());
   stage.addEventListener("click", (e) => { if (!e.target.closest(".map-open")) under(e)?.go(); });
 
   let width = 0;

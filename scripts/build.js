@@ -9,7 +9,7 @@ const { statsOf } = require("../lib/sets");
 
 const PLACES = require("../places.json");   // where each place is on the map
 
-const PAGE_FILES = ["index.html", "app.js", "chart.js", "map.js", "stats.js", "map.json", "places.json", "theme.js", "styles.css", "quest.css", "quest-favicon.png", "fonts"];
+const PAGE_FILES = ["index.html", "app.js", "chart.js", "list.js", "map.js", "stats.js", "map.json", "places.json", "theme.js", "styles.css", "quest.css", "quest-favicon.png", "fonts"];
 
 // The live server tells "Flag.svg" from "flag.svg", and é from e + accent. A Mac doesn't, so check names exactly.
 function exists(file) {

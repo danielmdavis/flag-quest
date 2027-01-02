@@ -73,10 +73,10 @@ function monthsBetween(first, last) {
   return out;
 }
 
-function flagStats(root, { photoUrl, showDate, openCards }) {
+function flagStats(root, { flagList, showDate, openCards }) {
   const STEPS = [1, 2, 5, 10, 30];   // the fewest flags that earn each shade
   const MONTH_STEPS = [1, 2, 3, 5, 8];   // the same, for one month
-  const BIG_DAY = 3, GAP = 3, EDGE = 8;
+  const BIG_DAY = 3, GAP = 3;
   const SHORT = {   // for tiles too small for the whole name
     "International organization": "Int’l org",
     "Civil society organization": "Civil society",
@@ -134,45 +134,7 @@ function flagStats(root, { photoUrl, showDate, openCards }) {
   sets.append(setRows);
 
   // ---------- The list that opens over a tile or bar ----------
-  const tip = make("div", "stats-tip");
-  tip.id = "stats-tip";
-  tip.hidden = true;
-  document.body.append(tip);
-  let from = null;
-
-  function close() {
-    from?.classList.remove("on");
-    from?.removeAttribute("aria-describedby");
-    from = null;
-    tip.hidden = true;
-  }
-  function open(el, { title, entries, missing }, x, y, touched) {
-    if (from !== el) {
-      close();
-      from = el;
-      el.classList.add("on");
-      el.setAttribute("aria-describedby", tip.id);
-      const list = make("ul");
-      for (const e of [...entries].sort((a, b) => a.name.localeCompare(b.name))) {
-        const item = make("li", "", e.name), img = make("img");
-        img.alt = "";
-        img.src = e.official || photoUrl(e.photo.id, `icon${e.icon}`);
-        item.prepend(img);
-        list.append(item);
-      }
-      list.style.columnCount = Math.min(innerWidth < 560 ? 2 : 3, Math.ceil(entries.length / 9)) || 1;
-      tip.replaceChildren(make("b", "", title), list);
-      if (missing?.length) {
-        tip.append(make("p", "", missing.length > 60 ? `${missing.length} still to find` : `Still to find: ${missing.join(", ")}`));
-      }
-      if (touched) tip.append(make("p", "", "Tap again for the photos"));
-      tip.hidden = false;
-    }
-    const { offsetWidth: w, offsetHeight: h } = tip;
-    const beside = x + 16 + w > innerWidth - EDGE ? x - 16 - w : x + 16;
-    tip.style.left = `${clamp(beside, EDGE, Math.max(EDGE, innerWidth - w - EDGE))}px`;
-    tip.style.top = `${clamp(y + 16, EDGE, Math.max(EDGE, innerHeight - h - EDGE))}px`;
-  }
+  const { open, close } = flagList;
   function opens(el, what, label = what.title.split(": ")[0]) {
     let touched = false;
     const go = () => { close(); openCards({ label, entries: what.entries }); };
@@ -187,7 +149,7 @@ function flagStats(root, { photoUrl, showDate, openCards }) {
     el.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && close());
     el.addEventListener("focus", () => el.matches(":focus-visible") && here());
     el.addEventListener("blur", close);
-    el.addEventListener("click", () => (touched && from !== el ? here() : go()));
+    el.addEventListener("click", () => (touched && flagList.from !== el ? here() : go()));
     el.addEventListener("keydown", (e) => {
       if (e.key !== "Enter" && e.key !== " ") return;
       e.preventDefault();
@@ -195,11 +157,6 @@ function flagStats(root, { photoUrl, showDate, openCards }) {
     });
     return el;
   }
-  document.addEventListener("pointerdown", (e) => from && !from.contains(e.target) && close());
-  document.addEventListener("keydown", (e) => e.key === "Escape" && close());
-  // Tabbing to a tile can scroll the page, and that shouldn't close its list.
-  addEventListener("scroll", () => from && (from.matches(":focus-visible") ? from.dispatchEvent(new Event("focus")) : close()), { passive: true });
-
   // ---------- Kinds ----------
   let groups = [], width = 0;
   function drawTreemap() {
@@ -433,7 +390,7 @@ function flagStats(root, { photoUrl, showDate, openCards }) {
     const list = (p) => ({ title: `${showDate(p.date)}: ${p.total} so far, ${p.found.length} that day`, entries: p.found });
     const point = (e, touched) => {
       const p = near(e);
-      if (from !== line || at !== p) { close(); at = p; }
+      if (flagList.from !== line || at !== p) { close(); at = p; }
       dot.setAttribute("cx", p.x);
       dot.setAttribute("cy", Y(p.total));
       dot.setAttribute("visibility", "visible");
@@ -449,7 +406,7 @@ function flagStats(root, { photoUrl, showDate, openCards }) {
       dot.setAttribute("visibility", "hidden");
     };
     svg.onclick = (e) => {
-      const again = from === line && at === near(e);
+      const again = flagList.from === line && at === near(e);
       if (touched && !again) { point(e, true); return; }
       const p = near(e);
       close();

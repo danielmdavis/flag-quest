@@ -172,20 +172,6 @@ body { overflow-x: clip; }
 .map-open :is(b, small) { display: block; white-space: nowrap; line-height: 1.3; }
 .map-open b { font-size: 14px; }
 .map-open small { font-size: 12px; color: var(--muted); }
-.map-tip {
-  position: absolute;
-  z-index: 2;
-  padding: 5px 10px;
-  font-size: 13px;
-  white-space: nowrap;
-  color: var(--text);
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  box-shadow: 0 6px 16px -8px var(--zoom-shadow);
-  transform: translate(-50%, calc(-100% - 12px));
-  pointer-events: none;
-}
 .map-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-top: 10px; font-size: 13px; color: var(--muted); }
 .map-legend span { display: flex; align-items: center; gap: 5px; }
 .map-legend i { width: 18px; height: 12px; border-radius: 3px; }
@@ -294,7 +280,7 @@ body { overflow-x: clip; }
 .stat-bar i { flex: none; height: 16px; min-width: 3px; background: var(--accent); border-radius: 0 4px 4px 0; }
 .stat-bar.track { display: block; height: 16px; background: var(--land); border-radius: 4px; overflow: hidden; }
 .stat-bar.track i { display: block; height: 100%; }
-.stats-tip {
+.flag-list {
   position: fixed;
   z-index: 20;
   box-sizing: border-box;
@@ -312,10 +298,10 @@ body { overflow-x: clip; }
   box-shadow: 0 12px 32px -10px var(--zoom-shadow);
   pointer-events: none;
 }
-.stats-tip ul { margin: 7px 0 0; padding: 0; list-style: none; column-gap: 16px; }
-.stats-tip li { display: flex; align-items: center; gap: 7px; padding: 2px 0; break-inside: avoid; }
-.stats-tip img { flex: none; width: 24px; height: 16px; object-fit: contain; }
-.stats-tip p { max-width: 540px; margin: 8px 0 0; color: var(--muted); }
+.flag-list ul { margin: 7px 0 0; padding: 0; list-style: none; column-gap: 16px; }
+.flag-list li { display: flex; align-items: center; gap: 7px; padding: 2px 0; break-inside: avoid; }
+.flag-list img { flex: none; width: 24px; height: 16px; object-fit: contain; }
+.flag-list p { max-width: 540px; margin: 8px 0 0; color: var(--muted); }
 @media (max-width: 900px) { .stats-view { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 720px) {
   .stats-panel { padding: 12px; }
@@ -330,7 +316,7 @@ body { overflow-x: clip; }
   .kind-months .long { display: none; }
   .kind-months .short { display: inline; }
   .stat-row { grid-template-columns: minmax(0, 10.5em) minmax(0, 1fr); }
-  .stats-tip { font-size: 12px; }
+  .flag-list { font-size: 12px; }
   .layouts button { padding-inline: 12px; }
 }
 

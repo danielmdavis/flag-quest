@@ -123,8 +123,9 @@
   let layout = "timeline";
   let only = null;   // flags picked on the statistics page: { label, keys }
   const chart = flagChart($("chart"), { photoUrl, showDate, zoom: (...photo) => justClosed || showZoom(...photo) });
-  const map = flagMap($("map"), { onChange: () => renderGallery() });
-  const stats = flagStats($("stats"), { photoUrl, showDate, openCards });
+  const flagList = flagListPopup({ photoUrl });
+  const map = flagMap($("map"), { flagList, onChange: () => renderGallery() });
+  const stats = flagStats($("stats"), { flagList, showDate, openCards });
   let mapLoad = null;
   // The outlines are large, so they wait until someone opens the map or the statistics.
   function loadMap() {
