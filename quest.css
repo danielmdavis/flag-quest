@@ -51,6 +51,7 @@
 :root[data-theme="midnight"] .layouts button { border-radius: 0 !important; }
 :root[data-theme="midnight"] .layouts button:first-child { border-radius: 10px 0 0 10px !important; }
 :root[data-theme="midnight"] .layouts button:last-child { border-radius: 0 10px 10px 0 !important; }
+.only { color: var(--accent); background: var(--accent-soft); }
 .layouts button[aria-pressed="true"] { color: var(--accent); background: var(--accent-soft); }
 
 /* The flag canvas is wider than the page needs; don't let it scroll sideways. */
@@ -126,6 +127,7 @@ body { overflow-x: clip; }
 }
 :root[data-theme="bolshevik"] :is(.map, .stats-view) { --land: #d3c8b4; }
 :root:is([data-theme="acid"], [data-theme="midnight"]) .map { --box: var(--text); }
+.map h2 { margin: 0 0 4px; font: 700 18px var(--font-title); color: var(--text); }
 .map-crumbs { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin-bottom: 8px; color: var(--muted); }
 .map-crumbs b { color: var(--text); }
 .map-crumbs button { padding: 0; font: inherit; color: var(--accent); background: none; border: 0; cursor: pointer; }
@@ -218,7 +220,12 @@ body { overflow-x: clip; }
   margin-bottom: 24px;
 }
 .stats-panel { padding: 16px 18px 18px; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; }
-.stats-panel:first-child { grid-column: 1 / -1; }
+.stats-panel.wide, .headlines { grid-column: 1 / -1; }
+.headlines { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 20px; }
+.headline { padding: 12px 18px 14px; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; }
+.headline :is(b, span, small) { display: block; }
+.headline b { font: 700 34px/1.15 var(--font-title); color: var(--accent); }
+.headline small { font-size: 12px; color: var(--muted); }
 .stats-panel h2 { margin: 0; font: 700 18px var(--font-title); color: var(--text); }
 .stats-panel > p { margin: 2px 0 14px; font-size: 13px; color: var(--muted); }
 .stats-view [role="button"] { cursor: pointer; }   /* not <button>: some styles reshape those */
@@ -237,6 +244,40 @@ body { overflow-x: clip; }
 .treemap [role="button"]:is(.heat-3, .heat-4, .heat-5) { color: var(--panel); }
 .treemap [role="button"]:is(:hover, .on) { box-shadow: inset 0 0 0 2px var(--text); }
 .treemap [role="button"].small { padding: 4px; font-size: 11px; line-height: 1.15; }
+.kind-months {
+  display: grid;
+  grid-template-columns: minmax(0, max-content) repeat(var(--months), minmax(0, 1fr));
+  gap: 3px;
+  font-size: 13px;
+}
+.kind-months > * { display: grid; align-content: center; min-height: 24px; border-radius: 4px; }
+.kind-months > :is([class^="heat"], .month) { text-align: center; }
+.kind-months > :is(.heat-3, .heat-4, .heat-5) { color: var(--panel); }
+.kind-months > .none { background: color-mix(in oklab, var(--land) 30%, transparent); }
+.kind-months > .month { align-content: end; font-size: 12px; color: var(--muted); }
+.kind-months > .month b { grid-row: 1; color: var(--text); }
+.kind-months > .kind-name { padding-right: 12px; line-height: 1.15; }
+.stats-view .kind-name:is(:hover, .on) { color: var(--accent); }
+.stats-view .kind-months > [class^="heat"]:is(:hover, .on) { box-shadow: inset 0 0 0 2px var(--text); }
+.kind-months .short { display: none; }
+.flag-map { min-height: 120px; overflow-x: auto; overflow-y: hidden; color: var(--muted); }
+.flag-map svg { display: block; }
+.flag-map .blank { fill: var(--land); stroke: var(--panel); stroke-width: 0.7; vector-effect: non-scaling-stroke; }
+.flag-map .joined { stroke: var(--land); }
+.flag-land { cursor: pointer; outline: none; }
+.flag-land .edge { fill: transparent; stroke: var(--text); stroke-opacity: 0.55; stroke-width: 0.6; vector-effect: non-scaling-stroke; }
+.flag-land:is(:hover, .on) .edge { stroke-opacity: 1; stroke-width: 2; }
+.badge :is(rect, line) { fill: none; stroke: var(--text); stroke-width: 1; }
+.badge rect { stroke-opacity: 0.7; }
+.flag-land:is(:hover, .on) .badge rect { stroke-opacity: 1; stroke-width: 2; }
+.climb { cursor: pointer; }
+.climb svg { display: block; }
+.climb-grid { stroke: var(--border); stroke-width: 1; }
+.climb-tick { font-size: 12px; fill: var(--muted); }
+.climb-fill { fill: var(--accent-soft); }
+.climb-line { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
+.climb-trip { font-size: 13px; font-weight: 700; fill: var(--text); stroke: var(--panel); stroke-width: 4; stroke-linejoin: round; paint-order: stroke; }
+.climb-dot { fill: var(--accent); stroke: var(--panel); stroke-width: 2; }
 .stat-row {
   display: grid;
   grid-template-columns: minmax(0, 15em) minmax(0, 1fr);
@@ -278,6 +319,16 @@ body { overflow-x: clip; }
 @media (max-width: 900px) { .stats-view { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 720px) {
   .stats-panel { padding: 12px; }
+  .headlines { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .headline { padding: 10px 12px 12px; }
+  .headline b { font-size: 28px; }
+  .kind-months { grid-template-columns: 92px repeat(var(--months), minmax(0, 1fr)); gap: 2px; font-size: 11px; }
+  .kind-months > .kind-name { padding-right: 4px; }
+  .kind-months > .month { font-size: 10px; }
+  .kind-months > .month b { width: 0; white-space: nowrap; }
+  .kind-months > .last b { justify-self: end; direction: rtl; }
+  .kind-months .long { display: none; }
+  .kind-months .short { display: inline; }
   .stat-row { grid-template-columns: minmax(0, 10.5em) minmax(0, 1fr); }
   .stats-tip { font-size: 12px; }
   .layouts button { padding-inline: 12px; }

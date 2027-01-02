@@ -226,7 +226,7 @@ test("sets count each member once, variants included, and list what's missing", 
     photo("d", 4, [["Maine"]]), photo("e", 5, [["Maine pride"]]), photo("f", 6, [["Pansexual pride"]]));
   const sets = Object.fromEntries(setsOf(v.entries).map((s) => [s.name, s]));
   assert.deepEqual(Object.values(sets).map((s) => [s.name, s.found.length, s.total]),
-    [["Countries", 2, 195], ["U.S. states", 1, 50], ["New England states", 1, 6], ["U.S. military branches", 0, 6], ["Pride flags", 1, 52]]);
+    [["Countries", 2, 195], ["U.S. states", 1, 50], ["U.S. military branches", 0, 6], ["Pride flags", 1, 52]]);
   for (const s of Object.values(sets)) assert.equal(s.found.length + s.missing.length, s.total);
   assert.ok(!sets.Countries.missing.includes("Iran") && sets.Countries.missing.includes("Peru"));
 });
@@ -245,4 +245,35 @@ test("treemap tiles fill the box without overlapping, each as large as its count
       if (o !== t) assert.ok(t.x + t.w < o.x + 0.01 || o.x + o.w < t.x + 0.01 || t.y + t.h < o.y + 0.01 || o.y + o.h < t.y + 0.01);
     }
   }
+});
+
+test("the statistics find trips, the longest wait and every month between", () => {
+  const vm = require("vm"), fs = require("fs"), path = require("path");
+  const box = {};
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, "../stats.js"), "utf8") +
+    ";Object.assign(this, { flagTrips, longestWait, monthsBetween })", box);
+  const plain = (v) => JSON.parse(JSON.stringify(v));
+  const at = (place, ...dates) => dates.map((date) => ({ photo: { place, date } }));
+  const trips = box.flagTrips([...at("Malta", "2026-12-28", "2026-12-29", "2026-12-28"), ...at("Home", "2026-01-01", "2026-02-01", "2026-03-01"),
+    ...at("", "2026-05-01", "2026-05-01", "2026-05-01")], 3);
+  assert.deepEqual(plain(trips.map((t) => [t.place, t.from, t.to, t.entries.length])), [["Malta", "2026-12-28", "2026-12-29", 3]]);
+  assert.deepEqual(plain(box.longestWait(["2026-03-01", "2026-01-01", "2026-01-01", "2026-03-05"])),
+    { days: 59, from: "2026-01-01", to: "2026-03-01" });
+  assert.deepEqual(plain(box.monthsBetween("2025-11-30", "2026-02-01")), ["2025-11", "2025-12", "2026-01", "2026-02"]);
+});
+
+test("ants, camps and a former territory get the kinds Daniel chose", () => {
+  const { kindOf } = require("../lib/kinds");
+  assert.deepEqual(["Ant Revolution", "Argonauts", "Malta (colonial Red Ensign)"].map((name) => kindOf({ name })), ["Fictional", "Burn camp", "Territory"]);
+});
+
+test("every country can be filled in on the map with its national flag", () => {
+  const { countriesOf, outlinesOf } = require("../lib/sets");
+  const shapes = new Set(require("../map.json").world.shapes.map((s) => s.name));
+  const names = require("../catalog.json").filter((f) => f.category === "Sovereign states").map((f) => f.name);
+  assert.deepEqual(names.filter((n) => !outlinesOf(n).every((o) => shapes.has(o))), ["Tuvalu"]);
+  const v = view(photo("a", 1, [["Ukraine"]]), photo("b", 2, [["Ukraine (Trident)"]]), photo("c", 3, [["Iran (Monarchist)"]]), photo("d", 4, [["Maine"]]));
+  const found = countriesOf(v.entries);
+  assert.deepEqual(found.map((c) => [c.name, c.found.length]), [["Iran", 1], ["Ukraine", 2]]);
+  assert.match(found[0].flag, /^\/vexil\/images\/sovereign-states\/Flag_of_Iran/);
 });

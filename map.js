@@ -27,6 +27,7 @@ function flagMap(root, { onChange }) {
     return b;
   }
 
+  const title = make("h2", "", "Where I found the flags");
   const crumbs = make("nav", "map-crumbs");
   crumbs.setAttribute("aria-label", "Map");
   const stage = make("div", "map-stage");
@@ -40,7 +41,7 @@ function flagMap(root, { onChange }) {
   });
   const chips = make("div", "map-chips");
   chips.setAttribute("role", "group");
-  root.append(crumbs, stage, legend, chips);
+  root.append(title, crumbs, stage, legend, chips);
   const pen = document.createElement("canvas").getContext("2d");
 
   let map = null, places = {}, entries = [];

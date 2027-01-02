@@ -121,36 +121,56 @@
   };
 
   let layout = "timeline";
+  let only = null;   // flags picked on the statistics page: { label, keys }
   const chart = flagChart($("chart"), { photoUrl, showDate, zoom: (...photo) => justClosed || showZoom(...photo) });
   const map = flagMap($("map"), { onChange: () => renderGallery() });
-  const stats = flagStats($("stats"), { photoUrl, showDate });
+  const stats = flagStats($("stats"), { photoUrl, showDate, openCards });
   let mapLoad = null;
-  // The outlines are large, so they wait until someone opens the map.
+  // The outlines are large, so they wait until someone opens the map or the statistics.
   function loadMap() {
     const get = (url) => fetch(url).then((res) => (res.ok ? res.json() : Promise.reject(new Error(`status ${res.status}`))));
     mapLoad ||= Promise.all([get("/map.json"), get("/places.json")]).then(
-      ([outlines, where]) => { map.load(outlines, where); mapLoad.done = true; },
+      ([outlines, where]) => { map.load(outlines, where); stats.loadMap(outlines); mapLoad.done = true; },
       () => { mapLoad = null; mapFailed = true; },
     ).then(() => layout === "map" && renderGallery());
   }
   let mapFailed = false;
-  document.querySelectorAll("[data-layout]").forEach((b) => b.addEventListener("click", () => {
-    layout = b.dataset.layout;
-    document.querySelectorAll("[data-layout]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-    if (layout === "map") { mapFailed = false; loadMap(); }
+  function setLayout(to) {
+    layout = to;
+    document.querySelectorAll("[data-layout]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.layout === to)));
+    if (["map", "stats"].includes(layout)) { mapFailed = false; loadMap(); }
     renderGallery();
-  }));
+  }
+  document.querySelectorAll("[data-layout]").forEach((b) => b.addEventListener("click", () => setLayout(b.dataset.layout)));
+
+  // From a statistic to its photos. The button by the search box goes back to every flag.
+  function openCards({ label, entries }) {
+    only = { label, keys: new Set(entries.map((e) => e.key)) };
+    $("gallery-search").value = "";
+    setLayout("cards");
+    scrollTo(0, 0);
+    $("gallery-only").focus({ preventScroll: true });
+  }
+  $("gallery-only").addEventListener("click", () => {
+    only = null;
+    renderGallery();
+    $("gallery-search").focus({ preventScroll: true });
+  });
 
   function renderGallery() {
     const q = layout === "stats" ? "" : normalize($("gallery-search").value);   // statistics cover every flag
+    const picked = layout === "stats" ? null : only;
     const list = quest.entries
-      .filter((e) => matches(e, q))
+      .filter((e) => matches(e, q) && (!picked || picked.keys.has(e.key)))
       .sort(SORTS[$("gallery-sort").value]);
     hoveredCycle = null;
     $("chart").classList.toggle("hidden", layout !== "timeline" || !quest.entries.length);
     $("map").classList.toggle("hidden", layout !== "map" || !mapLoad?.done);
     $("stats").classList.toggle("hidden", layout !== "stats" || !quest.entries.length);
     $("gallery-search").classList.toggle("hidden", layout === "stats");
+    $("gallery-only").classList.toggle("hidden", !picked);
+    $("gallery-only").textContent = picked ? `${picked.label} ✕` : "";
+    $("gallery-only").setAttribute("aria-label", picked ? `Showing ${picked.label}. Show every flag` : "");
     if (layout === "timeline") chart.show(list);
     if (layout === "stats") stats.show(quest);
     if (layout === "map") map.show(list);
@@ -163,8 +183,8 @@
       return;
     }
     const total = quest.entries.length;
-    $("gallery-count").textContent = q ? `${list.length} of ${total} flags` : `${total} ${total === 1 ? "flag" : "flags"} found`;
-    if (!list.length) $("gallery").append(make("p", "empty-note", q ? "No matches." : "No flags yet."));
+    $("gallery-count").textContent = q || picked ? `${list.length} of ${total} flags` : `${total} ${total === 1 ? "flag" : "flags"} found`;
+    if (!list.length) $("gallery").append(make("p", "empty-note", q || picked ? "No matches." : "No flags yet."));
   }
   $("gallery-search").addEventListener("input", renderGallery);
   $("gallery-sort").addEventListener("change", renderGallery);

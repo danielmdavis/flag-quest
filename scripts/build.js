@@ -5,7 +5,7 @@ const path = require("path");
 const { ROOT, VEXIL_DIR } = require("../lib/config");
 const { load, photoCrop, photoFile } = require("../lib/store");
 const { publicView } = require("../lib/quest");
-const { setsOf } = require("../lib/sets");
+const { statsOf } = require("../lib/sets");
 
 const PLACES = require("../places.json");   // where each place is on the map
 
@@ -17,20 +17,24 @@ function exists(file) {
 }
 
 // Every file the site needs, as { "path on the site": "path on this computer" }.
-function siteFiles({ entries }) {
+function siteFiles({ entries, countries = [] }) {
   const files = Object.fromEntries(PAGE_FILES.map((f) => [f, path.join(ROOT, f)]));
   const addPhoto = (id, size) => { files[`photos/${id}-${size}.jpg`] = photoFile(id, size); };
   for (const { photo: p } of entries) {
     addPhoto(p.id, "small");
     addPhoto(p.id, "large");
   }
+  const addArt = (url) => {
+    const at = decodeURIComponent(url).slice(1);
+    files[at] = at.startsWith("vexil/") ? path.join(VEXIL_DIR, at.slice("vexil/".length)) : path.join(ROOT, at);
+  };
+  for (const c of countries) addArt(c.flag);
   for (const e of entries) {
     if (!e.official) {
       addPhoto(e.photo.id, `icon${e.icon}`);
       continue;
     }
-    const at = decodeURIComponent(e.official).slice(1);
-    files[at] = at.startsWith("vexil/") ? path.join(VEXIL_DIR, at.slice("vexil/".length)) : path.join(ROOT, at);
+    addArt(e.official);
   }
   return files;
 }
@@ -39,7 +43,8 @@ function siteFiles({ entries }) {
 const unmapped = ({ entries }) => [...new Set(entries.map((e) => e.photo.place))].filter((p) => p && !PLACES[p]);
 
 function build(out = path.join(ROOT, ".vercel", "output")) {
-  const view = publicView(load().photos);
+  const { entries } = publicView(load().photos);
+  const view = { entries, ...statsOf(entries) };
   for (const { photo: p } of view.entries) Object.assign(p, photoCrop(p.id));
   const lost = unmapped(view);
   if (lost.length) throw new Error(`Add to places.json, then run scripts/build-map.mjs: ${lost.join("; ")}`);
@@ -53,7 +58,7 @@ function build(out = path.join(ROOT, ".vercel", "output")) {
     fs.mkdirSync(path.dirname(path.join(site, to)), { recursive: true });
     fs.cpSync(from, path.join(site, to), { recursive: true });
   }
-  fs.writeFileSync(path.join(site, "quest.json"), JSON.stringify({ ...view, sets: setsOf(view.entries) }));
+  fs.writeFileSync(path.join(site, "quest.json"), JSON.stringify(view));
   fs.writeFileSync(path.join(out, "config.json"), JSON.stringify({
     version: 3,
     routes: [
